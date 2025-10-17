@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "CONSENTIMIENTO DE COOKIES RESUELTO"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Automáticamente, administra los mensajes y las ventanas emergentes de consentimiento de cookies"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Gestor de consentimiento de cookies"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "¡Edita el archivo static/options.html para cambiar esta página!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Página de opciones"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Enviar comentarios"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "El Gestor de consentimiento de cookies está desactivado"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "El Gestor de consentimiento de cookies está activado"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Banners de cookies solucionados: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

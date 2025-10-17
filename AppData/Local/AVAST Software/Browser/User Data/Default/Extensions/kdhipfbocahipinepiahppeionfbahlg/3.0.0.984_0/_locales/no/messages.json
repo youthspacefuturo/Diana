@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "Last ned videoer, så du kan se dem når du ikke har nett"
+   },
+   "appName": {
+      "message": "Videonedlasting"
+   },
+   "cancelDownloadText": {
+      "message": "Avbryt nedlasting"
+   },
+   "cancellingText": {
+      "message": "Avbryter…"
+   },
+   "closeText": {
+      "message": "Lukk"
+   },
+   "continue": {
+      "message": "Fortsett"
+   },
+   "copyright": {
+      "message": "© 2025 Gen Digital Inc. Med enerett."
+   },
+   "download": {
+      "message": "Last ned"
+   },
+   "downloadAudioOnly": {
+      "message": "Last ned kun lyd:"
+   },
+   "downloadComplete": {
+      "message": "Nedlasting fullført!"
+   },
+   "downloadFailed": {
+      "message": "Kunne ikke laste ned"
+   },
+   "downloadVideo": {
+      "message": "Last ned video:"
+   },
+   "eulaConfirmation": {
+      "message": "Jeg forstår og godtar lisensavtalen for sluttbrukere"
+   },
+   "eulaDescription": {
+      "message": "Ved å godta \u003Cdiv>\u003Ca target='blank' href='$link$'>lisensavtalen for sluttbrukere\u003C/a>\u003C/div>bekrefter og godtar du at det er ditt ansvar å bruke videonedlasting i samsvar med gjeldende opphavsrettslover og bruksvilkårene til ethvert nettsted.",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "Gjennomgå og godta vilkårene før du laster ned din første video"
+   },
+   "extnInfoDescription": {
+      "message": "Last ned favorittvideoene dine enkelt i HD og med høy lydkvalitet."
+   },
+   "learnMore": {
+      "message": "Finn ut mer"
+   },
+   "moreInformation": {
+      "message": "Mer informasjon"
+   },
+   "noVideosFound": {
+      "message": "Ingen videoer er tilgjengelig for nedlasting"
+   },
+   "noVideosFoundDesc": {
+      "message": "Dette kan være fordi det ikke er noen videoer på siden, eller på grunn av ustøttet videooppløsning eller -format."
+   },
+   "queued": {
+      "message": "Satt i kø"
+   },
+   "showInFinder": {
+      "message": "Vis i Finder"
+   },
+   "showInFolder": {
+      "message": "Vis i mappen"
+   },
+   "tryAgain": {
+      "message": "Prøv på nytt"
+   },
+   "ver": {
+      "message": "versjon"
+   }
+}

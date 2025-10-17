@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "requesterUsername": "ClaraChavess",
+  "requesterAvatarIconUri": {
+    "$mid": 1,
+    "path": "/u/161784549",
+    "scheme": "https",
+    "authority": "avatars.githubusercontent.com",
+    "query": "v=4"
+  },
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [],
+  "sessionId": "3fb657f3-feb2-4e91-afc1-697a10f19c4e",
+  "creationDate": 1757520482563,
+  "isImported": false,
+  "lastMessageDate": 1757520482563
+}

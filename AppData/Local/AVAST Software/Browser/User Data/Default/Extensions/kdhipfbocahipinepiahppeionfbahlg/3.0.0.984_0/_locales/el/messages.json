@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "Λήψη βίντεο για προβολή εκτός σύνδεσης"
+   },
+   "appName": {
+      "message": "Κατέβασμα Βίντεο"
+   },
+   "cancelDownloadText": {
+      "message": "Ακύρωση λήψης"
+   },
+   "cancellingText": {
+      "message": "Ακύρωση..."
+   },
+   "closeText": {
+      "message": "Κλείσιμο"
+   },
+   "continue": {
+      "message": "Συνέχεια"
+   },
+   "copyright": {
+      "message": "© 2025 Gen Digital Inc. Με επιφύλαξη παντός δικαιώματος."
+   },
+   "download": {
+      "message": "Λήψη"
+   },
+   "downloadAudioOnly": {
+      "message": "Λήψη μόνο ήχου:"
+   },
+   "downloadComplete": {
+      "message": "Η λήψη ολοκληρώθηκε!"
+   },
+   "downloadFailed": {
+      "message": "Η λήψη απέτυχε"
+   },
+   "downloadVideo": {
+      "message": "Λήψη βίντεο:"
+   },
+   "eulaConfirmation": {
+      "message": "Κατάλαβα και αποδέχομαι την Άδεια χρήσης τελικού χρήστη"
+   },
+   "eulaDescription": {
+      "message": "Με την αποδοχή της \u003Cdiv>\u003Ca target='blank' href='$link$'>Άδειας Χρήσης Τελικού Χρήστη (EULA)\u003C/a>\u003C/div>, αναγνωρίζετε και συμφωνείτε ότι είναι δική σας ευθύνη να χρησιμοποιείτε το Κατέβασμα Βίντεο σύμφωνα με τους ισχύοντες νόμους περί πνευματικών δικαιωμάτων και τους όρους και προϋποθέσεις οποιασδήποτε τοποθεσίας Web.",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "Ελέγξτε και αποδεχτείτε τους όρους πριν κατεβάσετε το πρώτο σας βίντεο."
+   },
+   "extnInfoDescription": {
+      "message": "Κατεβάστε εύκολα τα αγαπημένα σας βίντεο σε μορφή HD και υψηλής ποιότητας ήχου."
+   },
+   "learnMore": {
+      "message": "Μάθετε περισσότερα"
+   },
+   "moreInformation": {
+      "message": "Περισσότερες πληροφορίες"
+   },
+   "noVideosFound": {
+      "message": "Δεν υπάρχουν διαθέσιμα βίντεο για λήψη"
+   },
+   "noVideosFoundDesc": {
+      "message": "Αυτό μπορεί να οφείλεται στο ότι δεν υπάρχουν βίντεο στη σελίδα ή σε μη υποστηριζόμενη ανάλυση ή μορφή βίντεο."
+   },
+   "queued": {
+      "message": "Σε ουρά"
+   },
+   "showInFinder": {
+      "message": "Εμφάνιση στο finder"
+   },
+   "showInFolder": {
+      "message": "Εμφάνιση στον φάκελο"
+   },
+   "tryAgain": {
+      "message": "Δοκιμάστε ξανά"
+   },
+   "ver": {
+      "message": "έκδοση"
+   }
+}

@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Συγχωνεύστε πλακίδια για να φτάσετε στο πλακίδιο 2048"
+   },
+   "acre": {
+      "message": "Έικρ"
+   },
+   "addNewNote": {
+      "message": "Προσθήκη νέας σημείωσης"
+   },
+   "addTimezone": {
+      "message": "Προσθήκη ζώνης ώρας"
+   },
+   "addToPalette": {
+      "message": "Προσθήκη στην παλέτα"
+   },
+   "addWebsiteLink": {
+      "message": "Προσθήκη συνδέσμου ιστότοπου"
+   },
+   "allItemsCleared": {
+      "message": "Όλα τα στοιχεία διαγράφηκαν"
+   },
+   "alreadyAdded": {
+      "message": "Προστέθηκε ήδη"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Περιοχή"
+   },
+   "arrowKeysInstruction": {
+      "message": "Πλήκτρα κατεύθυνσης: Έλεγχος κατεύθυνσης φιδιού"
+   },
+   "autos": {
+      "message": "Αυτοκίνητα"
+   },
+   "back": {
+      "message": "Πίσω"
+   },
+   "base64DataPlaceholder": {
+      "message": "Τα δεδομένα που έχουν κωδικοποιηθεί σε base64 θα εμφανίζονται εδώ..."
+   },
+   "base64EncodedData": {
+      "message": "Δεδομένα κωδικοποιημένα σε base64:"
+   },
+   "baseCurrency": {
+      "message": "Νόμισμα βάσης"
+   },
+   "baseCurrencyChanged": {
+      "message": "Το νόμισμα βάσης άλλαξε σε {0}"
+   },
+   "blue": {
+      "message": "Μπλε"
+   },
+   "breakoutDescription": {
+      "message": "Κλασικό παιχνίδι arcade με τουβλάκια"
+   },
+   "breathingMode": {
+      "message": "Αναπνοή"
+   },
+   "browser2048": {
+      "message": "2048 στο πρόγραμμα περιήγησης"
+   },
+   "browserBrickBreaker": {
+      "message": "Brick Breaker στο πρόγραμμα περιήγησης"
+   },
+   "browserFlappyBird": {
+      "message": "Flappy Bird στο πρόγραμμα περιήγησης"
+   },
+   "browserMinesweeper": {
+      "message": "Ναρκαλιευτής στο πρόγραμμα περιήγησης"
+   },
+   "browserSnake": {
+      "message": "Φιδάκι στο πρόγραμμα περιήγησης"
+   },
+   "browserSolitaire": {
+      "message": "Πασιέντζα στο πρόγραμμα περιήγησης"
+   },
+   "browserTetris": {
+      "message": "Tetris στο πρόγραμμα περιήγησης"
+   },
+   "browserWordle": {
+      "message": "Wordle στο πρόγραμμα περιήγησης"
+   },
+   "by": {
+      "message": "Του"
+   },
+   "bytes": {
+      "message": "Bytes"
+   },
+   "calculator": {
+      "message": "Αριθμομηχανή"
+   },
+   "calculatorDescription": {
+      "message": "Μια απλή αριθμομηχανή με βασικές αριθμητικές λειτουργίες και λειτουργίες μνήμης"
+   },
+   "calculatorRootNotFound": {
+      "message": "Δεν βρέθηκε το στοιχείο ρίζας για την Αριθμομηχανή. Διασφαλίστε ότι ένα στοιχείο με το αναγνωριστικό «ρίζα» υπάρχει στο calculator.html."
+   },
+   "cancel": {
+      "message": "Ακύρωση"
+   },
+   "celsius": {
+      "message": "Κελσίου"
+   },
+   "centimeter": {
+      "message": "Εκατοστό"
+   },
+   "chat": {
+      "message": "Συζήτηση"
+   },
+   "clear": {
+      "message": "Καθαρισμός"
+   },
+   "clearAllItems": {
+      "message": "Διαγραφή όλων των στοιχείων"
+   },
+   "clearHistory": {
+      "message": "Καθαρισμός ιστορικού"
+   },
+   "clearUnpinnedItems": {
+      "message": "Διαγραφή μη καρφιτσωμένων στοιχείων"
+   },
+   "clickInstruction": {
+      "message": "Κάντε κλικ: Επιλογή και μετακίνηση καρτών"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Κάντε κλικ ή πατήστε το κενό για να πετάξετε"
+   },
+   "clickStartToPlay": {
+      "message": "Πατήστε ΕΝΑΡΞΗ για να παίξετε"
+   },
+   "clickToSelectFile": {
+      "message": "Κάντε κλικ για επιλογή αρχείου"
+   },
+   "clipboardManager": {
+      "message": "Εργαλείο διαχείρισης πρόχειρου"
+   },
+   "clipboardManagerDescription": {
+      "message": "Ένα εργαλείο πρόχειρου εκτός σύνδεσης που αποθηκεύει τοπικά πρόσφατα αντιγραμμένα αποσπάσματα κειμένου"
+   },
+   "clipboardNote": {
+      "message": "Σημείωση:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Αυτό το εργαλείο διαχείρισης πρόχειρου απαιτεί δικαιώματα στο πρόχειρο για να λειτουργεί σωστά."
+   },
+   "close": {
+      "message": "Κλείσιμο"
+   },
+   "collapse": {
+      "message": "Σύμπτυξη"
+   },
+   "colorPicker": {
+      "message": "Επιλογέας χρώματος"
+   },
+   "colorPickerDescription": {
+      "message": "Επιλέξτε χρώματα και δημιουργήστε παλέτες"
+   },
+   "colorPickerTitle": {
+      "message": "Επιλογέας χρώματος και εργαλείο δημιουργίας παλέτας"
+   },
+   "colorSchemes": {
+      "message": "Συνδυασμοί χρωμάτων"
+   },
+   "communication": {
+      "message": "Επικοινωνία"
+   },
+   "confirmDelete": {
+      "message": "Επιβεβαίωση διαγραφής"
+   },
+   "confirmDeleteMessage": {
+      "message": "Θέλετε σίγουρα να διαγράψετε αυτό το στοιχείο πρόχειρου;"
+   },
+   "congratulations": {
+      "message": "Συγχαρητήρια!"
+   },
+   "conversionLoaded": {
+      "message": "Η μετατροπή φορτώθηκε από το ιστορικό"
+   },
+   "convert": {
+      "message": "Μετατροπή"
+   },
+   "copied": {
+      "message": "Αντιγράφηκε!"
+   },
+   "copiedToClipboard": {
+      "message": "Αντιγράφηκε στο πρόχειρο!"
+   },
+   "copiedToClipboardValue": {
+      "message": "Αντιγράφηκαν {0} στο πρόχειρο!"
+   },
+   "copyBase64": {
+      "message": "Αντιγραφή Base64"
+   },
+   "copyDataOnly": {
+      "message": "Αντιγραφή μόνο των δεδομένων"
+   },
+   "copyHex": {
+      "message": "Αντιγραφή HEX"
+   },
+   "copyHsl": {
+      "message": "Αντιγραφή HSL"
+   },
+   "copyRgb": {
+      "message": "Αντιγραφή RGB"
+   },
+   "copyToClipboard": {
+      "message": "Αντιγραφή στο πρόχειρο"
+   },
+   "copyToClipboardAction": {
+      "message": "Αντιγραφή στο πρόχειρο"
+   },
+   "cup": {
+      "message": "Κούπα"
+   },
+   "currenciesFound": {
+      "message": "Βρέθηκαν νομίσματα"
+   },
+   "currentPalette": {
+      "message": "Τρέχουσα παλέτα"
+   },
+   "currentTime": {
+      "message": "Τρέχουσα ώρα"
+   },
+   "custom": {
+      "message": "Προσαρμοσμ.:"
+   },
+   "customize": {
+      "message": "Προσαρμογή"
+   },
+   "customizeDescription": {
+      "message": "Κάντε το πρόγραμμα περιήγησης δικό σας — εξατομικεύστε τον πλευρικό πίνακα για να ταιριάζει στο στιλ σας."
+   },
+   "day": {
+      "message": "Ημέρα"
+   },
+   "daysAgo": {
+      "message": "πριν από {0} ημέρες"
+   },
+   "deals": {
+      "message": "Προσφορές"
+   },
+   "dealsDescription": {
+      "message": "Αποκτήστε τις καλύτερες σημερινές προσφορές και εξοικονομήστε χρήματα — δείτε νέες προσφορές κάθε μέρα."
+   },
+   "delete": {
+      "message": "Διαγραφή"
+   },
+   "deleteItem": {
+      "message": "Διαγραφή στοιχείου"
+   },
+   "deleteNote": {
+      "message": "Διαγραφή σημείωσης"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Εντοπίζει 50+ νομίσματα και σύμβολα"
+   },
+   "disabled": {
+      "message": "Απενεργοποιήθηκε"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Διπλό κλικ: Αυτόματη μετακίνηση κάρτας στη βάση"
+   },
+   "dragInstruction": {
+      "message": "Σύρσιμο: Μετακίνηση καρτών μεταξύ στηλών"
+   },
+   "dstActive": {
+      "message": "DST ενεργό"
+   },
+   "edit": {
+      "message": "Επεξεργασία"
+   },
+   "enabled": {
+      "message": "Ενεργοποιήθηκε"
+   },
+   "energy": {
+      "message": "Ενέργεια"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/κλικ: Ρίψη μπάλας"
+   },
+   "entertainment": {
+      "message": "Ψυχαγωγία"
+   },
+   "error": {
+      "message": "Σφάλμα"
+   },
+   "errorLoadingNews": {
+      "message": "Σφάλμα κατά τη φόρτωση ειδήσεων"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Εκπνοή:"
+   },
+   "extShortDesc": {
+      "message": "Επέκταση πλευρικού πλαισίου του προγράμματος περιήγησης"
+   },
+   "extTitle": {
+      "message": "Επέκταση πλευρικού πλαισίου"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Φαρενάιτ"
+   },
+   "failedToCopy": {
+      "message": "Η αντιγραφή στο πρόχειρο απέτυχε"
+   },
+   "failedToLoadNews": {
+      "message": "Η φόρτωση ειδήσεων απέτυχε"
+   },
+   "failedToLoadSettings": {
+      "message": "Η φόρτωση ρυθμίσεων απέτυχε"
+   },
+   "failedToReadClipboard": {
+      "message": "Η ανάγνωση του πρόχειρου απέτυχε. Ελέγξτε τα δικαιώματα."
+   },
+   "failedToResetStats": {
+      "message": "Η επαναφορά στατιστικών απέτυχε"
+   },
+   "failedToSaveSettings": {
+      "message": "Η αποθήκευση ρυθμίσεων απέτυχε"
+   },
+   "failedToUpdateConverter": {
+      "message": "Η ανανέωση της κατάστασης του μετατροπέα απέτυχε"
+   },
+   "fast": {
+      "message": "Γρήγορη"
+   },
+   "featured": {
+      "message": "Προτεινόμενα"
+   },
+   "features": {
+      "message": "Λειτουργίες"
+   },
+   "feetPerSecond": {
+      "message": "Πόδια/δευτερόλεπτο"
+   },
+   "fileName": {
+      "message": "Όνομα αρχείου:"
+   },
+   "fileSize": {
+      "message": "Μέγεθος αρχείου:"
+   },
+   "fileSizeBase64": {
+      "message": "Μέγεθος αρχείου και Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Μετατρέψτε κείμενο και εικόνες σε base64 και υπολογίστε το μέγεθος αρχείων"
+   },
+   "fileType": {
+      "message": "Τύπος αρχείου:"
+   },
+   "finalScore": {
+      "message": "Τελική βαθμολογία"
+   },
+   "finance": {
+      "message": "Οικονομικά"
+   },
+   "flappyBirdDescription": {
+      "message": "Οδηγήστε ένα πουλί μέσα από στενά κενά ανάμεσα σε σωλήνες"
+   },
+   "fluidOunce": {
+      "message": "Ουγκιά υγρού"
+   },
+   "focusTimer": {
+      "message": "Χρονοδιακόπτης συγκέντρωσης"
+   },
+   "focusTimerDescription": {
+      "message": "Χρονοδιακόπτης Pomodoro, οδηγός αναπνοών και χρονόμετρο για παραγωγικότητα και ενσυνειδητότητα"
+   },
+   "foot": {
+      "message": "Πόδι"
+   },
+   "freeShippingAmazon": {
+      "message": "+ δωρεάν αποστολή στην Amazon"
+   },
+   "from": {
+      "message": "Από"
+   },
+   "gallon": {
+      "message": "Γαλόνι (ΗΠΑ)"
+   },
+   "gameControls": {
+      "message": "Πλήκτρα ελέγχου"
+   },
+   "gameOver": {
+      "message": "Τέλος παιχνιδιού"
+   },
+   "gameOverExclamation": {
+      "message": "Τέλος παιχνιδιού!"
+   },
+   "gameOverExclamationMark": {
+      "message": "ΤΕΛΟΣ ΠΑΙΧΝΙΔΙΟΥ"
+   },
+   "gameOverMessage": {
+      "message": "Τέλος παιχνιδιού"
+   },
+   "gameOverStatus": {
+      "message": "Τέλος παιχνιδιού"
+   },
+   "gameOverWordWas": {
+      "message": "Τέλος παιχνιδιού! Η λέξη ήταν "
+   },
+   "gamePaused": {
+      "message": "Παιχνίδι σε παύση"
+   },
+   "gameReset": {
+      "message": "Επαναφορά παιχνιδιού"
+   },
+   "gameStats": {
+      "message": "Στατιστικά παιχνιδιού"
+   },
+   "games": {
+      "message": "Παιχνίδια"
+   },
+   "gamesDescription": {
+      "message": "Θέλετε ένα διάλειμμα; Δοκιμάστε τα μίνι παιχνίδια μας για μια γρήγορη, χαλαρωτική απόδραση."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Γραμμάριο"
+   },
+   "green": {
+      "message": "Πράσινο"
+   },
+   "health": {
+      "message": "Υγεία"
+   },
+   "hectare": {
+      "message": "Εκτάριο"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "High score"
+   },
+   "highScoreLabel": {
+      "message": "High score: "
+   },
+   "history": {
+      "message": "Ιστορικό"
+   },
+   "historyCleared": {
+      "message": "Το ιστορικό διαγράφηκε"
+   },
+   "hold": {
+      "message": "Κράτημα:"
+   },
+   "home": {
+      "message": "ΑΡΧΙΚΗ ΣΕΛΙΔΑ"
+   },
+   "homeDescription": {
+      "message": "Αναζητήστε πιο έξυπνα στον πλευρικό πίνακα — συγκρίνετε γρήγορα αποτελέσματα αναζήτησης και εξερευνήστε το δίκτυο με ευκολία."
+   },
+   "hour": {
+      "message": "Ώρα"
+   },
+   "hoursAgo": {
+      "message": "πριν από {0} ώρες"
+   },
+   "howToUse": {
+      "message": "Τρόπος χρήσης"
+   },
+   "hue": {
+      "message": "Απόχρωση"
+   },
+   "inch": {
+      "message": "Ίντσα"
+   },
+   "info": {
+      "message": "Πληροφορίες"
+   },
+   "inhale": {
+      "message": "Εισπνοή:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Το στοιχείο προστέθηκε στο ιστορικό πρόχειρου"
+   },
+   "itemAlreadyExists": {
+      "message": "Το στοιχείο υπάρχει ήδη στο πρόχειρο"
+   },
+   "itemDeleted": {
+      "message": "Το στοιχείο διαγράφηκε"
+   },
+   "itemPinUpdated": {
+      "message": "Ενημερώθηκε η κατάσταση καρφιτσωμένου στοιχείου"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} στοιχεία"
+   },
+   "justNow": {
+      "message": "Μόλις τώρα"
+   },
+   "kelvin": {
+      "message": "Κέλβιν"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Κιλό"
+   },
+   "kilometer": {
+      "message": "Χιλιόμετρο"
+   },
+   "kilometersPerHour": {
+      "message": "Χιλιόμετρο/ώρα"
+   },
+   "knot": {
+      "message": "Κόμβος"
+   },
+   "lap": {
+      "message": "Γύρος"
+   },
+   "lapNumber": {
+      "message": "Γύρος {0}"
+   },
+   "lastActivity": {
+      "message": "Πιο πρόσφατη δραστηριότητα"
+   },
+   "lastModified": {
+      "message": "Πιο πρόσφατη τροποποίηση:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Αριστερό/δεξιό βελάκι: Μετακίνηση πλατφόρμας"
+   },
+   "length": {
+      "message": "Μήκος"
+   },
+   "level": {
+      "message": "Επίπεδο"
+   },
+   "levelComplete": {
+      "message": "Ολοκληρώθηκε!"
+   },
+   "levelCompleteStatus": {
+      "message": "Ολοκλήρωση επιπέδου!"
+   },
+   "levelReady": {
+      "message": "Έτοιμο!"
+   },
+   "lifestyle": {
+      "message": "Τρόπος ζωής"
+   },
+   "lightness": {
+      "message": "Φωτεινότητα"
+   },
+   "lightweightFast": {
+      "message": "Ελαφρύ και γρήγορο"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Λίτρο"
+   },
+   "lives": {
+      "message": "Ζωές"
+   },
+   "loading": {
+      "message": "Φόρτωση..."
+   },
+   "loadingNews": {
+      "message": "Φόρτωση ειδήσεων..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Χρονοδιακόπτης επανάληψης (Συγκέντρωση → Διάλειμμα)"
+   },
+   "loopTimer": {
+      "message": "Χρονοδιακόπτης επανάληψης (Συγκέντρωση → Διάλειμμα)"
+   },
+   "mainMenu": {
+      "message": "Κύριο μενού"
+   },
+   "maxFileSize": {
+      "message": "Μέγιστο μέγεθος αρχείου: 10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Μέτρο"
+   },
+   "metersPerSecond": {
+      "message": "Μέτρα/δευτερόλεπτο"
+   },
+   "mile": {
+      "message": "Μίλι"
+   },
+   "milesPerHour": {
+      "message": "Μίλια/ώρα"
+   },
+   "milliliter": {
+      "message": "Μιλιλίτρο"
+   },
+   "millimeter": {
+      "message": "Χιλιοστό"
+   },
+   "minesweeperDescription": {
+      "message": "Κλασικό παιχνίδι παζλ όπου αποφεύγεις κρυμμένες νάρκες"
+   },
+   "minute": {
+      "message": "Λεπτό"
+   },
+   "minutes": {
+      "message": "λεπτά"
+   },
+   "minutesAgo": {
+      "message": "πριν από {0} λεπτά"
+   },
+   "month": {
+      "message": "Μήνας"
+   },
+   "moreDeals": {
+      "message": "Περισσότερες προσφορές"
+   },
+   "moreNews": {
+      "message": "Περισσότερες ειδήσεις"
+   },
+   "moves": {
+      "message": "Κινήσεις"
+   },
+   "music": {
+      "message": "Μουσική"
+   },
+   "myWebsites": {
+      "message": "ΟΙ ΙΣΤΟΤΟΠΟΙ ΜΟΥ"
+   },
+   "never": {
+      "message": "Ποτέ"
+   },
+   "newBestTime": {
+      "message": "ΝΕΟΣ ΚΑΛΥΤΕΡΟΣ ΧΡΟΝΟΣ!"
+   },
+   "newNote": {
+      "message": "Νέα σημείωση"
+   },
+   "news": {
+      "message": "Ειδήσεις"
+   },
+   "newsDescription": {
+      "message": "Λάβετε τις τελευταίες ειδήσεις και δημοφιλή ρεπορτάζ από όλο τον κόσμο."
+   },
+   "nextLevel": {
+      "message": "Επόμενο επίπεδο"
+   },
+   "noClipboardItems": {
+      "message": "Δεν βρέθηκαν στοιχεία πρόχειρου."
+   },
+   "noMoveToUndo": {
+      "message": "Δεν υπάρχει κίνηση για αναίρεση."
+   },
+   "noNotesFound": {
+      "message": "Δεν βρέθηκαν σημειώσεις που να ταιριάζουν"
+   },
+   "noNotesYet": {
+      "message": "Δεν υπάρχουν σημειώσεις ακόμη"
+   },
+   "noTimezonesFound": {
+      "message": "Δεν βρέθηκαν ζώνες ώρας για"
+   },
+   "normal": {
+      "message": "Κανονική"
+   },
+   "notEnoughLetters": {
+      "message": "Δεν επαρκούν τα γράμματα"
+   },
+   "notes": {
+      "message": "Σημειώσεις"
+   },
+   "notesDescription": {
+      "message": "Καταγράψτε αμέσως τις σκέψεις σας! Κατεβάστε ιδέες και δημιουργήστε εύκολα λίστες."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Στα αριστερά"
+   },
+   "onTheRight": {
+      "message": "Στα δεξιά"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Ουγκιά"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "Π: Παύση/Συνέχιση παιχνιδιού"
+   },
+   "paletteName": {
+      "message": "Όνομα παλέτας"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Επικόλληση από πρόχειρο"
+   },
+   "pause": {
+      "message": "Παύση"
+   },
+   "paused": {
+      "message": "ΣΕ ΠΑΥΣΗ"
+   },
+   "pausedStatus": {
+      "message": "ΣΕ ΠΑΥΣΗ"
+   },
+   "pinItem": {
+      "message": "Καρφίτσωμα στοιχείου"
+   },
+   "pint": {
+      "message": "Πίντα"
+   },
+   "playAgain": {
+      "message": "Παίξε ξανά"
+   },
+   "playing": {
+      "message": "Σε παιχνίδι"
+   },
+   "pound": {
+      "message": "Λίβρα"
+   },
+   "powerUps": {
+      "message": "Power-up"
+   },
+   "precision": {
+      "message": "Ακρίβεια"
+   },
+   "pressSpaceToResume": {
+      "message": "Πατήστε κενό ή κάντε κλικ στο Συνέχιση για συνέχιση"
+   },
+   "pressure": {
+      "message": "Πίεση"
+   },
+   "preview": {
+      "message": "Προεπισκόπηση"
+   },
+   "published": {
+      "message": "Δημοσιεύτηκε"
+   },
+   "quart": {
+      "message": "Τέταρτο γαλονιού"
+   },
+   "ready": {
+      "message": "Έτοιμοι για παιχνίδι"
+   },
+   "realtimeConversion": {
+      "message": "Μετατροπή σε πραγματικό χρόνο με το πέρασμα του ποντικιού"
+   },
+   "red": {
+      "message": "Κόκκινο"
+   },
+   "remove": {
+      "message": "Κατάργηση"
+   },
+   "removeTimezone": {
+      "message": "Κατάργηση"
+   },
+   "reset": {
+      "message": "Επαναφορά"
+   },
+   "resetGame": {
+      "message": "Επαναφορά παιχνιδιού"
+   },
+   "resetStatistics": {
+      "message": "Επαναφορά στατιστικών"
+   },
+   "restart": {
+      "message": "Επανεκκίνηση"
+   },
+   "restartInstruction": {
+      "message": "Επανεκκίνηση: Έναρξη νέου παιχνιδιού"
+   },
+   "resume": {
+      "message": "Συνέχιση"
+   },
+   "saturation": {
+      "message": "Κορεσμός"
+   },
+   "savePalette": {
+      "message": "Αποθήκευση παλέτας"
+   },
+   "savedPalettes": {
+      "message": "Αποθηκευμένες παλέτες"
+   },
+   "score": {
+      "message": "Βαθμολογία"
+   },
+   "search": {
+      "message": "Αναζήτηση"
+   },
+   "searchClipboardItems": {
+      "message": "Αναζήτηση στοιχείων πρόχειρου..."
+   },
+   "searchForCity": {
+      "message": "Αναζήτηση για πόλη"
+   },
+   "searchForNote": {
+      "message": "Αναζήτηση"
+   },
+   "searchTimezone": {
+      "message": "Αναζήτηση ζώνης ώρας..."
+   },
+   "second": {
+      "message": "Δευτερόλεπτο"
+   },
+   "send": {
+      "message": "Αποστολή"
+   },
+   "settings": {
+      "message": "Ρυθμίσεις"
+   },
+   "showTooltips": {
+      "message": "Εμφάνιση επεξηγήσεων εργαλείων μετατροπής"
+   },
+   "sidePanelPosition": {
+      "message": "ΘΕΣΗ ΠΛΕΥΡΙΚΟΥ ΠΙΝΑΚΑ"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Αργή"
+   },
+   "smartConverterDescription": {
+      "message": "Εντοπίζει αυτόματα τιμές νομισμάτων σε ιστοσελίδες και δείχνει μετατροπές όταν περνάει το ποντίκι από πάνω. Λειτουργεί σε κάθε ιστότοπο με πληροφορίες τιμής."
+   },
+   "smartConverterDisabled": {
+      "message": "Απενεργοποιήθηκε ο έξυπνος μετατροπέας μονάδων"
+   },
+   "smartConverterEnabled": {
+      "message": "Ενεργοποιήθηκε ο έξυπνος μετατροπέας μονάδων"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Έξυπνος μετατροπέας μονάδων"
+   },
+   "snakeDescription": {
+      "message": "Κλασικό παιχνίδι φιδάκι με μοντέρνα χαρακτηριστικά"
+   },
+   "social": {
+      "message": "Μέσα κοινωνικής δικτύωσης"
+   },
+   "solitaireDescription": {
+      "message": "Κλασικό παιχνίδι με κάρτες Klondike"
+   },
+   "soundCues": {
+      "message": "Ηχητικές ενδείξεις"
+   },
+   "soundNotifications": {
+      "message": "Ειδοποιήσεις ήχου"
+   },
+   "spaceInstruction": {
+      "message": "Κενό: Παύση/Συνέχιση παιχνιδιού"
+   },
+   "speed": {
+      "message": "Speed"
+   },
+   "speedCategory": {
+      "message": "Speed"
+   },
+   "sponsored": {
+      "message": "Διαφημιστικό"
+   },
+   "sports": {
+      "message": "Αθλητικά"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Τετραγωνικό εκατοστό"
+   },
+   "squareFoot": {
+      "message": "Τετραγωνικό πόδι"
+   },
+   "squareInch": {
+      "message": "Τετραγωνική ίντσα"
+   },
+   "squareKilometer": {
+      "message": "Τετραγωνικό χιλιόμετρο"
+   },
+   "squareMeter": {
+      "message": "Τετραγωνικό μέτρο"
+   },
+   "standardTime": {
+      "message": "Τυπική ώρα"
+   },
+   "start": {
+      "message": "Έναρξη"
+   },
+   "statistics": {
+      "message": "Στατιστικά στοιχεία"
+   },
+   "statisticsReset": {
+      "message": "Επαναφορά στατιστικών"
+   },
+   "step1": {
+      "message": "1. Ενεργοποιήστε τον έξυπνο μετατροπέα μονάδων με τον παραπάνω διακόπτη"
+   },
+   "step2": {
+      "message": "2. Επισκεφθείτε κάθε ιστότοπο με τιμές νομισμάτων (π.χ. ιστότοπους αγορών, άρθρα ειδήσεων)"
+   },
+   "step3": {
+      "message": "3. Περάστε το ποντίκι πάνω από εντοπισμένες τιμές νομισμάτων για να δείτε μετατροπές στο νόμισμα βάσης"
+   },
+   "step4": {
+      "message": "4. Οι τιμές νομισμάτων θα επισημαίνονται με ένα διακεκομμένο περίγραμμα όταν εντοπίζονται"
+   },
+   "stone": {
+      "message": "Stone"
+   },
+   "stopwatchMode": {
+      "message": "Χρονόμετρο"
+   },
+   "supportsFormats": {
+      "message": "Υποστηρίζει πολλούς μορφότυπους αριθμών"
+   },
+   "swap": {
+      "message": "Ανταλλαγή"
+   },
+   "switchUnits": {
+      "message": "Αλλαγή μονάδων"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Θερμοκρασία"
+   },
+   "testConversionTriggered": {
+      "message": "Εκκίνηση δοκιμαστικής μετατροπής - ελέγξτε κάθε ιστοσελίδα με τιμές νομισμάτων!"
+   },
+   "testConverter": {
+      "message": "Δοκιμαστικός μετατροπέας"
+   },
+   "tetrisDescription": {
+      "message": "Κλασικό παιχνίδι παζλ όπου στοιβάζεις τουβλάκια"
+   },
+   "time": {
+      "message": "Ώρα"
+   },
+   "timeDuration": {
+      "message": "Ώρα"
+   },
+   "timerRootNotFound": {
+      "message": "Δεν βρέθηκε το στοιχείο ρίζας για τον Χρονοδιακόπτη. Διασφαλίστε ότι ένα στοιχείο με το αναγνωριστικό «ρίζα» υπάρχει στο calculator.html."
+   },
+   "to": {
+      "message": "Σε"
+   },
+   "toggleMode": {
+      "message": "Εναλλαγή σκοτεινής/φωτεινής λειτουργίας"
+   },
+   "ton": {
+      "message": "Τόνος"
+   },
+   "tooltipsDisabled": {
+      "message": "Οι επεξηγήσεις εργαλείων απενεργοποιήθηκαν"
+   },
+   "tooltipsEnabled": {
+      "message": "Οι επεξηγήσεις εργαλείων απενεργοποιήθηκαν"
+   },
+   "topNews": {
+      "message": "Κορυφαία Νέα"
+   },
+   "totalConversions": {
+      "message": "Σύνολο μετατροπών"
+   },
+   "travel": {
+      "message": "Ταξίδια"
+   },
+   "typeMessage": {
+      "message": "Πληκτρολογήστε ένα μήνυμα..."
+   },
+   "undo": {
+      "message": "Αναίρεση"
+   },
+   "undoDisabled": {
+      "message": "Η αναίρεση είναι απενεργοποιημένη."
+   },
+   "undoInstruction": {
+      "message": "Αναίρεση: Αναίρεση της τελευταίας κίνησης"
+   },
+   "unitConverter": {
+      "message": "Μετατροπέας μονάδων"
+   },
+   "unitConverterDescription": {
+      "message": "Ένας πολυχρηστικός μετατροπέας μονάδων βελτιστοποιημένος για συμπαγή κατακόρυφη διάταξη και χρήση εκτός σύνδεσης"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Δεν βρέθηκε το στοιχείο ρίζας για τον Μετατροπέα μονάδων. Διασφαλίστε ότι ένα στοιχείο με το αναγνωριστικό «ρίζα» υπάρχει στο unit-converter.html."
+   },
+   "unknown": {
+      "message": "Άγνωστο"
+   },
+   "unpinItem": {
+      "message": "Ξεκαρφίτσωμα στοιχείου"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Τα μη καρφιτσωμένα στοιχεία διαγράφηκαν"
+   },
+   "useAsPalette": {
+      "message": "Χρήση ως παλέτα"
+   },
+   "useClipboardPaste": {
+      "message": "Χρήση «Επικόλληση από πρόχειρο» για την προσθήκη στοιχείων στο ιστορικό σας."
+   },
+   "utcOffset": {
+      "message": "Απόκλιση από την ώρα UTC"
+   },
+   "utilities": {
+      "message": "Βοηθητικά προγράμματα"
+   },
+   "utilitiesDescription": {
+      "message": "Αποκτήστε γρήγορη πρόσβαση σε πρακτικά εργαλεία που απλοποιούν τις εργασίες σας και ενισχύουν την παραγωγικότητα."
+   },
+   "utility": {
+      "message": "Βοηθητικό πρόγραμμα"
+   },
+   "video": {
+      "message": "Βίντεο"
+   },
+   "volume": {
+      "message": "Όγκος"
+   },
+   "wallCollision": {
+      "message": "Σύγκρουση με τοίχο"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Εναλλακτικά πλήκτρα ελέγχου"
+   },
+   "weather": {
+      "message": "Καιρός"
+   },
+   "week": {
+      "message": "Εβδομάδα"
+   },
+   "weight": {
+      "message": "Βάρος"
+   },
+   "welcomeToChat": {
+      "message": "Καλώς ορίσατε στη συνομιλία!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Μαντέψτε μια λέξη με 5 γράμματα σε 6 προσπάθειες"
+   },
+   "worksOnAllSites": {
+      "message": "Λειτουργεί σε όλους τους ιστότοπους"
+   },
+   "worldClock": {
+      "message": "Παγκόσμιο ρολόι"
+   },
+   "worldClockDescription": {
+      "message": "Προβολή ώρας σε διαφορετικές ζώνες ώρας"
+   },
+   "x": {
+      "message": "Χ"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Γιάρδα"
+   },
+   "year": {
+      "message": "Έτος"
+   },
+   "youWin": {
+      "message": "ΚΕΡΔΙΣΑΤΕ!"
+   },
+   "youWon": {
+      "message": "Κερδίσατε!"
+   },
+   "youWonHeart": {
+      "message": "Κερδίσατε! ●"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "Descarga vídeos para ver sin conexión"
+   },
+   "appName": {
+      "message": "Descargador de vídeos"
+   },
+   "cancelDownloadText": {
+      "message": "Cancelar descarga"
+   },
+   "cancellingText": {
+      "message": "Cancelando..."
+   },
+   "closeText": {
+      "message": "Cerrar"
+   },
+   "continue": {
+      "message": "Continuar"
+   },
+   "copyright": {
+      "message": "© 2025 Gen Digital Inc. Todos los derechos reservados."
+   },
+   "download": {
+      "message": "Descargar"
+   },
+   "downloadAudioOnly": {
+      "message": "Descargar solo audio:"
+   },
+   "downloadComplete": {
+      "message": "Ha finalizado la descarga."
+   },
+   "downloadFailed": {
+      "message": "Error de descarga"
+   },
+   "downloadVideo": {
+      "message": "Descargar vídeo:"
+   },
+   "eulaConfirmation": {
+      "message": "Comprendo y acepto el EULA"
+   },
+   "eulaDescription": {
+      "message": "Al aceptar nuestro \u003Cdiv>\u003Ca target='blank' href='$link$'>Acuerdo de licencia de usuario final (EULA)\u003C/a>\u003C/div>, reconoces y aceptas que eres responsable de utilizar el Descargador de vídeos de conformidad con las correspondientes leyes de derechos de autor y los términos de uso de cualquier sitio web.",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "Revisa y acepta los términos de uso antes de descargar tu primer vídeo"
+   },
+   "extnInfoDescription": {
+      "message": "Descarga fácilmente tus vídeos favoritos en HD y audio de gran calidad."
+   },
+   "learnMore": {
+      "message": "Más información"
+   },
+   "moreInformation": {
+      "message": "Más información"
+   },
+   "noVideosFound": {
+      "message": "No hay vídeos para descargar"
+   },
+   "noVideosFoundDesc": {
+      "message": "Puede deberse a que no haya vídeos en la página o a que la resolución o el formato de los vídeos no sean compatibles."
+   },
+   "queued": {
+      "message": "En cola"
+   },
+   "showInFinder": {
+      "message": "Mostrar en el Finder"
+   },
+   "showInFolder": {
+      "message": "Mostrar en carpeta"
+   },
+   "tryAgain": {
+      "message": "Intentar de nuevo"
+   },
+   "ver": {
+      "message": "versión"
+   }
+}

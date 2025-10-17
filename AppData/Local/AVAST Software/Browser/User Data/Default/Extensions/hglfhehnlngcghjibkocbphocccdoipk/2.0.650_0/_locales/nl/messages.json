@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Voeg tegels samen om de 2048-tegel te bereiken"
+   },
+   "acre": {
+      "message": "Acre"
+   },
+   "addNewNote": {
+      "message": "Nieuwe notitie toevoegen"
+   },
+   "addTimezone": {
+      "message": "Tijdzone toevoegen"
+   },
+   "addToPalette": {
+      "message": "Aan palet toevoegen"
+   },
+   "addWebsiteLink": {
+      "message": "Link naar website toevoegen"
+   },
+   "allItemsCleared": {
+      "message": "Alle items gewist"
+   },
+   "alreadyAdded": {
+      "message": "Al toegevoegd"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Gebied"
+   },
+   "arrowKeysInstruction": {
+      "message": "Pijltjestoetsen: richting slang besturen"
+   },
+   "autos": {
+      "message": "Auto's"
+   },
+   "back": {
+      "message": "Terug"
+   },
+   "base64DataPlaceholder": {
+      "message": "Base64-gecodeerde gegevens zullen hier verschijnen..."
+   },
+   "base64EncodedData": {
+      "message": "Base64-gecodeerde gegevens:"
+   },
+   "baseCurrency": {
+      "message": "Basisvaluta"
+   },
+   "baseCurrencyChanged": {
+      "message": "Basisvaluta gewijzigd naar {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Klassiek brick-breaking arcadespel"
+   },
+   "breathingMode": {
+      "message": "Ademen"
+   },
+   "browser2048": {
+      "message": "2048 in de browser"
+   },
+   "browserBrickBreaker": {
+      "message": "Brick Breaker in de browser"
+   },
+   "browserFlappyBird": {
+      "message": "Flappy Bird in de browser"
+   },
+   "browserMinesweeper": {
+      "message": "Mijnenveger in de browser"
+   },
+   "browserSnake": {
+      "message": "Snake in de browser"
+   },
+   "browserSolitaire": {
+      "message": "Solitaire in de browser"
+   },
+   "browserTetris": {
+      "message": "Tetris in de browser"
+   },
+   "browserWordle": {
+      "message": "Wordle in de browser"
+   },
+   "by": {
+      "message": "Door"
+   },
+   "bytes": {
+      "message": "Bytes"
+   },
+   "calculator": {
+      "message": "Rekenmachine"
+   },
+   "calculatorDescription": {
+      "message": "Een eenvoudige rekenmachine met elementaire rekenkundige bewerkingen en geheugenfuncties"
+   },
+   "calculatorRootNotFound": {
+      "message": "Er is geen hoofdelement gevonden voor Rekenmachine. Zorg ervoor dat er een element met het ID 'root' bestaat in calculator.html."
+   },
+   "cancel": {
+      "message": "Annuleren"
+   },
+   "celsius": {
+      "message": "Celsius"
+   },
+   "centimeter": {
+      "message": "Centimeter"
+   },
+   "chat": {
+      "message": "Chatten"
+   },
+   "clear": {
+      "message": "Wissen"
+   },
+   "clearAllItems": {
+      "message": "Alle items wissen"
+   },
+   "clearHistory": {
+      "message": "Geschiedenis wissen"
+   },
+   "clearUnpinnedItems": {
+      "message": "Niet-gepinde items wissen"
+   },
+   "clickInstruction": {
+      "message": "Klikken: kaarten selecteren en verplaatsen"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Klik of druk op Spatie om te fladderen"
+   },
+   "clickStartToPlay": {
+      "message": "Klik op START om te spelen"
+   },
+   "clickToSelectFile": {
+      "message": "Klik om een bestand te selecteren"
+   },
+   "clipboardManager": {
+      "message": "Klembordmanager"
+   },
+   "clipboardManagerDescription": {
+      "message": "Een offline klembordtool die onlangs gekopieerde tekstfragmenten lokaal opslaat"
+   },
+   "clipboardNote": {
+      "message": "Opmerking:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Deze klembordmanager heeft klembordmachtigingen nodig om goed te werken."
+   },
+   "close": {
+      "message": "Sluiten"
+   },
+   "collapse": {
+      "message": "Samenvouwen"
+   },
+   "colorPicker": {
+      "message": "Kleurenkiezer"
+   },
+   "colorPickerDescription": {
+      "message": "Kies kleuren en creëer paletten"
+   },
+   "colorPickerTitle": {
+      "message": "Kleurenkiezer en paletmaker"
+   },
+   "colorSchemes": {
+      "message": "Kleurschema's"
+   },
+   "communication": {
+      "message": "Communicatie"
+   },
+   "confirmDelete": {
+      "message": "Verwijderen bevestigen"
+   },
+   "confirmDeleteMessage": {
+      "message": "Weet u zeker dat u dit klemborditem wilt verwijderen?"
+   },
+   "congratulations": {
+      "message": "Gefeliciteerd."
+   },
+   "conversionLoaded": {
+      "message": "Conversie geladen uit geschiedenis"
+   },
+   "convert": {
+      "message": "Omzetten"
+   },
+   "copied": {
+      "message": "Gekopieerd."
+   },
+   "copiedToClipboard": {
+      "message": "Naar klembord gekopieerd."
+   },
+   "copiedToClipboardValue": {
+      "message": "{0} gekopieerd naar klembord."
+   },
+   "copyBase64": {
+      "message": "Base64 kopiëren"
+   },
+   "copyDataOnly": {
+      "message": "Alleen gegevens kopiëren"
+   },
+   "copyHex": {
+      "message": "HEX kopiëren"
+   },
+   "copyHsl": {
+      "message": "HSL kopiëren"
+   },
+   "copyRgb": {
+      "message": "RGB kopiëren"
+   },
+   "copyToClipboard": {
+      "message": "Naar klembord kopiëren"
+   },
+   "copyToClipboardAction": {
+      "message": "Naar klembord kopiëren"
+   },
+   "cup": {
+      "message": "Cup"
+   },
+   "currenciesFound": {
+      "message": "Gevonden valuta"
+   },
+   "currentPalette": {
+      "message": "Huidig palet"
+   },
+   "currentTime": {
+      "message": "Huidige tijd"
+   },
+   "custom": {
+      "message": "Aangepast:"
+   },
+   "customize": {
+      "message": "Aanpassen"
+   },
+   "customizeDescription": {
+      "message": "Maak uw browser uniek en pas het deelvenster aan zoals u wilt."
+   },
+   "day": {
+      "message": "Dag"
+   },
+   "daysAgo": {
+      "message": "{0}d geleden"
+   },
+   "deals": {
+      "message": "Aanbiedingen"
+   },
+   "dealsDescription": {
+      "message": "Profiteer van de beste dagaanbiedingen en bespaar flink: ontdek elke dag nieuwe aanbiedingen."
+   },
+   "delete": {
+      "message": "Verwijderen"
+   },
+   "deleteItem": {
+      "message": "Item verwijderen"
+   },
+   "deleteNote": {
+      "message": "Notitie verwijderen"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Detecteert meer dan 50 valuta en symbolen"
+   },
+   "disabled": {
+      "message": "Uitgeschakeld"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Dubbelklikken: kaart automatisch naar stapel verplaatsen"
+   },
+   "dragInstruction": {
+      "message": "Slepen: kaarten verplaatsen tussen kolommen"
+   },
+   "dstActive": {
+      "message": "DST actief"
+   },
+   "edit": {
+      "message": "Bewerken"
+   },
+   "enabled": {
+      "message": "Ingeschakeld"
+   },
+   "energy": {
+      "message": "Energie"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/klikken: bal lanceren"
+   },
+   "entertainment": {
+      "message": "Entertainment"
+   },
+   "error": {
+      "message": "Fout"
+   },
+   "errorLoadingNews": {
+      "message": "Fout bij laden van nieuws"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Uitademen:"
+   },
+   "extShortDesc": {
+      "message": "Zijvenster-extensie van browser"
+   },
+   "extTitle": {
+      "message": "Zijvenster-extensie"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Fahrenheit"
+   },
+   "failedToCopy": {
+      "message": "Kan niet naar klembord kopiëren"
+   },
+   "failedToLoadNews": {
+      "message": "Kan nieuws niet laden"
+   },
+   "failedToLoadSettings": {
+      "message": "Kan instellingen niet laden"
+   },
+   "failedToReadClipboard": {
+      "message": "Kan het klembord niet lezen. Controleer de machtigingen."
+   },
+   "failedToResetStats": {
+      "message": "Kan statistieken niet resetten"
+   },
+   "failedToSaveSettings": {
+      "message": "Kan instellingen niet opslaan"
+   },
+   "failedToUpdateConverter": {
+      "message": "Kan eenheidconverter niet bijwerken"
+   },
+   "fast": {
+      "message": "Snel"
+   },
+   "featured": {
+      "message": "Aanbevolen"
+   },
+   "features": {
+      "message": "Functies"
+   },
+   "feetPerSecond": {
+      "message": "Feet/seconde"
+   },
+   "fileName": {
+      "message": "Bestandsnaam:"
+   },
+   "fileSize": {
+      "message": "Bestandsgrootte:"
+   },
+   "fileSizeBase64": {
+      "message": "Bestandsgrootte en Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Converteer tekst en afbeeldingen naar base64 en bereken bestandsgroottes"
+   },
+   "fileType": {
+      "message": "Bestandstype:"
+   },
+   "finalScore": {
+      "message": "Eindscore"
+   },
+   "finance": {
+      "message": "Financiën"
+   },
+   "flappyBirdDescription": {
+      "message": "Begeleid een vogel door krappe openingen tussen pijpen"
+   },
+   "fluidOunce": {
+      "message": "Fluid Ounce"
+   },
+   "focusTimer": {
+      "message": "Focustimer"
+   },
+   "focusTimerDescription": {
+      "message": "Pomodoro-timer, ademhalingsbegeleiding en stopwatchtools voor productiviteit en mindfulness"
+   },
+   "foot": {
+      "message": "Foot"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Gratis verzending bij Amazon"
+   },
+   "from": {
+      "message": "Van"
+   },
+   "gallon": {
+      "message": "Gallon (US)"
+   },
+   "gameControls": {
+      "message": "Spelbesturing"
+   },
+   "gameOver": {
+      "message": "Game over"
+   },
+   "gameOverExclamation": {
+      "message": "Game over."
+   },
+   "gameOverExclamationMark": {
+      "message": "GAME OVER"
+   },
+   "gameOverMessage": {
+      "message": "Game over"
+   },
+   "gameOverStatus": {
+      "message": "Game over"
+   },
+   "gameOverWordWas": {
+      "message": "Game over. Het woord was "
+   },
+   "gamePaused": {
+      "message": "Game gepauzeerd"
+   },
+   "gameReset": {
+      "message": "Game resetten"
+   },
+   "gameStats": {
+      "message": "Game-statistieken"
+   },
+   "games": {
+      "message": "Games"
+   },
+   "gamesDescription": {
+      "message": "Toe aan een pauze? Probeer onze minigames voor een snelle, ontspannende pauze."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gram"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Gezondheid"
+   },
+   "hectare": {
+      "message": "Hectare"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Hoogste score"
+   },
+   "highScoreLabel": {
+      "message": "Hoogste score: "
+   },
+   "history": {
+      "message": "Geschiedenis"
+   },
+   "historyCleared": {
+      "message": "Geschiedenis gewist"
+   },
+   "hold": {
+      "message": "Inhoud:"
+   },
+   "home": {
+      "message": "Startpagina"
+   },
+   "homeDescription": {
+      "message": "Slimmer zoeken vanaf het Deelvenster: snel zoekresultaten vergelijken en gemakkelijk internet verkennen."
+   },
+   "hour": {
+      "message": "Uur"
+   },
+   "hoursAgo": {
+      "message": "{0}u geleden"
+   },
+   "howToUse": {
+      "message": "Gebruiken"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Inch"
+   },
+   "info": {
+      "message": "Info"
+   },
+   "inhale": {
+      "message": "Inademen:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Item toegevoegd aan klembordgeschiedenis"
+   },
+   "itemAlreadyExists": {
+      "message": "Item bestaat al in het klembord"
+   },
+   "itemDeleted": {
+      "message": "Item verwijderd"
+   },
+   "itemPinUpdated": {
+      "message": "Pin-status van item bijgewerkt"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} items"
+   },
+   "justNow": {
+      "message": "Zojuist"
+   },
+   "kelvin": {
+      "message": "Kelvin"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilogram"
+   },
+   "kilometer": {
+      "message": "Kilometer"
+   },
+   "kilometersPerHour": {
+      "message": "Kilometer/uur"
+   },
+   "knot": {
+      "message": "Knoop"
+   },
+   "lap": {
+      "message": "Ronde"
+   },
+   "lapNumber": {
+      "message": "Ronde {0}"
+   },
+   "lastActivity": {
+      "message": "Laatste activiteit"
+   },
+   "lastModified": {
+      "message": "Laatst gewijzigd:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Pijltjes links/rechts: batje verplaatsen"
+   },
+   "length": {
+      "message": "Lengte"
+   },
+   "level": {
+      "message": "Level"
+   },
+   "levelComplete": {
+      "message": "Voltooid."
+   },
+   "levelCompleteStatus": {
+      "message": "Level voltooid."
+   },
+   "levelReady": {
+      "message": "Gereed."
+   },
+   "lifestyle": {
+      "message": "Lifestyle"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Licht en snel"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Liter"
+   },
+   "lives": {
+      "message": "Levens"
+   },
+   "loading": {
+      "message": "Laden..."
+   },
+   "loadingNews": {
+      "message": "Nieuws laden..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Timer loopen (Focus → Pauze)"
+   },
+   "loopTimer": {
+      "message": "Timer loopen (Focus → Pauze)"
+   },
+   "mainMenu": {
+      "message": "Hoofdmenu"
+   },
+   "maxFileSize": {
+      "message": "Maximale bestandsgrootte: 10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Meter"
+   },
+   "metersPerSecond": {
+      "message": "Meter/seconde"
+   },
+   "mile": {
+      "message": "Mijl"
+   },
+   "milesPerHour": {
+      "message": "Mijl/uur"
+   },
+   "milliliter": {
+      "message": "Milliliter"
+   },
+   "millimeter": {
+      "message": "Millimeter"
+   },
+   "minesweeperDescription": {
+      "message": "Klassiek puzzelspel waarbij u verborgen mijnen moet zien te vermijden"
+   },
+   "minute": {
+      "message": "Minuut"
+   },
+   "minutes": {
+      "message": "minuten"
+   },
+   "minutesAgo": {
+      "message": "{0}m geleden"
+   },
+   "month": {
+      "message": "Maand"
+   },
+   "moreDeals": {
+      "message": "Meer aanbiedingen"
+   },
+   "moreNews": {
+      "message": "Meer nieuws"
+   },
+   "moves": {
+      "message": "Zetten"
+   },
+   "music": {
+      "message": "Muziek"
+   },
+   "myWebsites": {
+      "message": "MIJN WEBSITES"
+   },
+   "never": {
+      "message": "Nooit"
+   },
+   "newBestTime": {
+      "message": "NIEUWE BESTE TIJD."
+   },
+   "newNote": {
+      "message": "Nieuwe notitie"
+   },
+   "news": {
+      "message": "Nieuws"
+   },
+   "newsDescription": {
+      "message": "Lees het laatste nieuws en trending verhalen van over de hele wereld."
+   },
+   "nextLevel": {
+      "message": "Volgende level"
+   },
+   "noClipboardItems": {
+      "message": "Geen klemborditems gevonden."
+   },
+   "noMoveToUndo": {
+      "message": "Geen zet om ongedaan te maken."
+   },
+   "noNotesFound": {
+      "message": "Geen overeenkomende notities gevonden"
+   },
+   "noNotesYet": {
+      "message": "Nog geen notities"
+   },
+   "noTimezonesFound": {
+      "message": "Geen tijdzones gevonden voor"
+   },
+   "normal": {
+      "message": "Normaal"
+   },
+   "notEnoughLetters": {
+      "message": "Niet genoeg letters"
+   },
+   "notes": {
+      "message": "Notities"
+   },
+   "notesDescription": {
+      "message": "Leg uw gedachten direct vast. Schrijf ideeën op en maak eenvoudig lijsten."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Links"
+   },
+   "onTheRight": {
+      "message": "Rechts"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Ons"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: game pauzeren/hervatten"
+   },
+   "paletteName": {
+      "message": "Paletnaam"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Plakken van klembord"
+   },
+   "pause": {
+      "message": "Pauzeren"
+   },
+   "paused": {
+      "message": "GEPAUZEERD"
+   },
+   "pausedStatus": {
+      "message": "GEPAUZEERD"
+   },
+   "pinItem": {
+      "message": "Item pinnen"
+   },
+   "pint": {
+      "message": "Pint"
+   },
+   "playAgain": {
+      "message": "Opnieuw spelen"
+   },
+   "playing": {
+      "message": "Aan het spelen"
+   },
+   "pound": {
+      "message": "Pond"
+   },
+   "powerUps": {
+      "message": "Power-ups"
+   },
+   "precision": {
+      "message": "Precisie"
+   },
+   "pressSpaceToResume": {
+      "message": "Druk op spatie of klik op Hervatten om te hervatten"
+   },
+   "pressure": {
+      "message": "Druk"
+   },
+   "preview": {
+      "message": "Voorbeeld"
+   },
+   "published": {
+      "message": "Gepubliceerd"
+   },
+   "quart": {
+      "message": "Quart"
+   },
+   "ready": {
+      "message": "Klaar om te spelen"
+   },
+   "realtimeConversion": {
+      "message": "Conversie in real time wanneer u ze met de cursor aanwijst"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Verwijderen"
+   },
+   "removeTimezone": {
+      "message": "Verwijderen"
+   },
+   "reset": {
+      "message": "Resetten"
+   },
+   "resetGame": {
+      "message": "Game resetten"
+   },
+   "resetStatistics": {
+      "message": "Statistieken resetten"
+   },
+   "restart": {
+      "message": "Opnieuw starten"
+   },
+   "restartInstruction": {
+      "message": "Opnieuw starten: nieuw spel starten"
+   },
+   "resume": {
+      "message": "Hervatten"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Palet opslaan"
+   },
+   "savedPalettes": {
+      "message": "Opgeslagen paletten"
+   },
+   "score": {
+      "message": "Score"
+   },
+   "search": {
+      "message": "Zoeken"
+   },
+   "searchClipboardItems": {
+      "message": "Klemborditems zoeken..."
+   },
+   "searchForCity": {
+      "message": "Stad zoeken"
+   },
+   "searchForNote": {
+      "message": "Zoeken"
+   },
+   "searchTimezone": {
+      "message": "Tijdzone zoeken…"
+   },
+   "second": {
+      "message": "Tweede"
+   },
+   "send": {
+      "message": "Verzenden"
+   },
+   "settings": {
+      "message": "Instellingen"
+   },
+   "showTooltips": {
+      "message": "Conversie-tooltips weergeven"
+   },
+   "sidePanelPosition": {
+      "message": "POSITIE DEELVENSTER"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Traag"
+   },
+   "smartConverterDescription": {
+      "message": "Detecteert automatisch valutawaarden op webpagina's en toont conversies wanneer u ze met de cursor aanwijst. Werkt op elke website met prijsinformatie."
+   },
+   "smartConverterDisabled": {
+      "message": "Slimme eenheidconverter uitgeschakeld"
+   },
+   "smartConverterEnabled": {
+      "message": "Slimme eenheidconverter ingeschakeld"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Slimme eenheidconverter"
+   },
+   "snakeDescription": {
+      "message": "Klassieke snake-game met moderne functies"
+   },
+   "social": {
+      "message": "Sociaal"
+   },
+   "solitaireDescription": {
+      "message": "Klassiek Klondike-kaartspel"
+   },
+   "soundCues": {
+      "message": "Geluidsaanwijzingen"
+   },
+   "soundNotifications": {
+      "message": "Geluidsmeldingen"
+   },
+   "spaceInstruction": {
+      "message": "Spatie: game pauzeren/hervatten"
+   },
+   "speed": {
+      "message": "Snelheid"
+   },
+   "speedCategory": {
+      "message": "Snelheid"
+   },
+   "sponsored": {
+      "message": "Gesponsord"
+   },
+   "sports": {
+      "message": "Sport"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Vierkante centimeter"
+   },
+   "squareFoot": {
+      "message": "Vierkante foot"
+   },
+   "squareInch": {
+      "message": "Vierkante inch"
+   },
+   "squareKilometer": {
+      "message": "Vierkante kilometer"
+   },
+   "squareMeter": {
+      "message": "Vierkante meter"
+   },
+   "standardTime": {
+      "message": "Standaardtijd"
+   },
+   "start": {
+      "message": "Start"
+   },
+   "statistics": {
+      "message": "Statistieken"
+   },
+   "statisticsReset": {
+      "message": "Statistieken resetten"
+   },
+   "step1": {
+      "message": "1. Schakel de Slimme eenheidconverter in met bovenstaande schakelaar"
+   },
+   "step2": {
+      "message": "2. Ga naar een willekeurige website met valutawaarden (bijv. webshops, nieuwsartikelen)"
+   },
+   "step3": {
+      "message": "3. Houd uw cursor boven gedetecteerde valutawaarden om conversies naar uw basisvaluta te zien"
+   },
+   "step4": {
+      "message": "4. Valutawaarden worden gemarkeerd met een gestippelde rand wanneer ze worden gedetecteerd"
+   },
+   "stone": {
+      "message": "Stone"
+   },
+   "stopwatchMode": {
+      "message": "Stopwatch"
+   },
+   "supportsFormats": {
+      "message": "Ondersteunt meerdere getalnotaties"
+   },
+   "swap": {
+      "message": "Wisselen"
+   },
+   "switchUnits": {
+      "message": "Eenheden wisselen"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Temperatuur"
+   },
+   "testConversionTriggered": {
+      "message": "Testconversie geactiveerd - controleer een willekeurige webpagina met valuta-waarden."
+   },
+   "testConverter": {
+      "message": "Testconverter"
+   },
+   "tetrisDescription": {
+      "message": "Klassiek blokkenstapelspel"
+   },
+   "time": {
+      "message": "Tijd"
+   },
+   "timeDuration": {
+      "message": "Tijd"
+   },
+   "timerRootNotFound": {
+      "message": "Er is geen hoofdelement gevonden voor Timer. Zorg ervoor dat er een element met het ID 'root' bestaat in timer.html."
+   },
+   "to": {
+      "message": "Naar"
+   },
+   "toggleMode": {
+      "message": "Wisselen tussen donkere en lichte modus"
+   },
+   "ton": {
+      "message": "Ton"
+   },
+   "tooltipsDisabled": {
+      "message": "Tooltips uitgeschakeld"
+   },
+   "tooltipsEnabled": {
+      "message": "Tooltips ingeschakeld"
+   },
+   "topNews": {
+      "message": "Topnieuws"
+   },
+   "totalConversions": {
+      "message": "Totaal aantal conversies"
+   },
+   "travel": {
+      "message": "Reizen"
+   },
+   "typeMessage": {
+      "message": "Een bericht schrijven..."
+   },
+   "undo": {
+      "message": "Ongedaan maken"
+   },
+   "undoDisabled": {
+      "message": "Ongedaan maken is uitgeschakeld."
+   },
+   "undoInstruction": {
+      "message": "Ongedaan maken: laatste zet ongedaan maken"
+   },
+   "unitConverter": {
+      "message": "Eenheidconverter"
+   },
+   "unitConverterDescription": {
+      "message": "Een universele eenheidconverter geoptimaliseerd voor een compacte verticale lay-out en offline gebruik"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Er is geen hoofdelement gevonden voor Eenheidconverter. Zorg ervoor dat er een element met het ID 'root' bestaat in unit-converter.html."
+   },
+   "unknown": {
+      "message": "Onbekend"
+   },
+   "unpinItem": {
+      "message": "Item pinnen ongedaan maken"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Niet-gepinde items gewist"
+   },
+   "useAsPalette": {
+      "message": "Gebruiken als palet"
+   },
+   "useClipboardPaste": {
+      "message": "Gebruik Plakken van klembord om items toe te voegen aan uw geschiedenis."
+   },
+   "utcOffset": {
+      "message": "UTC-offset"
+   },
+   "utilities": {
+      "message": "Hulpprogramma's"
+   },
+   "utilitiesDescription": {
+      "message": "Krijg snelle toegang tot praktische tools die uw taken vereenvoudigen en uw productiviteit verhogen."
+   },
+   "utility": {
+      "message": "Hulpmiddel"
+   },
+   "video": {
+      "message": "Video"
+   },
+   "volume": {
+      "message": "Volume"
+   },
+   "wallCollision": {
+      "message": "Muurbotsing"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: alternatieve besturing"
+   },
+   "weather": {
+      "message": "Weer"
+   },
+   "week": {
+      "message": "Week"
+   },
+   "weight": {
+      "message": "Gewicht"
+   },
+   "welcomeToChat": {
+      "message": "Welkom in het gesprek."
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Raad een woord van 5 letters in 6 pogingen"
+   },
+   "worksOnAllSites": {
+      "message": "Werkt op alle websites"
+   },
+   "worldClock": {
+      "message": "Wereldklok"
+   },
+   "worldClockDescription": {
+      "message": "Bekijk tijden in verschillende tijdzones"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Yard"
+   },
+   "year": {
+      "message": "Jaar"
+   },
+   "youWin": {
+      "message": "U WINT."
+   },
+   "youWon": {
+      "message": "U hebt gewonnen."
+   },
+   "youWonHeart": {
+      "message": "U hebt gewonnen. ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

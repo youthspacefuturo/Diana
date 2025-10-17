@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "کوکی کی رضامندی حل ہو گئی"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "خود بخود کوکیز کی اجازت کے بینرز اور پاپ اپس کو ہینڈل کرتا ہے"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "کوکیز کی اجازت کا منیجر"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "یہ صفحہ تبدیل کرنے کے لئے static/options.html میں ترمیم کریں!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "اختیارات کا صفحہ"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "رائے بھیجیں"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "کوکیز کی اجازت کا منیجر آف ہے"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "کوکیز کی اجازت کا منیجر آن ہے"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "حل شدہ کوکی بینرز: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

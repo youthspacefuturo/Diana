@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "รวมไทล์เข้าด้วยกันเพื่อไปให้ถึงไทล์ 2048"
+   },
+   "acre": {
+      "message": "เอเคอร์"
+   },
+   "addNewNote": {
+      "message": "เพิ่มโน้ตใหม่"
+   },
+   "addTimezone": {
+      "message": "เพิ่มเขตเวลา"
+   },
+   "addToPalette": {
+      "message": "เพิ่มไปยังจานสี"
+   },
+   "addWebsiteLink": {
+      "message": "เพิ่มลิงก์เว็บไซต์"
+   },
+   "allItemsCleared": {
+      "message": "ล้างรายการทั้งหมดแล้ว"
+   },
+   "alreadyAdded": {
+      "message": "เพิ่มแล้ว"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "พื้นที่"
+   },
+   "arrowKeysInstruction": {
+      "message": "ปุ่มลูกศร: ควบคุมทิศทางของงู"
+   },
+   "autos": {
+      "message": "อัตโนมัติ"
+   },
+   "back": {
+      "message": "ย้อนกลับ"
+   },
+   "base64DataPlaceholder": {
+      "message": "ข้อมูลที่เข้ารหัส Base64 จะแสดงที่นี่..."
+   },
+   "base64EncodedData": {
+      "message": "ข้อมูลที่เข้ารหัส Base64:"
+   },
+   "baseCurrency": {
+      "message": "สกุลเงินฐาน"
+   },
+   "baseCurrencyChanged": {
+      "message": "สกุลเงินฐานเปลี่ยนเป็น {0} แล้ว"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "เกมอาร์เคดทำลายอิฐสุดคลาสสิก"
+   },
+   "breathingMode": {
+      "message": "กำหนดลมหายใจ"
+   },
+   "browser2048": {
+      "message": "2048 บนเบราว์เซอร์"
+   },
+   "browserBrickBreaker": {
+      "message": "Brick Breaker บนเบราว์เซอร์"
+   },
+   "browserFlappyBird": {
+      "message": "Flappy Bird บนเบราว์เซอร์"
+   },
+   "browserMinesweeper": {
+      "message": "Minesweeper บนเบราว์เซอร์"
+   },
+   "browserSnake": {
+      "message": "เกมงูบนเบราว์เซอร์"
+   },
+   "browserSolitaire": {
+      "message": "Solitaire บนเบราว์เซอร์"
+   },
+   "browserTetris": {
+      "message": "Tetris บนเบราว์เซอร์"
+   },
+   "browserWordle": {
+      "message": "Wordle บนเบราว์เซอร์"
+   },
+   "by": {
+      "message": "โดย"
+   },
+   "bytes": {
+      "message": "ไบต์"
+   },
+   "calculator": {
+      "message": "เครื่องคิดเลข"
+   },
+   "calculatorDescription": {
+      "message": "เครื่องคิดเลขที่ใช้งานง่ายที่มาพร้อมฟังก์ชันการคำนวณทางคณิตศาสตร์ขั้นพื้นฐานและฟังก์ชันหน่วยความจำ"
+   },
+   "calculatorRootNotFound": {
+      "message": "ไม่พบ Root Element สำหรับเครื่องคิดเลข ตรวจสอบให้แน่ใจว่ามี Element ที่มี ID 'root' อยู่ใน calculator.html"
+   },
+   "cancel": {
+      "message": "ยกเลิก"
+   },
+   "celsius": {
+      "message": "เซลเซียส"
+   },
+   "centimeter": {
+      "message": "เซนติเมตร"
+   },
+   "chat": {
+      "message": "แชท"
+   },
+   "clear": {
+      "message": "ล้าง"
+   },
+   "clearAllItems": {
+      "message": "ล้างรายการทั้งหมด"
+   },
+   "clearHistory": {
+      "message": "ล้างประวัติ"
+   },
+   "clearUnpinnedItems": {
+      "message": "ล้างรายการที่ไม่ได้ปักหมุด"
+   },
+   "clickInstruction": {
+      "message": "คลิก: เลือกและย้ายไพ่"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "คลิกหรือ Space เพื่อตีปีก"
+   },
+   "clickStartToPlay": {
+      "message": "คลิก “เริ่ม” เพื่อเล่น"
+   },
+   "clickToSelectFile": {
+      "message": "คลิกเพื่อเลือกไฟล์"
+   },
+   "clipboardManager": {
+      "message": "ตัวจัดการคลิปบอร์ด"
+   },
+   "clipboardManagerDescription": {
+      "message": "เครื่องมือคลิปบอร์ดแบบออฟไลน์ที่จะจัดเก็บข้อความสั้นๆ ที่คัดลอกล่าสุดไว้ในเครื่อง"
+   },
+   "clipboardNote": {
+      "message": "ข้อพิจารณา:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "ตัวจัดการคลิปบอร์ดนี้ต้องการสิทธิ์เข้าถึงคลิปบอร์ดจึงจะทำงานได้อย่างถูกต้อง"
+   },
+   "close": {
+      "message": "ปิด"
+   },
+   "collapse": {
+      "message": "ยุบ"
+   },
+   "colorPicker": {
+      "message": "ตัวเลือกสี"
+   },
+   "colorPickerDescription": {
+      "message": "เลือกสีและสร้างจานสี"
+   },
+   "colorPickerTitle": {
+      "message": "ตัวเลือกสีและจานสี"
+   },
+   "colorSchemes": {
+      "message": "ชุดสี"
+   },
+   "communication": {
+      "message": "การสื่อสาร"
+   },
+   "confirmDelete": {
+      "message": "ยืนยันการลบ"
+   },
+   "confirmDeleteMessage": {
+      "message": "คุณแน่ใจหรือไม่ว่าต้องการลบรายการคลิปบอร์ดนี้"
+   },
+   "congratulations": {
+      "message": "ยินดีด้วย!"
+   },
+   "conversionLoaded": {
+      "message": "การแปลงที่โหลดจากประวัติ"
+   },
+   "convert": {
+      "message": "แปลง"
+   },
+   "copied": {
+      "message": "คัดลอกแล้ว!"
+   },
+   "copiedToClipboard": {
+      "message": "คัดลอกไปยังคลิปบอร์ดแล้ว!"
+   },
+   "copiedToClipboardValue": {
+      "message": "คัดลอก {0} ไปยังคลิปบอร์ดแล้ว!"
+   },
+   "copyBase64": {
+      "message": "คัดลอก Base64"
+   },
+   "copyDataOnly": {
+      "message": "คัดลอกเฉพาะข้อมูล"
+   },
+   "copyHex": {
+      "message": "คัดลอก HEX"
+   },
+   "copyHsl": {
+      "message": "คัดลอก HSL"
+   },
+   "copyRgb": {
+      "message": "คัดลอก RGB"
+   },
+   "copyToClipboard": {
+      "message": "คัดลอกไปยังคลิปบอร์ด"
+   },
+   "copyToClipboardAction": {
+      "message": "คัดลอกไปยังคลิปบอร์ด"
+   },
+   "cup": {
+      "message": "ถ้วยตวง"
+   },
+   "currenciesFound": {
+      "message": "สกุลเงินที่พบ"
+   },
+   "currentPalette": {
+      "message": "จานสีปัจจุบัน"
+   },
+   "currentTime": {
+      "message": "เวลาปัจจุบัน"
+   },
+   "custom": {
+      "message": "กำหนดเอง:"
+   },
+   "customize": {
+      "message": "ปรับแต่ง"
+   },
+   "customizeDescription": {
+      "message": "ปรับเบราว์เซอร์ให้เข้ากับสไตล์การใช้งานของคุณ - ปรับแต่งแผงด้านข้างให้ตรงกับสไตล์ของคุณ"
+   },
+   "day": {
+      "message": "วัน"
+   },
+   "daysAgo": {
+      "message": "{0} วันที่แล้ว"
+   },
+   "deals": {
+      "message": "ข้อเสนอ"
+   },
+   "dealsDescription": {
+      "message": "คว้าข้อเสนอที่ดีที่สุดของวันนี้ที่จะช่วยให้คุณประหยัดได้ครั้งใหญ่เลย - ลองดูข้อเสนอใหม่ๆ ที่จะมาทุกวัน"
+   },
+   "delete": {
+      "message": "ลบ"
+   },
+   "deleteItem": {
+      "message": "ลบรายการ"
+   },
+   "deleteNote": {
+      "message": "ลบโน้ต"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "ตรวจจับสกุลเงินและสัญลักษณ์ได้มากกว่า 50 รายการ"
+   },
+   "disabled": {
+      "message": "ปิดใช้งานแล้ว"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "คลิกสองครั้ง: ย้ายไพ่ไปที่ฐานโดยอัตโนมัติ"
+   },
+   "dragInstruction": {
+      "message": "ลาก: ย้ายไพ่ระหว่างคอลัมน์ต่างๆ"
+   },
+   "dstActive": {
+      "message": "เวลาออมแสง"
+   },
+   "edit": {
+      "message": "แก้ไข"
+   },
+   "enabled": {
+      "message": "เปิดใช้งานแล้ว"
+   },
+   "energy": {
+      "message": "พลังงาน"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/คลิก: ปล่อยลูกบอล"
+   },
+   "entertainment": {
+      "message": "ความบันเทิง"
+   },
+   "error": {
+      "message": "ข้อผิดพลาด"
+   },
+   "errorLoadingNews": {
+      "message": "เกิดข้อผิดพลาดในการโหลดข่าว"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "หายใจออก:"
+   },
+   "extShortDesc": {
+      "message": "ส่วนขยายแผงด้านข้างของเบราว์เซอร์"
+   },
+   "extTitle": {
+      "message": "ส่วนขยายแผงด้านข้าง"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "ฟาเรนไฮต์"
+   },
+   "failedToCopy": {
+      "message": "ไม่สามารถคัดลอกไปยังคลิปบอร์ดได้"
+   },
+   "failedToLoadNews": {
+      "message": "ไม่สามารถโหลดข่าวได้"
+   },
+   "failedToLoadSettings": {
+      "message": "ไม่สามารถโหลดการตั้งค่าได้"
+   },
+   "failedToReadClipboard": {
+      "message": "ไม่สามารถอ่านคลิปบอร์ดได้ โปรดตรวจสอบสิทธิ์"
+   },
+   "failedToResetStats": {
+      "message": "ไม่สามารถรีเซ็ตสถิติได้"
+   },
+   "failedToSaveSettings": {
+      "message": "ไม่สามารถบันทึกการตั้งค่าได้"
+   },
+   "failedToUpdateConverter": {
+      "message": "ไม่สามารถอัปเดตสถานะตัวแปลงได้"
+   },
+   "fast": {
+      "message": "เร็ว"
+   },
+   "featured": {
+      "message": "แนะนำ"
+   },
+   "features": {
+      "message": "คุณสมบัติ"
+   },
+   "feetPerSecond": {
+      "message": "ฟุต/วินาที"
+   },
+   "fileName": {
+      "message": "ชื่อไฟล์:"
+   },
+   "fileSize": {
+      "message": "ขนาดไฟล์:"
+   },
+   "fileSizeBase64": {
+      "message": "ขนาดไฟล์และ Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "แปลงข้อความและรูปภาพเป็น Base64 และคำนวณขนาดไฟล์"
+   },
+   "fileType": {
+      "message": "ประเภทไฟล์:"
+   },
+   "finalScore": {
+      "message": "สรุปคะแนน"
+   },
+   "finance": {
+      "message": "การเงิน"
+   },
+   "flappyBirdDescription": {
+      "message": "นำทางให้นกบินผ่านช่องแคบๆ ของท่อ"
+   },
+   "fluidOunce": {
+      "message": "ออนซ์ของเหลว"
+   },
+   "focusTimer": {
+      "message": "ตัวตั้งเวลาเพื่อช่วยโฟกัส"
+   },
+   "focusTimerDescription": {
+      "message": "ตัวตั้งเวลาที่ใช้เทคนิค Pomodoro, คู่มือแนะนำการกำหนดลมหายใจ และเครื่องมือจับเวลาเพื่อช่วยเพิ่มประสิทธิภาพในการทำงานและช่วยทำสมาธิ"
+   },
+   "foot": {
+      "message": "ฟุต"
+   },
+   "freeShippingAmazon": {
+      "message": "+ จัดส่งฟรีที่ Amazon"
+   },
+   "from": {
+      "message": "จาก"
+   },
+   "gallon": {
+      "message": "แกลลอน (อเมริกา)"
+   },
+   "gameControls": {
+      "message": "ตัวควบคุมเกม"
+   },
+   "gameOver": {
+      "message": "จบเกม"
+   },
+   "gameOverExclamation": {
+      "message": "จบเกม!"
+   },
+   "gameOverExclamationMark": {
+      "message": "จบเกม"
+   },
+   "gameOverMessage": {
+      "message": "จบเกม"
+   },
+   "gameOverStatus": {
+      "message": "จบเกม"
+   },
+   "gameOverWordWas": {
+      "message": "จบเกม! คำนั้นคือ "
+   },
+   "gamePaused": {
+      "message": "หยุดเกมชั่วคราวแล้ว"
+   },
+   "gameReset": {
+      "message": "รีเซ็ตเกมแล้ว"
+   },
+   "gameStats": {
+      "message": "สถิติเกม"
+   },
+   "games": {
+      "message": "เกม"
+   },
+   "gamesDescription": {
+      "message": "อยากหยุดพักสักหน่อยไหม ลองเล่นมินิเกมของเราที่จะช่วยให้คุณได้พักสั้นๆ ให้หายเหนื่อยเลย"
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "กรัม"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "สุขภาพ"
+   },
+   "hectare": {
+      "message": "เฮกตาร์"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "คะแนนสูง"
+   },
+   "highScoreLabel": {
+      "message": "คะแนนสูง: "
+   },
+   "history": {
+      "message": "ประวัติ"
+   },
+   "historyCleared": {
+      "message": "ล้างประวัติแล้ว"
+   },
+   "hold": {
+      "message": "กลั้นหายใจ:"
+   },
+   "home": {
+      "message": "หน้าแรก"
+   },
+   "homeDescription": {
+      "message": "ค้นหาได้ง่ายขึ้นจากแผงด้านข้าง ซึ่งจะช่วยให้คุณเปรียบเทียบผลการค้นหาได้อย่างรวดเร็ว แถมยังใช้งานเว็บได้อย่างง่ายดาย"
+   },
+   "hour": {
+      "message": "ชั่วโมง"
+   },
+   "hoursAgo": {
+      "message": "{0} ชั่วโมงที่แล้ว"
+   },
+   "howToUse": {
+      "message": "วิธีใช้"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "นิ้ว"
+   },
+   "info": {
+      "message": "ข้อมูล"
+   },
+   "inhale": {
+      "message": "หายใจเข้า:"
+   },
+   "itemAddedToClipboard": {
+      "message": "เพิ่มรายการไปยังประวัติคลิปบอร์ดแล้ว"
+   },
+   "itemAlreadyExists": {
+      "message": "มีรายการอยู่ในคลิปบอร์ดแล้ว"
+   },
+   "itemDeleted": {
+      "message": "ลบรายการแล้ว"
+   },
+   "itemPinUpdated": {
+      "message": "อัปเดตสถานะการปักหมุดรายการแล้ว"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} รายการ"
+   },
+   "justNow": {
+      "message": "ล่าสุดนี้"
+   },
+   "kelvin": {
+      "message": "เคลวิน"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "กิโลกรัม"
+   },
+   "kilometer": {
+      "message": "กิโลเมตร"
+   },
+   "kilometersPerHour": {
+      "message": "กิโลเมตร/ชั่วโมง"
+   },
+   "knot": {
+      "message": "นอต"
+   },
+   "lap": {
+      "message": "รอบ"
+   },
+   "lapNumber": {
+      "message": "รอบ {0}"
+   },
+   "lastActivity": {
+      "message": "กิจกรรมล่าสุด"
+   },
+   "lastModified": {
+      "message": "แก้ไขล่าสุด:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "ลูกศรซ้าย/ขวา: ย้ายไม้ตี"
+   },
+   "length": {
+      "message": "ความยาว"
+   },
+   "level": {
+      "message": "เลเวล"
+   },
+   "levelComplete": {
+      "message": "เรียบร้อย!"
+   },
+   "levelCompleteStatus": {
+      "message": "ผ่านด่านแล้ว!"
+   },
+   "levelReady": {
+      "message": "พร้อมแล้ว!"
+   },
+   "lifestyle": {
+      "message": "ไลฟ์สไตล์"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "ไม่กินพลังงานและรวดเร็ว"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "ลิตร"
+   },
+   "lives": {
+      "message": "ชีวิต"
+   },
+   "loading": {
+      "message": "กำลังโหลด..."
+   },
+   "loadingNews": {
+      "message": "กำลังโหลดข่าว..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "ตัวตั้งเวลาแบบวนซ้ำ (โฟกัส → พัก)"
+   },
+   "loopTimer": {
+      "message": "ตัวตั้งเวลาแบบวนซ้ำ (โฟกัส → พัก)"
+   },
+   "mainMenu": {
+      "message": "เมนูหลัก"
+   },
+   "maxFileSize": {
+      "message": "ขนาดไฟล์สูงสุด: 10MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "เมตร"
+   },
+   "metersPerSecond": {
+      "message": "เมตร/วินาที"
+   },
+   "mile": {
+      "message": "ไมล์"
+   },
+   "milesPerHour": {
+      "message": "ไมล์/ชั่วโมง"
+   },
+   "milliliter": {
+      "message": "มิลลิลิตร"
+   },
+   "millimeter": {
+      "message": "มิลลิเมตร"
+   },
+   "minesweeperDescription": {
+      "message": "เกมไขปริศนาสุดคลาสสิกที่คุณจะต้องหลบหลีกทุ่นระเบิดที่ซ่อนอยู่"
+   },
+   "minute": {
+      "message": "นาที"
+   },
+   "minutes": {
+      "message": "นาที"
+   },
+   "minutesAgo": {
+      "message": "{0} นาทีที่แล้ว"
+   },
+   "month": {
+      "message": "เดือน"
+   },
+   "moreDeals": {
+      "message": "ข้อเสนออื่นๆ"
+   },
+   "moreNews": {
+      "message": "ข่าวสารอื่นๆ"
+   },
+   "moves": {
+      "message": "เคลื่อนที่"
+   },
+   "music": {
+      "message": "เพลง"
+   },
+   "myWebsites": {
+      "message": "เว็บไซต์ของฉัน"
+   },
+   "never": {
+      "message": "ไม่ใช้อีกเลย"
+   },
+   "newBestTime": {
+      "message": "ทุบสถิติเวลาเล่น!"
+   },
+   "newNote": {
+      "message": "โน้ตใหม่"
+   },
+   "news": {
+      "message": "ข่าว"
+   },
+   "newsDescription": {
+      "message": "รับข่าวสารล่าสุดและเรื่องที่กำลังเป็นกระแสจากทั่วโลก"
+   },
+   "nextLevel": {
+      "message": "เลเวลต่อไป"
+   },
+   "noClipboardItems": {
+      "message": "ไม่พบรายการคลิปบอร์ด"
+   },
+   "noMoveToUndo": {
+      "message": "ไม่มีการเคลื่อนที่ที่เลิกทำได้"
+   },
+   "noNotesFound": {
+      "message": "ไม่พบโน้ตที่ตรงกัน"
+   },
+   "noNotesYet": {
+      "message": "ยังไม่มีโน้ต"
+   },
+   "noTimezonesFound": {
+      "message": "ไม่พบเขตเวลาสำหรับ"
+   },
+   "normal": {
+      "message": "ปกติ"
+   },
+   "notEnoughLetters": {
+      "message": "ตัวอักษรไม่เพียงพอ"
+   },
+   "notes": {
+      "message": "โน้ต"
+   },
+   "notesDescription": {
+      "message": "โน้ตความคิดของคุณไว้ได้ทันที! จดโน้ตไอเดียที่มีและสร้างลิสต์ได้ง่ายๆ"
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "ทางด้านซ้าย"
+   },
+   "onTheRight": {
+      "message": "ทางด้านขวา"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "ออนซ์"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: หยุดชั่วคราว/เล่นเกมต่อ"
+   },
+   "paletteName": {
+      "message": "ชื่อจานสี"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 วางจากคลิปบอร์ด"
+   },
+   "pause": {
+      "message": "หยุดชั่วคราว"
+   },
+   "paused": {
+      "message": "หยุดชั่วคราวแล้ว"
+   },
+   "pausedStatus": {
+      "message": "หยุดชั่วคราวแล้ว"
+   },
+   "pinItem": {
+      "message": "ปักหมุดรายการ"
+   },
+   "pint": {
+      "message": "ไพน์"
+   },
+   "playAgain": {
+      "message": "เล่นอีกครั้ง"
+   },
+   "playing": {
+      "message": "กำลังเล่น"
+   },
+   "pound": {
+      "message": "ปอนด์"
+   },
+   "powerUps": {
+      "message": "พาวเวอร์อัป"
+   },
+   "precision": {
+      "message": "ความแม่นยำ"
+   },
+   "pressSpaceToResume": {
+      "message": "กด Space หรือคลิก “ทำต่อ” เพื่อเล่นต่อ"
+   },
+   "pressure": {
+      "message": "ความดัน"
+   },
+   "preview": {
+      "message": "ดูตัวอย่าง"
+   },
+   "published": {
+      "message": "เผยแพร่แล้ว"
+   },
+   "quart": {
+      "message": "ควอท"
+   },
+   "ready": {
+      "message": "พร้อมเล่น"
+   },
+   "realtimeConversion": {
+      "message": "แปลงได้แบบเรียลไทม์เมื่อวางเมาส์ไว้เหนือค่านั้น"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "ลบออก"
+   },
+   "removeTimezone": {
+      "message": "ลบออก"
+   },
+   "reset": {
+      "message": "รีเซ็ต"
+   },
+   "resetGame": {
+      "message": "รีเซ็ตเกม"
+   },
+   "resetStatistics": {
+      "message": "รีเซ็ตสถิติ"
+   },
+   "restart": {
+      "message": "เริ่มใหม่"
+   },
+   "restartInstruction": {
+      "message": "เริ่มเกมใหม่: เริ่มเกมใหม่"
+   },
+   "resume": {
+      "message": "ทำต่อ"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "บันทึกจานสี"
+   },
+   "savedPalettes": {
+      "message": "จานสีที่บันทึกไว้"
+   },
+   "score": {
+      "message": "คะแนน"
+   },
+   "search": {
+      "message": "ค้นหา"
+   },
+   "searchClipboardItems": {
+      "message": "ค้นหารายการในคลิปบอร์ด..."
+   },
+   "searchForCity": {
+      "message": "ค้นหาเมือง"
+   },
+   "searchForNote": {
+      "message": "ค้นหา"
+   },
+   "searchTimezone": {
+      "message": "ค้นหาเขตเวลา..."
+   },
+   "second": {
+      "message": "วินาที"
+   },
+   "send": {
+      "message": "ส่ง"
+   },
+   "settings": {
+      "message": "การตั้งค่า"
+   },
+   "showTooltips": {
+      "message": "แสดงคำแนะนำในการแปลง"
+   },
+   "sidePanelPosition": {
+      "message": "ตำแหน่งของแผงด้านข้าง"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "ช้า"
+   },
+   "smartConverterDescription": {
+      "message": "ตรวจจับค่าสกุลเงินบนหน้าเว็บโดยอัตโนมัติ และแสดงการแปลงเมื่อเลื่อนเมาส์ไปไว้เหนือค่านั้น ใช้งานได้กับเว็บไซต์ที่มีข้อมูลราคา"
+   },
+   "smartConverterDisabled": {
+      "message": "ปิดใช้งานตัวแปลงหน่วยอัจฉริยะแล้ว"
+   },
+   "smartConverterEnabled": {
+      "message": "เปิดใช้ตัวแปลงหน่วยอัจฉริยะแล้ว"
+   },
+   "smartUnitConverter": {
+      "message": "💱 ตัวแปลงหน่วยอัจฉริยะ"
+   },
+   "snakeDescription": {
+      "message": "เกมงูคลาสสิกที่ปรับให้ดูทันสมัยขึ้น"
+   },
+   "social": {
+      "message": "โซเชียล"
+   },
+   "solitaireDescription": {
+      "message": "เกมไพ่ Classic Klondike"
+   },
+   "soundCues": {
+      "message": "สัญญาณเสียง"
+   },
+   "soundNotifications": {
+      "message": "การแจ้งเตือนด้วยเสียง"
+   },
+   "spaceInstruction": {
+      "message": "Space: หยุดชั่วคราว/เล่นเกมต่อ"
+   },
+   "speed": {
+      "message": "ความเร็ว"
+   },
+   "speedCategory": {
+      "message": "ความเร็ว"
+   },
+   "sponsored": {
+      "message": "ได้รับการสนับสนุน"
+   },
+   "sports": {
+      "message": "กีฬา"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "ตารางเซนติเมตร"
+   },
+   "squareFoot": {
+      "message": "ตารางฟุต"
+   },
+   "squareInch": {
+      "message": "ตารางนิ้ว"
+   },
+   "squareKilometer": {
+      "message": "ตารางกิโลเมตร"
+   },
+   "squareMeter": {
+      "message": "ตารางเมตร"
+   },
+   "standardTime": {
+      "message": "เวลามาตรฐาน"
+   },
+   "start": {
+      "message": "เริ่ม"
+   },
+   "statistics": {
+      "message": "สถิติ"
+   },
+   "statisticsReset": {
+      "message": "รีเซ็ตสถิติแล้ว"
+   },
+   "step1": {
+      "message": "1. เปิดใช้ตัวแปลงหน่วยอัจฉริยะโดยใช้ปุ่มสลับปิด/เปิดที่อยู่ด้านบน"
+   },
+   "step2": {
+      "message": "2. เข้าไปที่เว็บไซต์ที่มีค่าสกุลเงิน (เช่น เว็บไซต์ชอปปิ้งหรือบทความข่าว)"
+   },
+   "step3": {
+      "message": "3. วางเมาส์เหนือค่าสกุลเงินที่ตรวจพบเพื่อดูค่าที่แปลงเป็นสกุลเงินฐานของคุณ"
+   },
+   "step4": {
+      "message": "4. เมื่อระบบตรวจพบค่าสกุลเงินแล้ว ระบบจะไฮไลท์ค่านั้นด้วยเส้นขอบประ"
+   },
+   "stone": {
+      "message": "สโตน"
+   },
+   "stopwatchMode": {
+      "message": "นาฬิกาจับเวลา"
+   },
+   "supportsFormats": {
+      "message": "รองรับรูปแบบตัวเลขหลายรูปแบบ"
+   },
+   "swap": {
+      "message": "สลับ"
+   },
+   "switchUnits": {
+      "message": "สลับหน่วย"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "อุณหภูมิ"
+   },
+   "testConversionTriggered": {
+      "message": "เรียกใช้งานตัวทดสอบการแปลงแล้ว คุณสามารถตรวจสอบหน้าเว็บที่มีค่าสกุลเงินได้เลย!"
+   },
+   "testConverter": {
+      "message": "ตัวทดสอบการแปลง"
+   },
+   "tetrisDescription": {
+      "message": "เกมไขปริศนาเรียงบล็อกสุดคลาสสิก"
+   },
+   "time": {
+      "message": "เวลา"
+   },
+   "timeDuration": {
+      "message": "เวลา"
+   },
+   "timerRootNotFound": {
+      "message": "ไม่พบ Root Element สำหรับตัวตั้งเวลา ตรวจสอบให้แน่ใจว่ามี Element ที่มี ID 'root' อยู่ใน timer.html"
+   },
+   "to": {
+      "message": "เป็น"
+   },
+   "toggleMode": {
+      "message": "สลับปิด/เปิดโหมดมืด/สว่าง"
+   },
+   "ton": {
+      "message": "ตัน"
+   },
+   "tooltipsDisabled": {
+      "message": "ปิดใช้งานคำแนะนำเครื่องมือแล้ว"
+   },
+   "tooltipsEnabled": {
+      "message": "เปิดใช้งานคำแนะนำเครื่องมือแล้ว"
+   },
+   "topNews": {
+      "message": "ข่าวเด่น"
+   },
+   "totalConversions": {
+      "message": "การแปลงทั้งหมด"
+   },
+   "travel": {
+      "message": "ท่องเที่ยว"
+   },
+   "typeMessage": {
+      "message": "พิมพ์ข้อความ..."
+   },
+   "undo": {
+      "message": "เลิกทำ"
+   },
+   "undoDisabled": {
+      "message": "ปิดใช้งานการเลิกทำแล้ว"
+   },
+   "undoInstruction": {
+      "message": "เลิกทำ: ยกเลิกการเคลื่อนที่ครั้งล่าสุด"
+   },
+   "unitConverter": {
+      "message": "ตัวแปลงหน่วย"
+   },
+   "unitConverterDescription": {
+      "message": "ตัวแปลงหน่วยอเนกประสงค์ที่ปรับให้เหมาะสมสำหรับเลย์เอาต์แนวตั้งขนาดกะทัดรัดและการใช้งานแบบออฟไลน์"
+   },
+   "unitConverterRootNotFound": {
+      "message": "ไม่พบ Root Element สำหรับตัวแปลงหน่วย ตรวจสอบให้แน่ใจว่ามี Element ที่มี ID 'root' อยู่ใน unit-converter.html"
+   },
+   "unknown": {
+      "message": "ไม่ทราบ"
+   },
+   "unpinItem": {
+      "message": "ยกเลิกการปักหมุดรายการ"
+   },
+   "unpinnedItemsCleared": {
+      "message": "ล้างรายการที่ไม่ได้ปักหมุดแล้ว"
+   },
+   "useAsPalette": {
+      "message": "ใช้เป็นจานสี"
+   },
+   "useClipboardPaste": {
+      "message": "ใช้ \"Paste from Clipboard\" เพื่อเพิ่มรายการไปยังประวัติของคุณ"
+   },
+   "utcOffset": {
+      "message": "ออฟเซ็ต UTC"
+   },
+   "utilities": {
+      "message": "ยูทิลิตี้"
+   },
+   "utilitiesDescription": {
+      "message": "เข้าถึงเครื่องมือที่มีประโยชน์ได้อย่างรวดเร็วที่จะช่วยลดความซับซ้อนของงานคุณ พร้อมเพิ่มประสิทธิภาพในการทำงาน"
+   },
+   "utility": {
+      "message": "ยูทิลิตี้"
+   },
+   "video": {
+      "message": "วิดีโอ"
+   },
+   "volume": {
+      "message": "ปริมาตร"
+   },
+   "wallCollision": {
+      "message": "การชนกำแพง"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: ตัวควบคุมที่เลือกใช้ได้"
+   },
+   "weather": {
+      "message": "สภาพอากาศ"
+   },
+   "week": {
+      "message": "สัปดาห์"
+   },
+   "weight": {
+      "message": "น้ำหนัก"
+   },
+   "welcomeToChat": {
+      "message": "ยินดีต้อนรับสู่แชท!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "เดาคำที่มี 5 ตัวอักษรให้ถูกใน 6 ครั้ง"
+   },
+   "worksOnAllSites": {
+      "message": "ใช้งานได้กับทุกเว็บไซต์"
+   },
+   "worldClock": {
+      "message": "นาฬิกาเวลาโลก"
+   },
+   "worldClockDescription": {
+      "message": "ดูเวลาในเขตเวลาต่างๆ"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "หลา"
+   },
+   "year": {
+      "message": "ปี"
+   },
+   "youWin": {
+      "message": "คุณชนะแล้ว!"
+   },
+   "youWon": {
+      "message": "คุณชนะแล้ว!"
+   },
+   "youWonHeart": {
+      "message": "คุณชนะแล้ว! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

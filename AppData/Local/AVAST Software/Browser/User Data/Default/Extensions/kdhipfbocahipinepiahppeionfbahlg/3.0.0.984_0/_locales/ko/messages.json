@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "오프라인 확인용 비디오 다운로드"
+   },
+   "appName": {
+      "message": "비디오 다운로더"
+   },
+   "cancelDownloadText": {
+      "message": "다운로드 취소"
+   },
+   "cancellingText": {
+      "message": "취소 중..."
+   },
+   "closeText": {
+      "message": "닫기"
+   },
+   "continue": {
+      "message": "계속"
+   },
+   "copyright": {
+      "message": "© 2025 Gen Digital Inc. All rights reserved."
+   },
+   "download": {
+      "message": "다운로드"
+   },
+   "downloadAudioOnly": {
+      "message": "오디오 전용 다운로드:"
+   },
+   "downloadComplete": {
+      "message": "다운로드 완료!"
+   },
+   "downloadFailed": {
+      "message": "다운로드 실패"
+   },
+   "downloadVideo": {
+      "message": "비디오 다운로드:"
+   },
+   "eulaConfirmation": {
+      "message": "최종 사용자 라이센스 계약을 이해하고 이에 동의합니다."
+   },
+   "eulaDescription": {
+      "message": "당사의 \u003Cdiv>\u003Ca target='blank' href='$link$'>최종 사용자 라이선스 계약에 동의함으로써\u003C/a>\u003C/div>귀하는 비디오 다운로더를 관련 저작권법 및 모든 웹사이트의 이용 약관을 준수하여 사용할 책임이 있음을 인정하고 동의하는 것입니다.",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "첫 번째 동영상을 다운로드하기 전에 약관을 검토하고 동의하십시오."
+   },
+   "extnInfoDescription": {
+      "message": "원하는 동영상을 HD 및 고품질 오디오 형식으로 손쉽게 다운로드하십시오."
+   },
+   "learnMore": {
+      "message": "자세히 알아보기"
+   },
+   "moreInformation": {
+      "message": "자세한 정보"
+   },
+   "noVideosFound": {
+      "message": "다운로드 가능한 비디오 없음"
+   },
+   "noVideosFoundDesc": {
+      "message": "페이지에 동영상이 존재하지 않거나, 지원되지 않는 동영상 해상도 또는 형식일 수 있습니다."
+   },
+   "queued": {
+      "message": "대기 중"
+   },
+   "showInFinder": {
+      "message": "파일 탐색기에서 보기"
+   },
+   "showInFolder": {
+      "message": "폴더에서 보기"
+   },
+   "tryAgain": {
+      "message": "다시 시도"
+   },
+   "ver": {
+      "message": "버전"
+   }
+}

@@ -1,0 +1,38 @@
+{
+    "PinSettings": {
+        "IconCacheUpdated": "true"
+    },
+    "Windows": {
+        "1": {
+            "RestorePosition": {
+                "rcNormal": {
+                    "x": "224",
+                    "y": "210",
+                    "width": "1440",
+                    "height": "810"
+                },
+                "rcWork": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "1920",
+                    "height": "1020"
+                },
+                "dpi": "120",
+                "showCmd": "1",
+                "flags": "0",
+                "arrangeRect": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "0",
+                    "height": "0"
+                },
+                "margins": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "0",
+                    "height": "0"
+                }
+            }
+        }
+    }
+}

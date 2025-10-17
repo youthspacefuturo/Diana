@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Ühenda ruudud, et jõuda ruuduni 2048"
+   },
+   "acre": {
+      "message": "Aaker"
+   },
+   "addNewNote": {
+      "message": "Lisa uus märge"
+   },
+   "addTimezone": {
+      "message": "Lisa ajavöönd"
+   },
+   "addToPalette": {
+      "message": "Lisa paletile"
+   },
+   "addWebsiteLink": {
+      "message": "Lisa veebilehe link"
+   },
+   "allItemsCleared": {
+      "message": "Kõik üksused on puhastatud"
+   },
+   "alreadyAdded": {
+      "message": "Juba lisatud"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Piirkond"
+   },
+   "arrowKeysInstruction": {
+      "message": "Nooleklahvid: Kontrolli ussi suunda"
+   },
+   "autos": {
+      "message": "Automaatsed"
+   },
+   "back": {
+      "message": "Tagasi"
+   },
+   "base64DataPlaceholder": {
+      "message": "Base64 kodeeritud andmed ilmuvad siia..."
+   },
+   "base64EncodedData": {
+      "message": "Base64 kodeeritud andmed:"
+   },
+   "baseCurrency": {
+      "message": "Baasvaluuta"
+   },
+   "baseCurrencyChanged": {
+      "message": "Baasvaluuta muudetud {0}ks"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Klassikaline telliskivipurustaja arkaadmäng"
+   },
+   "breathingMode": {
+      "message": "Hingamine"
+   },
+   "browser2048": {
+      "message": "Brauseri mäng 2048"
+   },
+   "browserBrickBreaker": {
+      "message": "Brauseri mäng Brick Breaker"
+   },
+   "browserFlappyBird": {
+      "message": "Brauseri mäng Flappy Bird"
+   },
+   "browserMinesweeper": {
+      "message": "Brauseri mäng Minesweeper"
+   },
+   "browserSnake": {
+      "message": "Brauseri ussimäng"
+   },
+   "browserSolitaire": {
+      "message": "Brauseri mäng Solitaire"
+   },
+   "browserTetris": {
+      "message": "Brauseri mäng Tetris"
+   },
+   "browserWordle": {
+      "message": "Brauseri mäng Wordle"
+   },
+   "by": {
+      "message": "Kelle poolt"
+   },
+   "bytes": {
+      "message": "Baidid"
+   },
+   "calculator": {
+      "message": "Kalkulaator"
+   },
+   "calculatorDescription": {
+      "message": "Lihtne kalkulaator põhiliste aritmeetiliste toimingute ja mälufunktsioonidega"
+   },
+   "calculatorRootNotFound": {
+      "message": "Kalkulaatori juurelemendi leidmine nurjus. Veendu, et lehel calculator.html on olemas ID juurelement."
+   },
+   "cancel": {
+      "message": "Tühista"
+   },
+   "celsius": {
+      "message": "Celsius"
+   },
+   "centimeter": {
+      "message": "Sentimeeter"
+   },
+   "chat": {
+      "message": "Vestlus"
+   },
+   "clear": {
+      "message": "Tühjenda"
+   },
+   "clearAllItems": {
+      "message": "Puhasta kõik üksused"
+   },
+   "clearHistory": {
+      "message": "Kustuta ajalugu"
+   },
+   "clearUnpinnedItems": {
+      "message": "Puhasta kinnitamata üksused"
+   },
+   "clickInstruction": {
+      "message": "Kliki: Vali ja liiguta kaarte"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Klõpsa või vajuta tühikut, et lüüa"
+   },
+   "clickStartToPlay": {
+      "message": "Mängimiseks klõpsa START"
+   },
+   "clickToSelectFile": {
+      "message": "Klõpsa faili valimiseks"
+   },
+   "clipboardManager": {
+      "message": "Lõikelaua haldur"
+   },
+   "clipboardManagerDescription": {
+      "message": "Ühenduseta lõikelaua tööriist, mis salvestab viimati kopeeritud tekstilõigud kohalikult"
+   },
+   "clipboardNote": {
+      "message": "Märge:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "See lõikelauahaldur vajab lõikelaua õigusi, et korralikult toimida."
+   },
+   "close": {
+      "message": "Sulge"
+   },
+   "collapse": {
+      "message": "Ahenda"
+   },
+   "colorPicker": {
+      "message": "Värvivalija"
+   },
+   "colorPickerDescription": {
+      "message": "Vali värve ja loo palette"
+   },
+   "colorPickerTitle": {
+      "message": "Color Picker & Palette Creator"
+   },
+   "colorSchemes": {
+      "message": "Värviskeemid"
+   },
+   "communication": {
+      "message": "Suhtlus"
+   },
+   "confirmDelete": {
+      "message": "Kinnita kustutamine"
+   },
+   "confirmDeleteMessage": {
+      "message": "Kas soovid selle lõikelaua üksuse kindlasti kustutada?"
+   },
+   "congratulations": {
+      "message": "Palju õnne!"
+   },
+   "conversionLoaded": {
+      "message": "Konverteerimine on laaditud ajaloost"
+   },
+   "convert": {
+      "message": "Konverteeri"
+   },
+   "copied": {
+      "message": "Kopeeritud!"
+   },
+   "copiedToClipboard": {
+      "message": "Kopeeritud lõikelauale!"
+   },
+   "copiedToClipboardValue": {
+      "message": "{0} kopeeritud lõikelauale!"
+   },
+   "copyBase64": {
+      "message": "Kopeeri Base64"
+   },
+   "copyDataOnly": {
+      "message": "Kopeeri ainult andmed"
+   },
+   "copyHex": {
+      "message": "Kopeeri HEX"
+   },
+   "copyHsl": {
+      "message": "Kopeeri HSL"
+   },
+   "copyRgb": {
+      "message": "Kopeeri RGB"
+   },
+   "copyToClipboard": {
+      "message": "Kopeeri lõikelauale"
+   },
+   "copyToClipboardAction": {
+      "message": "Kopeeri lõikelauale"
+   },
+   "cup": {
+      "message": "Tass"
+   },
+   "currenciesFound": {
+      "message": "Leitud valuutad"
+   },
+   "currentPalette": {
+      "message": "Praegune palett"
+   },
+   "currentTime": {
+      "message": "Praegune aeg"
+   },
+   "custom": {
+      "message": "Kohandatud:"
+   },
+   "customize": {
+      "message": "Kohanda"
+   },
+   "customizeDescription": {
+      "message": "Muuda oma brauser enda omaks – kohanda külgpaneeli vastavalt oma stiilile."
+   },
+   "day": {
+      "message": "Päev"
+   },
+   "daysAgo": {
+      "message": "{0}d tagasi"
+   },
+   "deals": {
+      "message": "Pakkumised"
+   },
+   "dealsDescription": {
+      "message": "Haara tänased parimad pakkumised ja säästa suurelt - vaata uusi pakkumisi iga päev."
+   },
+   "delete": {
+      "message": "Kustuta"
+   },
+   "deleteItem": {
+      "message": "Kustuta üksus"
+   },
+   "deleteNote": {
+      "message": "Kustuta märge"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Tuvastab üle 50 valuuta ja sümboli"
+   },
+   "disabled": {
+      "message": "Keelatud"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Topeltklõps: Liiguta kaart automaatselt vundamenti"
+   },
+   "dragInstruction": {
+      "message": "Lohista: Liiguta kaarte kuhjade vahel"
+   },
+   "dstActive": {
+      "message": "DST aktiivne"
+   },
+   "edit": {
+      "message": "Muuda"
+   },
+   "enabled": {
+      "message": "Sisse lülitatud"
+   },
+   "energy": {
+      "message": "Energia"
+   },
+   "enterClickInstruction": {
+      "message": "Sisestusklahv/klõps: Vabasta pall"
+   },
+   "entertainment": {
+      "message": "Meelelahutus"
+   },
+   "error": {
+      "message": "Viga"
+   },
+   "errorLoadingNews": {
+      "message": "Viga uudiste laadimisel"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Hinga välja:"
+   },
+   "extShortDesc": {
+      "message": "Brauseri külgpaneeli laiendus"
+   },
+   "extTitle": {
+      "message": "Külgpaneeli laiendus"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Fahrenheit"
+   },
+   "failedToCopy": {
+      "message": "Lõikelauale kopeerimine nurjus"
+   },
+   "failedToLoadNews": {
+      "message": "Uudiste laadimine nurjus"
+   },
+   "failedToLoadSettings": {
+      "message": "Seadete laadimine nurjus"
+   },
+   "failedToReadClipboard": {
+      "message": "Lõikelaua lugemine nurjus. Palun kontrolli lube."
+   },
+   "failedToResetStats": {
+      "message": "Statistika lähtestamine nurjus"
+   },
+   "failedToSaveSettings": {
+      "message": "Seadete salvestamine nurjus"
+   },
+   "failedToUpdateConverter": {
+      "message": "Konverteri oleku uuendamine nurjus"
+   },
+   "fast": {
+      "message": "Kiire"
+   },
+   "featured": {
+      "message": "Esile tõstetud"
+   },
+   "features": {
+      "message": "Funktsioonid"
+   },
+   "feetPerSecond": {
+      "message": "Jalga sekundis"
+   },
+   "fileName": {
+      "message": "Faili nimi:"
+   },
+   "fileSize": {
+      "message": "Faili suurus:"
+   },
+   "fileSizeBase64": {
+      "message": "Faili suurus & Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Teisenda tekst ja pildid base64-ks ja arvuta failimahud"
+   },
+   "fileType": {
+      "message": "Faili tüüp:"
+   },
+   "finalScore": {
+      "message": "Lõppskoor"
+   },
+   "finance": {
+      "message": "Finantsid"
+   },
+   "flappyBirdDescription": {
+      "message": "Liiguta lind läbi kitsaste torupilude"
+   },
+   "fluidOunce": {
+      "message": "Vedelikuunts"
+   },
+   "focusTimer": {
+      "message": "Focus Timer"
+   },
+   "focusTimerDescription": {
+      "message": "Pomodoro taimer, hingamisjuhend ja stopper tootlikkuse ja tähelepanelikkuse suurendamiseks"
+   },
+   "foot": {
+      "message": "Jalg"
+   },
+   "freeShippingAmazon": {
+      "message": "+ tasuta saatmine Amazonis"
+   },
+   "from": {
+      "message": "Kust"
+   },
+   "gallon": {
+      "message": "Gallon (USA)"
+   },
+   "gameControls": {
+      "message": "Juhtnupud"
+   },
+   "gameOver": {
+      "message": "Mäng läbi"
+   },
+   "gameOverExclamation": {
+      "message": "Mäng läbi!"
+   },
+   "gameOverExclamationMark": {
+      "message": "MÄNG LÄBI"
+   },
+   "gameOverMessage": {
+      "message": "Mäng läbi"
+   },
+   "gameOverStatus": {
+      "message": "Mäng läbi"
+   },
+   "gameOverWordWas": {
+      "message": "Mäng läbi! Sõna oli "
+   },
+   "gamePaused": {
+      "message": "Mäng peatatud"
+   },
+   "gameReset": {
+      "message": "Mäng lähtestatud"
+   },
+   "gameStats": {
+      "message": "Mängu statistika"
+   },
+   "games": {
+      "message": "Mängud"
+   },
+   "gamesDescription": {
+      "message": "Vajad pausi? Proovi meie minimänge, et veeta veidi aega lõõgastavalt."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gramm"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Tervis"
+   },
+   "hectare": {
+      "message": "Hektar"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Rekord"
+   },
+   "highScoreLabel": {
+      "message": "Rekord: "
+   },
+   "history": {
+      "message": "Ajalugu"
+   },
+   "historyCleared": {
+      "message": "Ajalugu puhastatud"
+   },
+   "hold": {
+      "message": "Hoia kinni:"
+   },
+   "home": {
+      "message": "Avaleht"
+   },
+   "homeDescription": {
+      "message": "Otsi külgpaneelilt nutikamalt – võrdle kiiresti otsingutulemusi ja uuri veebi hõlpsasti."
+   },
+   "hour": {
+      "message": "Tund"
+   },
+   "hoursAgo": {
+      "message": "{0}h tagasi"
+   },
+   "howToUse": {
+      "message": "Kuidas kasutada"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Toll"
+   },
+   "info": {
+      "message": "Teave"
+   },
+   "inhale": {
+      "message": "Hinga sisse:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Üksus on lisatud lõikelaua ajalukku"
+   },
+   "itemAlreadyExists": {
+      "message": "Üksus on lõikelaual juba olemas"
+   },
+   "itemDeleted": {
+      "message": "Üksus on kustutatud"
+   },
+   "itemPinUpdated": {
+      "message": "Üksuse kinnitamise olek uuendatud"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} üksust"
+   },
+   "justNow": {
+      "message": "Just praegu"
+   },
+   "kelvin": {
+      "message": "Kelvin"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilogramm"
+   },
+   "kilometer": {
+      "message": "Kilomeeter"
+   },
+   "kilometersPerHour": {
+      "message": "Kilomeetrit tunnis"
+   },
+   "knot": {
+      "message": "Sõlm"
+   },
+   "lap": {
+      "message": "Ring"
+   },
+   "lapNumber": {
+      "message": "{0} ring"
+   },
+   "lastActivity": {
+      "message": "Viimane tegevus"
+   },
+   "lastModified": {
+      "message": "Viimati muudetud:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Vasak/parem nool: Liiguta mõla"
+   },
+   "length": {
+      "message": "Pikkus"
+   },
+   "level": {
+      "message": "Tase"
+   },
+   "levelComplete": {
+      "message": "Valmis!"
+   },
+   "levelCompleteStatus": {
+      "message": "Tase läbitud!"
+   },
+   "levelReady": {
+      "message": "Valmis!"
+   },
+   "lifestyle": {
+      "message": "Elustiil"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Kerge ja kiire"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Liiter"
+   },
+   "lives": {
+      "message": "Elud"
+   },
+   "loading": {
+      "message": "Laadimine..."
+   },
+   "loadingNews": {
+      "message": "Uudiste laadimine..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Loop Timer (keskendumine→ paus)"
+   },
+   "loopTimer": {
+      "message": "Loop Timer (keskendumine→ paus)"
+   },
+   "mainMenu": {
+      "message": "Peamenüü"
+   },
+   "maxFileSize": {
+      "message": "Faili maksimaalne suurus: 10MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Meeter"
+   },
+   "metersPerSecond": {
+      "message": "Meetrit sekundis"
+   },
+   "mile": {
+      "message": "Miil"
+   },
+   "milesPerHour": {
+      "message": "Miili tunnis"
+   },
+   "milliliter": {
+      "message": "Milliliiter"
+   },
+   "millimeter": {
+      "message": "Millimeeter"
+   },
+   "minesweeperDescription": {
+      "message": "Klassikaline puslemäng, kus tuleb vältida peidetud miine"
+   },
+   "minute": {
+      "message": "Minut"
+   },
+   "minutes": {
+      "message": "minutit"
+   },
+   "minutesAgo": {
+      "message": "{0}m tagasi"
+   },
+   "month": {
+      "message": "Kuu"
+   },
+   "moreDeals": {
+      "message": "Rohkem pakkumisi"
+   },
+   "moreNews": {
+      "message": "Rohkem uudiseid"
+   },
+   "moves": {
+      "message": "Käigud"
+   },
+   "music": {
+      "message": "Muusika"
+   },
+   "myWebsites": {
+      "message": "MINU VEEBILEHED"
+   },
+   "never": {
+      "message": "Mitte kunagi"
+   },
+   "newBestTime": {
+      "message": "UUS PARIM AEG!"
+   },
+   "newNote": {
+      "message": "Uus märge"
+   },
+   "news": {
+      "message": "Uudised"
+   },
+   "newsDescription": {
+      "message": "Hangi värskeimad uudised ja populaarsed lood kogu maailmast."
+   },
+   "nextLevel": {
+      "message": "Järgmine tase"
+   },
+   "noClipboardItems": {
+      "message": "Ei leitud ühtegi lõikelaua üksust."
+   },
+   "noMoveToUndo": {
+      "message": "Pole käiku, mida tagasi võtta."
+   },
+   "noNotesFound": {
+      "message": "Sobivaid märkmeid ei leitud"
+   },
+   "noNotesYet": {
+      "message": "Märkmeid veel pole"
+   },
+   "noTimezonesFound": {
+      "message": "Ajavööndeid ei leitud"
+   },
+   "normal": {
+      "message": "Normaalne"
+   },
+   "notEnoughLetters": {
+      "message": "Tähti pole piisavalt"
+   },
+   "notes": {
+      "message": "Märkmed"
+   },
+   "notesDescription": {
+      "message": "Jäädvusta oma mõtted kohe! Kirjuta ideed üles ja loo loendeid hõlpsalt."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Vasakul"
+   },
+   "onTheRight": {
+      "message": "Paremal"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Unts"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: Peata/jätka mängu"
+   },
+   "paletteName": {
+      "message": "Paleti nimi"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Kleebi lõikelaualt"
+   },
+   "pause": {
+      "message": "Peata"
+   },
+   "paused": {
+      "message": "PEATATUD"
+   },
+   "pausedStatus": {
+      "message": "PEATATUD"
+   },
+   "pinItem": {
+      "message": "Kinnita üksus"
+   },
+   "pint": {
+      "message": "Pint"
+   },
+   "playAgain": {
+      "message": "Mängi uuesti"
+   },
+   "playing": {
+      "message": "Mängin"
+   },
+   "pound": {
+      "message": "Nael"
+   },
+   "powerUps": {
+      "message": "Võimendused"
+   },
+   "precision": {
+      "message": "Täpsus"
+   },
+   "pressSpaceToResume": {
+      "message": "Vajuta tühikut või klõpsa Start, et jätkata"
+   },
+   "pressure": {
+      "message": "Surve"
+   },
+   "preview": {
+      "message": "Eelvaade"
+   },
+   "published": {
+      "message": "Avaldatud"
+   },
+   "quart": {
+      "message": "Kvart"
+   },
+   "ready": {
+      "message": "Valmis mängima"
+   },
+   "realtimeConversion": {
+      "message": "Reaalajas konverteerimine hiirega üle liikumisel"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Eemalda"
+   },
+   "removeTimezone": {
+      "message": "Eemalda"
+   },
+   "reset": {
+      "message": "Algseadista"
+   },
+   "resetGame": {
+      "message": "Lähtesta mäng"
+   },
+   "resetStatistics": {
+      "message": "Lähtesta statistika"
+   },
+   "restart": {
+      "message": "Taaskäivita"
+   },
+   "restartInstruction": {
+      "message": "Alusta uuesti: Alusta uut mängu"
+   },
+   "resume": {
+      "message": "Jätka"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Salvesta palett"
+   },
+   "savedPalettes": {
+      "message": "Salvestatud paletid"
+   },
+   "score": {
+      "message": "Skoor"
+   },
+   "search": {
+      "message": "Otsi"
+   },
+   "searchClipboardItems": {
+      "message": "Otsi lõikelaua üksusi..."
+   },
+   "searchForCity": {
+      "message": "Otsi linna"
+   },
+   "searchForNote": {
+      "message": "Otsi"
+   },
+   "searchTimezone": {
+      "message": "Otsi ajavööndit..."
+   },
+   "second": {
+      "message": "Sekund"
+   },
+   "send": {
+      "message": "Saada"
+   },
+   "settings": {
+      "message": "Seaded"
+   },
+   "showTooltips": {
+      "message": "Näita konverteerimistööriistu"
+   },
+   "sidePanelPosition": {
+      "message": "KÜLGPANEELI ASUKOHT"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Aeglane"
+   },
+   "smartConverterDescription": {
+      "message": "Tuvastab automaatselt veebilehtedel valuutade väärtused ja näitab konverteerimise tulemused hiirega üle liikumisel. Töötab igal veebilehel, kus on hinnateave."
+   },
+   "smartConverterDisabled": {
+      "message": "Smart Unit Converter keelatud"
+   },
+   "smartConverterEnabled": {
+      "message": "Smart Unit Converter lubatud"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Smart Unit Converter"
+   },
+   "snakeDescription": {
+      "message": "Klassikaline ussimäng kaasaegsete funktsioonidega"
+   },
+   "social": {
+      "message": "Sotsiaalmeedia"
+   },
+   "solitaireDescription": {
+      "message": "Klassikaline Klondike kaardimäng"
+   },
+   "soundCues": {
+      "message": "Heli märguanded"
+   },
+   "soundNotifications": {
+      "message": "Heli teavitused"
+   },
+   "spaceInstruction": {
+      "message": "Tühik: Peata/jätka mängu"
+   },
+   "speed": {
+      "message": "Kiirus"
+   },
+   "speedCategory": {
+      "message": "Kiirus"
+   },
+   "sponsored": {
+      "message": "Sponsoreeritud"
+   },
+   "sports": {
+      "message": "Sport"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Ruutsentimeeter"
+   },
+   "squareFoot": {
+      "message": "Ruutjalg"
+   },
+   "squareInch": {
+      "message": "Ruuttoll"
+   },
+   "squareKilometer": {
+      "message": "Ruutkilomeeter"
+   },
+   "squareMeter": {
+      "message": "Ruutmeeter"
+   },
+   "standardTime": {
+      "message": "Standardaeg"
+   },
+   "start": {
+      "message": "Käivita"
+   },
+   "statistics": {
+      "message": "Statistika"
+   },
+   "statisticsReset": {
+      "message": "Statistika lähtestatud"
+   },
+   "step1": {
+      "message": "1. Luba Smart Unit Converter kasutades ülaltoodud tumblerit"
+   },
+   "step2": {
+      "message": "2. Külasta kõiki valuutaväärtustega veebisaite (nt ostukeskused, uudisteartiklid)"
+   },
+   "step3": {
+      "message": "3. Liiguta hiir üle tuvastatud valuutaväärtuste, et näha konverteerimisi oma baasvaluutasse"
+   },
+   "step4": {
+      "message": "4. Valuuta väärtused tõstetakse tuvastamisel esile katkendliku joonega"
+   },
+   "stone": {
+      "message": "Kivi"
+   },
+   "stopwatchMode": {
+      "message": "Stopper"
+   },
+   "supportsFormats": {
+      "message": "Toetab mitut numbrivormingut"
+   },
+   "swap": {
+      "message": "Vaheta"
+   },
+   "switchUnits": {
+      "message": "Vaheta ühikuid"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Temperatuur"
+   },
+   "testConversionTriggered": {
+      "message": "Testkonverteerimine käivitatud – kontrolli kõiki veebilehti, kus on valuutade väärtused!"
+   },
+   "testConverter": {
+      "message": "Testi konverterit"
+   },
+   "tetrisDescription": {
+      "message": "Klassikaline klotside paigutamise puslemäng"
+   },
+   "time": {
+      "message": "Aeg"
+   },
+   "timeDuration": {
+      "message": "Aeg"
+   },
+   "timerRootNotFound": {
+      "message": "Taimeri juurelemendi leidmine nurjus. Veendu, et lehel timer.html on olemas ID „juurelement“"
+   },
+   "to": {
+      "message": "Kuhu"
+   },
+   "toggleMode": {
+      "message": "Tumeda/heleda režiimi vahetamine"
+   },
+   "ton": {
+      "message": "Tonn"
+   },
+   "tooltipsDisabled": {
+      "message": "Kohtspikrid keelatud"
+   },
+   "tooltipsEnabled": {
+      "message": "Kohtspikrid lubatud"
+   },
+   "topNews": {
+      "message": "Aktuaalsed uudised"
+   },
+   "totalConversions": {
+      "message": "Kokku konverteeritud"
+   },
+   "travel": {
+      "message": "Reisimine"
+   },
+   "typeMessage": {
+      "message": "Kirjuta sõnum..."
+   },
+   "undo": {
+      "message": "Ennista"
+   },
+   "undoDisabled": {
+      "message": "Tagasivõtmine on keelatud."
+   },
+   "undoInstruction": {
+      "message": "Võta tagasi: Võta tagasi viimane käik"
+   },
+   "unitConverter": {
+      "message": "Ühiku konverter"
+   },
+   "unitConverterDescription": {
+      "message": "Universaalne konverter, mis on optimeeritud kompaktseks vertikaalpaigutuseks ja võrguühenduseta kasutamiseks"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Ühiku konverteri juurelemendi leidmine nurjus. Veendu, et lehel unit-converter.html on olemas ID „juurelement“"
+   },
+   "unknown": {
+      "message": "Tundmatu"
+   },
+   "unpinItem": {
+      "message": "Eemalda üksus"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Kinnitamata üksused on puhastatud"
+   },
+   "useAsPalette": {
+      "message": "Kasuta paletina"
+   },
+   "useClipboardPaste": {
+      "message": "Kasuta “Kleebi lõikelaualt“, et lisada üksusi oma ajalukku."
+   },
+   "utcOffset": {
+      "message": "Koordineeritud maailmaaeg"
+   },
+   "utilities": {
+      "message": "Utiliidid"
+   },
+   "utilitiesDescription": {
+      "message": "Saa kiire juurdepääs praktilistele tööriistadele, mis lihtsustavad sinu ülesandeid ja suurendavad tootlikkust."
+   },
+   "utility": {
+      "message": "Utiliit"
+   },
+   "video": {
+      "message": "Video"
+   },
+   "volume": {
+      "message": "Helitugevus"
+   },
+   "wallCollision": {
+      "message": "Kokkupõrge seinaga"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Alternatiivsed juhtnupud:"
+   },
+   "weather": {
+      "message": "Ilm"
+   },
+   "week": {
+      "message": "Nädal"
+   },
+   "weight": {
+      "message": "Kaal"
+   },
+   "welcomeToChat": {
+      "message": "Tere tulemast vestlusesse!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Arva ära 5-täheline sõna kuue katsega"
+   },
+   "worksOnAllSites": {
+      "message": "Töötab kõikidel veebilehtedel"
+   },
+   "worldClock": {
+      "message": "Maailma kell"
+   },
+   "worldClockDescription": {
+      "message": "Vaata kellaaegu erinevates ajavööndites"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Jard"
+   },
+   "year": {
+      "message": "Aasta"
+   },
+   "youWin": {
+      "message": "SINU VÕIT!"
+   },
+   "youWon": {
+      "message": "Sa võitsid!"
+   },
+   "youWonHeart": {
+      "message": "Sa võitsid! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

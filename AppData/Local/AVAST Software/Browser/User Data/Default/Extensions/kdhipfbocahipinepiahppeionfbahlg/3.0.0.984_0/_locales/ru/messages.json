@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "Загружайте видео для просмотра в режиме офлайн"
+   },
+   "appName": {
+      "message": "Загрузчик видео"
+   },
+   "cancelDownloadText": {
+      "message": "Отменить загрузку"
+   },
+   "cancellingText": {
+      "message": "Отмена..."
+   },
+   "closeText": {
+      "message": "Закрыть"
+   },
+   "continue": {
+      "message": "Продолжить"
+   },
+   "copyright": {
+      "message": "© Gen Digital Inc., 2025. Все права защищены."
+   },
+   "download": {
+      "message": "Загрузить"
+   },
+   "downloadAudioOnly": {
+      "message": "Загрузить только аудио:"
+   },
+   "downloadComplete": {
+      "message": "Загрузка завершена!"
+   },
+   "downloadFailed": {
+      "message": "Не удалось загрузить"
+   },
+   "downloadVideo": {
+      "message": "Загрузить видео:"
+   },
+   "eulaConfirmation": {
+      "message": "Я понимаю и принимаю условия EULA"
+   },
+   "eulaDescription": {
+      "message": "Принимая условия нашего \u003Cdiv>\u003Ca target='blank' href='$link$'>Лицензионного соглашения с конечным пользователем (EULA),\u003C/a>\u003C/div>вы подтверждаете, что берете на себя ответственность за использование компонента «Загрузчик видео» в соответствии с применимым законодательством об авторских правах и условиями использования любого веб-сайта, а также соглашаетесь с этим.",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "Ознакомьтесь с условиями и примите их, прежде чем загрузить первое видео"
+   },
+   "extnInfoDescription": {
+      "message": "Загружайте любимые видео в формате HD и с высоким качеством звука без усилий."
+   },
+   "learnMore": {
+      "message": "Подробнее"
+   },
+   "moreInformation": {
+      "message": "Подробная информация"
+   },
+   "noVideosFound": {
+      "message": "Нет доступных для загрузки видео"
+   },
+   "noVideosFoundDesc": {
+      "message": "Возможно, видео отсутствуют на странице либо имеют разрешение или формат, которые не поддерживаются."
+   },
+   "queued": {
+      "message": "В очереди"
+   },
+   "showInFinder": {
+      "message": "Показать в файловом менеджере"
+   },
+   "showInFolder": {
+      "message": "Показать в папке"
+   },
+   "tryAgain": {
+      "message": "Повторить попытку"
+   },
+   "ver": {
+      "message": "Версия"
+   }
+}

@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "ΣΥΝΑΙΝΕΣΗ COOKIE ΕΠΙΛΥΘΗΚΕ"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Διαχειρίζεται αυτόματα τα πλαίσια και τα αναδυόμενα παράθυρα για τα cookie"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Διαχείριση συγκατάθεσης για cookie"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Επεξεργαστείτε το στοιχείο «static/options.html» για να αλλάξετε αυτήν τη σελίδα."
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Σελίδα επιλογών"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Αποστολή σχολίων"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Η Διαχείριση συγκατάθεσης για cookie είναι ανενεργή"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Η Διαχείριση συγκατάθεσης για cookie είναι ενεργή"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Πλαίσια cookie που επιλύθηκαν: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

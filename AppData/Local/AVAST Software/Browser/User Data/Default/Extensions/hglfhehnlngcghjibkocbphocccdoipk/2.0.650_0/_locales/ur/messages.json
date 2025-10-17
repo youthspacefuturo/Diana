@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "ٹائلوں کو ملا کر 2048 ٹائل تک پہنچیں"
+   },
+   "acre": {
+      "message": "ایکڑ"
+   },
+   "addNewNote": {
+      "message": "نیا نوٹ شامل کریں"
+   },
+   "addTimezone": {
+      "message": "ٹائم زون شامل کریں"
+   },
+   "addToPalette": {
+      "message": "رنگوں کے تختے میں شامل کریں"
+   },
+   "addWebsiteLink": {
+      "message": "ویب سائٹ لنک شامل کریں"
+   },
+   "allItemsCleared": {
+      "message": "تمام آئٹمز مٹائے گئے"
+   },
+   "alreadyAdded": {
+      "message": "پہلے سے شامل ہے"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "رقبہ"
+   },
+   "arrowKeysInstruction": {
+      "message": "تیر والے بٹن: سانپ کے رخ کو کنٹرول کرتے ہیں"
+   },
+   "autos": {
+      "message": "آٹوز"
+   },
+   "back": {
+      "message": "پيچھے"
+   },
+   "base64DataPlaceholder": {
+      "message": "Base64 انکوڈڈ ڈیٹا یہاں ظاہر ہو گا..."
+   },
+   "base64EncodedData": {
+      "message": "Base64 انکوڈڈ ڈیٹا:"
+   },
+   "baseCurrency": {
+      "message": "بنیادی کرنسی"
+   },
+   "baseCurrencyChanged": {
+      "message": "بنیادی کرنسی بدل کر {0} رکھ دی گئی"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Classic brick-breaking آرکیڈ گیم"
+   },
+   "breathingMode": {
+      "message": "تنفس"
+   },
+   "browser2048": {
+      "message": "براؤزر 2048"
+   },
+   "browserBrickBreaker": {
+      "message": "براؤزر Brick Breaker"
+   },
+   "browserFlappyBird": {
+      "message": "براؤزر Flappy Bird"
+   },
+   "browserMinesweeper": {
+      "message": "براؤزر Minesweeper"
+   },
+   "browserSnake": {
+      "message": "براؤزر Snake"
+   },
+   "browserSolitaire": {
+      "message": "براؤزر Solitaire"
+   },
+   "browserTetris": {
+      "message": "براؤزر Tetris"
+   },
+   "browserWordle": {
+      "message": "براؤزر Wordle"
+   },
+   "by": {
+      "message": "از"
+   },
+   "bytes": {
+      "message": "بائٹس"
+   },
+   "calculator": {
+      "message": "کیلکولیٹر"
+   },
+   "calculatorDescription": {
+      "message": "ریاضی کے بنیادی اعمال اور میموری فنکشنز پر مشتمل سادہ کیلکولیٹر"
+   },
+   "calculatorRootNotFound": {
+      "message": "کیلکولیٹر کے لئے روٹ عنصر نہیں تلاش کر سکے۔ یقینی بنائیں کہ calculator.html میں 'root' ID والا عنصر موجود ہو۔"
+   },
+   "cancel": {
+      "message": "منسوخ کریں"
+   },
+   "celsius": {
+      "message": "سیلسیس"
+   },
+   "centimeter": {
+      "message": "سینٹی میٹر"
+   },
+   "chat": {
+      "message": "چیٹ"
+   },
+   "clear": {
+      "message": "مٹائیں"
+   },
+   "clearAllItems": {
+      "message": "تمام آئٹمز مٹائیں"
+   },
+   "clearHistory": {
+      "message": "ہسٹری مٹائیں"
+   },
+   "clearUnpinnedItems": {
+      "message": "غیر پن شدہ آئٹمز مٹائیں"
+   },
+   "clickInstruction": {
+      "message": "کلک: کارڈز چنیں اور انہیں حرکت دیں"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "پھڑپھڑانے کے لئے کلک کریں یا اسپیس دبائیں"
+   },
+   "clickStartToPlay": {
+      "message": "کھیلنے کے لئے شروع کریں پر کلک کریں"
+   },
+   "clickToSelectFile": {
+      "message": "فائل چننے کے لئے کلک کریں"
+   },
+   "clipboardManager": {
+      "message": "کلپ بورڈ منیجر"
+   },
+   "clipboardManagerDescription": {
+      "message": "حالیہ کاپی کردہ متن کے اقتباسات کو مقامی سطح پر اسٹور کرنے والا آف لائن کلپ بورڈ ٹول"
+   },
+   "clipboardNote": {
+      "message": "نوٹ:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "اس کلپ بورڈ منیجر کو مناسب کام کرنے کے لئے کلپ بورڈ کی اجازتیں درکار ہیں۔"
+   },
+   "close": {
+      "message": "بند کريں"
+   },
+   "collapse": {
+      "message": "غائب کریں"
+   },
+   "colorPicker": {
+      "message": "کلر پکر"
+   },
+   "colorPickerDescription": {
+      "message": "رنگ چنیں اور رنگوں کے تختے بنائیں"
+   },
+   "colorPickerTitle": {
+      "message": "رنگ چننے اور رنگوں کا تختہ بنانے کا آلہ"
+   },
+   "colorSchemes": {
+      "message": "کلر اسکیمز"
+   },
+   "communication": {
+      "message": "مواصلات"
+   },
+   "confirmDelete": {
+      "message": "ڈیلیٹ کی تصدیق کریں"
+   },
+   "confirmDeleteMessage": {
+      "message": "کیا آپ واقعی اس کلپ بورڈ آئٹم کو ڈیلیٹ کرنا چاہتے ہیں؟"
+   },
+   "congratulations": {
+      "message": "مبارکباد!"
+   },
+   "conversionLoaded": {
+      "message": "ہسٹری سے کنورژن لوڈ کی گئی"
+   },
+   "convert": {
+      "message": "تبدیل کریں"
+   },
+   "copied": {
+      "message": "کاپی کر لیا گیا!"
+   },
+   "copiedToClipboard": {
+      "message": "کلپ بورڈ میں کاپى ہو گیا!"
+   },
+   "copiedToClipboardValue": {
+      "message": "{0} کو کلپ بورڈ میں کاپی کیا گیا!"
+   },
+   "copyBase64": {
+      "message": "Base64 کاپی کریں"
+   },
+   "copyDataOnly": {
+      "message": "صرف ڈیٹا کاپی کریں"
+   },
+   "copyHex": {
+      "message": "HEX کاپی کریں"
+   },
+   "copyHsl": {
+      "message": "HSL کاپی کریں"
+   },
+   "copyRgb": {
+      "message": "RGB کاپی کریں"
+   },
+   "copyToClipboard": {
+      "message": "کلپ بورڈ میں کاپى کريں"
+   },
+   "copyToClipboardAction": {
+      "message": "کلپ بورڈ میں کاپى کريں"
+   },
+   "cup": {
+      "message": "کپ"
+   },
+   "currenciesFound": {
+      "message": "پائی گئی کرنسیاں"
+   },
+   "currentPalette": {
+      "message": "موجودہ تختہ"
+   },
+   "currentTime": {
+      "message": "موجودہ وقت"
+   },
+   "custom": {
+      "message": "حسب ضرورت:"
+   },
+   "customize": {
+      "message": "مرضی کے مطابق بنائیں"
+   },
+   "customizeDescription": {
+      "message": "اپنے براؤزر میں اپناپن لائیں — سائیڈ پینل کو اپنے انداز کے مطابق حسب ضرورت بنائیں۔"
+   },
+   "day": {
+      "message": "دن"
+   },
+   "daysAgo": {
+      "message": "{0} دن قبل"
+   },
+   "deals": {
+      "message": "ڈیلز"
+   },
+   "dealsDescription": {
+      "message": "آج کی بہترین ڈیلز حاصل کریں اور بڑی بچت کریں — ہر روز نئی آفرز چیک کریں۔"
+   },
+   "delete": {
+      "message": "ڈیلیٹ کریں"
+   },
+   "deleteItem": {
+      "message": "آئٹم ڈیلیٹ کریں"
+   },
+   "deleteNote": {
+      "message": "نوٹ ڈیلیٹ کریں"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "50+ کرنسیوں اور علامات کا تعین کرتا ہے"
+   },
+   "disabled": {
+      "message": "غیر فعال شدہ"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "ڈبل کلک: کارڈ کو خود بخود بنیاد تک پہنچائیں"
+   },
+   "dragInstruction": {
+      "message": "ڈریگ: کارڈز کو ایک کالم سے دوسرے میں لے جائیں"
+   },
+   "dstActive": {
+      "message": "DST ایکٹو"
+   },
+   "edit": {
+      "message": "ترمیم کریں"
+   },
+   "enabled": {
+      "message": "فعال"
+   },
+   "energy": {
+      "message": "توانائی"
+   },
+   "enterClickInstruction": {
+      "message": "انٹر/کلک: گیند لانچ کریں"
+   },
+   "entertainment": {
+      "message": "تفریح"
+   },
+   "error": {
+      "message": "خرابی"
+   },
+   "errorLoadingNews": {
+      "message": "خبریں لوڈ کرنے میں خرابی"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "سانس باہر نکالیں:"
+   },
+   "extShortDesc": {
+      "message": "براؤزر کی سائیڈ پینل ایکسٹینشن"
+   },
+   "extTitle": {
+      "message": "سائیڈ پینل ایکسٹینشن"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "فارن ہائیٹ"
+   },
+   "failedToCopy": {
+      "message": "کلپ بورڈ میں کاپی نہیں ہوا"
+   },
+   "failedToLoadNews": {
+      "message": "خبریں لوڈ کرنے میں ناکامی"
+   },
+   "failedToLoadSettings": {
+      "message": "سیٹنگز لوڈ نہیں کر سکے"
+   },
+   "failedToReadClipboard": {
+      "message": "کلپ بورڈ نہیں پڑھ سکے۔ براہ کرم اجازتیں چیک کریں۔"
+   },
+   "failedToResetStats": {
+      "message": "اعداد و شمار رى سيٹ نہیں کر سکے"
+   },
+   "failedToSaveSettings": {
+      "message": "سیٹنگز محفوظ نہیں کر سکے"
+   },
+   "failedToUpdateConverter": {
+      "message": "کنورٹر کی حالت اپ ڈیٹ نہیں کر سکے"
+   },
+   "fast": {
+      "message": "تيز"
+   },
+   "featured": {
+      "message": "فیچر کردہ"
+   },
+   "features": {
+      "message": "فیچرز"
+   },
+   "feetPerSecond": {
+      "message": "فٹ/سیکنڈ"
+   },
+   "fileName": {
+      "message": "فائل کا نام:"
+   },
+   "fileSize": {
+      "message": "فائل کا سائز:"
+   },
+   "fileSizeBase64": {
+      "message": "فائل کا سائز اور Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "متن اور تصاویر کو base64 میں تبدیل کریں اور فائلوں کے سائز معلوم کریں"
+   },
+   "fileType": {
+      "message": "فائل کی قسم:"
+   },
+   "finalScore": {
+      "message": "آخری اسکور"
+   },
+   "finance": {
+      "message": "مالیات"
+   },
+   "flappyBirdDescription": {
+      "message": "پرندے کو تنگ پائپوں کے درمیان خلا سے گزاریں"
+   },
+   "fluidOunce": {
+      "message": "مائع اونس"
+   },
+   "focusTimer": {
+      "message": "فوکس ٹائمر"
+   },
+   "focusTimerDescription": {
+      "message": "پیداواری صلاحیت اور حاضر دماغی لئے پوموڈورو ٹائمر، تنفس کی گائیڈ اور اسٹاپ واچ ٹولز"
+   },
+   "foot": {
+      "message": "فٹ"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Amazon پر مفت شپنگ"
+   },
+   "from": {
+      "message": "سے"
+   },
+   "gallon": {
+      "message": "گیلن (یو ایس)"
+   },
+   "gameControls": {
+      "message": "گیم کنٹرولز"
+   },
+   "gameOver": {
+      "message": "کھیل ختم"
+   },
+   "gameOverExclamation": {
+      "message": "کھیل ختم!"
+   },
+   "gameOverExclamationMark": {
+      "message": "کھیل ختم"
+   },
+   "gameOverMessage": {
+      "message": "کھیل ختم"
+   },
+   "gameOverStatus": {
+      "message": "کھیل ختم"
+   },
+   "gameOverWordWas": {
+      "message": "کھیل ختم! لفظ تھا "
+   },
+   "gamePaused": {
+      "message": "گیم موقوف ہے"
+   },
+   "gameReset": {
+      "message": "گیم رى سيٹ کریں"
+   },
+   "gameStats": {
+      "message": "گیم کے اعداد و شمار"
+   },
+   "games": {
+      "message": "گیمز"
+   },
+   "gamesDescription": {
+      "message": "وقفہ چاہیے؟ مختصر و پرسکون وقفہ لینے کے لئے ہماری منی گیمز کھیل کر دیکھیں۔"
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "گرام"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "صحت"
+   },
+   "hectare": {
+      "message": "ہیکٹر"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "ہائی اسکور"
+   },
+   "highScoreLabel": {
+      "message": "ہائی اسکور: "
+   },
+   "history": {
+      "message": "ہسٹری"
+   },
+   "historyCleared": {
+      "message": "ہسٹری مٹائی گئی"
+   },
+   "hold": {
+      "message": "رکیں:"
+   },
+   "home": {
+      "message": "ہوم"
+   },
+   "homeDescription": {
+      "message": "سائیڈ پینل کے ذریعے بہتر سرچ کریں — تلاش کے نتائج کا فوری موازنہ کریں اور باآسانی ویب کا جائزہ لیں۔"
+   },
+   "hour": {
+      "message": "گھنٹہ"
+   },
+   "hoursAgo": {
+      "message": "{0} گھنٹے قبل"
+   },
+   "howToUse": {
+      "message": "کیسے استعمال کیا جائے"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "انچ"
+   },
+   "info": {
+      "message": "معلومات"
+   },
+   "inhale": {
+      "message": "سانس اندر کھینچیں:"
+   },
+   "itemAddedToClipboard": {
+      "message": "آئٹم کو کلپ بورڈ ہسٹری میں شامل کیا گیا"
+   },
+   "itemAlreadyExists": {
+      "message": "آئٹم پہلے سے کلپ بورڈ میں موجود ہے"
+   },
+   "itemDeleted": {
+      "message": "آئٹم ڈیلیٹ کیا گیا"
+   },
+   "itemPinUpdated": {
+      "message": "آئٹم پن اسٹیٹس اپ ڈیٹ ہوا"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} آئٹمز"
+   },
+   "justNow": {
+      "message": "بس ابھی"
+   },
+   "kelvin": {
+      "message": "کیلون"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "کلوگرام"
+   },
+   "kilometer": {
+      "message": "کلومیٹر"
+   },
+   "kilometersPerHour": {
+      "message": "کلومیٹر/گھنٹہ"
+   },
+   "knot": {
+      "message": "ناٹ"
+   },
+   "lap": {
+      "message": "دور"
+   },
+   "lapNumber": {
+      "message": "دور {0}"
+   },
+   "lastActivity": {
+      "message": "آخری سرگرمی"
+   },
+   "lastModified": {
+      "message": "آخری ترمیم:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "بائیں/دائیں تیر: پیڈل ہلائیں"
+   },
+   "length": {
+      "message": "لمبائی"
+   },
+   "level": {
+      "message": "لیول"
+   },
+   "levelComplete": {
+      "message": "مکمل ہوا!"
+   },
+   "levelCompleteStatus": {
+      "message": "لیول مکمل ہوا!"
+   },
+   "levelReady": {
+      "message": "تیار ہے!"
+   },
+   "lifestyle": {
+      "message": "طرز زندگی"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "کم وزن اور تیز رفتار"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "لیٹر"
+   },
+   "lives": {
+      "message": "لائیوز"
+   },
+   "loading": {
+      "message": "لوڈ ہو رہا ہے..."
+   },
+   "loadingNews": {
+      "message": "خبریں لوڈ کر رہے ہیں..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "لوپ ٹائمر (توجہ ← وقفہ)"
+   },
+   "loopTimer": {
+      "message": "لوپ ٹائمر (توجہ ← وقفہ)"
+   },
+   "mainMenu": {
+      "message": "مرکزی مینو"
+   },
+   "maxFileSize": {
+      "message": "فائل کا زیادہ سے زیادہ سائز: 10MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "میٹر"
+   },
+   "metersPerSecond": {
+      "message": "میٹر/سیکنڈ"
+   },
+   "mile": {
+      "message": "میل"
+   },
+   "milesPerHour": {
+      "message": "میل/گھنٹہ"
+   },
+   "milliliter": {
+      "message": "ملی لیٹر"
+   },
+   "millimeter": {
+      "message": "ملی میٹر"
+   },
+   "minesweeperDescription": {
+      "message": "کلاسک پزل گیم جس میں آپ چھپی ہوئی بارودی سرنگوں سے بچتے ہیں"
+   },
+   "minute": {
+      "message": "منٹ"
+   },
+   "minutes": {
+      "message": "منٹ"
+   },
+   "minutesAgo": {
+      "message": "{0} منٹ قبل"
+   },
+   "month": {
+      "message": "ماہ"
+   },
+   "moreDeals": {
+      "message": "مزید ڈیلز"
+   },
+   "moreNews": {
+      "message": "مزید خبریں"
+   },
+   "moves": {
+      "message": "مووز"
+   },
+   "music": {
+      "message": "موسیقی"
+   },
+   "myWebsites": {
+      "message": "میری ویب سائٹس"
+   },
+   "never": {
+      "message": "کبھی نہیں"
+   },
+   "newBestTime": {
+      "message": "نیا بہترین وقت!"
+   },
+   "newNote": {
+      "message": "نیا نوٹ"
+   },
+   "news": {
+      "message": "خبریں"
+   },
+   "newsDescription": {
+      "message": "دنیا بھر سے تازہ ترین خبریں اور مقبول واقعات حاصل کریں۔"
+   },
+   "nextLevel": {
+      "message": "اگلا لیول"
+   },
+   "noClipboardItems": {
+      "message": "کوئی کلپ بورڈ آئٹمز نہیں ملے۔"
+   },
+   "noMoveToUndo": {
+      "message": "کوئی موو نہیں جسے ان ڈو کیا جا سکے۔"
+   },
+   "noNotesFound": {
+      "message": "اس سے ملتے جلتے کوئی نوٹس نہیں ملے"
+   },
+   "noNotesYet": {
+      "message": "ابھی تک کوئی نوٹس نہیں ہیں"
+   },
+   "noTimezonesFound": {
+      "message": "اس کے لئے کوئی ٹائم زون نہیں ملا"
+   },
+   "normal": {
+      "message": "نارمل"
+   },
+   "notEnoughLetters": {
+      "message": "حروف کم ہیں"
+   },
+   "notes": {
+      "message": "نوٹس"
+   },
+   "notesDescription": {
+      "message": "اپنے خیالات فوراً نوٹ کریں! خیالات لکھیں اور باآسانی فہرستیں بنائیں۔"
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "بائیں طرف"
+   },
+   "onTheRight": {
+      "message": "دائیں طرف"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "اونس"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: گیم کو روکیں/چلائیں"
+   },
+   "paletteName": {
+      "message": "تختے کا نام"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 کلپ بورڈ سے پیسٹ کریں"
+   },
+   "pause": {
+      "message": "وقفہ دیں"
+   },
+   "paused": {
+      "message": "موقوف"
+   },
+   "pausedStatus": {
+      "message": "موقوف"
+   },
+   "pinItem": {
+      "message": "آئٹم کو پن کریں"
+   },
+   "pint": {
+      "message": "پنٹ"
+   },
+   "playAgain": {
+      "message": "دوبارہ کھیلیں"
+   },
+   "playing": {
+      "message": "کھیل رہے ہیں"
+   },
+   "pound": {
+      "message": "پاؤنڈ"
+   },
+   "powerUps": {
+      "message": "پاور اپس"
+   },
+   "precision": {
+      "message": "درستگی"
+   },
+   "pressSpaceToResume": {
+      "message": "جاری رکھنے کے لئے اسپیس دبائیں یا اسٹارٹ پر کلک کریں"
+   },
+   "pressure": {
+      "message": "دباؤ"
+   },
+   "preview": {
+      "message": "پیش منظر"
+   },
+   "published": {
+      "message": "شائع کردہ"
+   },
+   "quart": {
+      "message": "کوارٹ"
+   },
+   "ready": {
+      "message": "کھیلنے کے لئے تیار ہیں"
+   },
+   "realtimeConversion": {
+      "message": "ماؤس کا تیر اس پر لانے پر اسی وقت تبدیلی"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "ہٹائیں"
+   },
+   "removeTimezone": {
+      "message": "ہٹائیں"
+   },
+   "reset": {
+      "message": "رى سيٹ کریں"
+   },
+   "resetGame": {
+      "message": "گیم رى سيٹ کریں"
+   },
+   "resetStatistics": {
+      "message": "اعداد و شمار رى سيٹ کریں"
+   },
+   "restart": {
+      "message": "ری اسٹارٹ کریں"
+   },
+   "restartInstruction": {
+      "message": "ری اسٹارٹ: نئی گیم شروع کریں"
+   },
+   "resume": {
+      "message": "جاری رکھیں"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "تختہ محفوظ کریں"
+   },
+   "savedPalettes": {
+      "message": "محفوظ شدہ تختے"
+   },
+   "score": {
+      "message": "اسکور"
+   },
+   "search": {
+      "message": "تلاش کریں"
+   },
+   "searchClipboardItems": {
+      "message": "کلپ بورڈ آئٹمز تلاش کریں..."
+   },
+   "searchForCity": {
+      "message": "شہر تلاش کریں"
+   },
+   "searchForNote": {
+      "message": "تلاش کریں"
+   },
+   "searchTimezone": {
+      "message": "ٹائم زون تلاش کریں..."
+   },
+   "second": {
+      "message": "سیکنڈ"
+   },
+   "send": {
+      "message": "بھیجیں"
+   },
+   "settings": {
+      "message": "سيٹنگز"
+   },
+   "showTooltips": {
+      "message": "کنورژن ٹول ٹپس دکھائیں"
+   },
+   "sidePanelPosition": {
+      "message": "سائیڈ پینل کی پوزیشن"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "آہستہ"
+   },
+   "smartConverterDescription": {
+      "message": "خود بخود ویب صفحات پر کرنسی کی مقداروں کا تعین کرتا ہے اور ماؤس کا تیر اس پر لانے پر تبدیل شدہ مقداریں دکھاتا ہے۔ قیمت کی معلومات پر مشتمل ہر ویب سائٹ پر کام کرتا ہے۔"
+   },
+   "smartConverterDisabled": {
+      "message": "اسمارٹ یونٹ کنورٹر غیر فعال ہے"
+   },
+   "smartConverterEnabled": {
+      "message": "اسمارٹ یونٹ کنورٹر فعال ہے"
+   },
+   "smartUnitConverter": {
+      "message": "💱 اسمارٹ یونٹ کنورٹر"
+   },
+   "snakeDescription": {
+      "message": "جدید فیچرز کے ساتھ Classic snake گیم"
+   },
+   "social": {
+      "message": "سماجی"
+   },
+   "solitaireDescription": {
+      "message": "Classic Klondike کارڈ گیم"
+   },
+   "soundCues": {
+      "message": "باآواز اشارے"
+   },
+   "soundNotifications": {
+      "message": "باآواز نوٹیفیکیشنز"
+   },
+   "spaceInstruction": {
+      "message": "اسپیس: گیم کو روکیں/چلائیں"
+   },
+   "speed": {
+      "message": "رفتار"
+   },
+   "speedCategory": {
+      "message": "رفتار"
+   },
+   "sponsored": {
+      "message": "اسپانسر کردہ"
+   },
+   "sports": {
+      "message": "کھیل"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "مربع سینٹی میٹر"
+   },
+   "squareFoot": {
+      "message": "مربع فٹ"
+   },
+   "squareInch": {
+      "message": "مربع انچ"
+   },
+   "squareKilometer": {
+      "message": "مربع کلومیٹر"
+   },
+   "squareMeter": {
+      "message": "مربع میٹر"
+   },
+   "standardTime": {
+      "message": "معیاری وقت"
+   },
+   "start": {
+      "message": "شروع کریں"
+   },
+   "statistics": {
+      "message": "اعداد و شمار"
+   },
+   "statisticsReset": {
+      "message": "اعداد و شمار رى سيٹ کریں"
+   },
+   "step1": {
+      "message": "1. درج بالا ٹوگل استعمال کرتے ہوئے اسمارٹ یونٹ کنورٹر کو فعال کریں"
+   },
+   "step2": {
+      "message": "2. کرنسی کی مقداروں پر مشتمل کوئی بھی ویب سائٹ ملاحظہ کریں (مثلاً شاپنگ سائٹس، خبروں کے مضامین)"
+   },
+   "step3": {
+      "message": "3. تعین کردہ کرنسی کی مقداروں پر ماؤس کا تیر لے جا کر اپنی بنیادی کرنسی میں تبدیل شدہ مقداریں دیکھیں"
+   },
+   "step4": {
+      "message": "4. کرنسی کی مقداروں کا تعین ہونے پر انہیں لکیروں والے بارڈر سے نمایاں کیا جائے گا"
+   },
+   "stone": {
+      "message": "اسٹون"
+   },
+   "stopwatchMode": {
+      "message": "اسٹاپ واچ"
+   },
+   "supportsFormats": {
+      "message": "کئی نمبر فارمیٹس کو سپورٹ کرتا ہے"
+   },
+   "swap": {
+      "message": "بدلیں"
+   },
+   "switchUnits": {
+      "message": "یونٹس تبدیل کریں"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "درجۂ حرارت"
+   },
+   "testConversionTriggered": {
+      "message": "ٹیسٹ کنورژن شروع ہوئی - کرنسی کی مقداروں پر مشتمل کوئی بھی ویب پیج دیکھیں!"
+   },
+   "testConverter": {
+      "message": "ٹیسٹ کنورٹر"
+   },
+   "tetrisDescription": {
+      "message": "بلاک ایک دوسرے پر رکھنے والی کلاسک پزل گیم"
+   },
+   "time": {
+      "message": "وقت"
+   },
+   "timeDuration": {
+      "message": "وقت"
+   },
+   "timerRootNotFound": {
+      "message": "ٹائمر کے لئے روٹ عنصر نہیں تلاش کر سکے۔ یقینی بنائیں کہ timer.html میں 'root' ID والا عنصر موجود ہو۔"
+   },
+   "to": {
+      "message": "میں"
+   },
+   "toggleMode": {
+      "message": "گہرے/ہلکے موڈ میں تبدیل کریں"
+   },
+   "ton": {
+      "message": "ٹن"
+   },
+   "tooltipsDisabled": {
+      "message": "ٹول ٹپس غیر فعال ہے"
+   },
+   "tooltipsEnabled": {
+      "message": "ٹول ٹپس فعال ہے"
+   },
+   "topNews": {
+      "message": "اہم خبریں"
+   },
+   "totalConversions": {
+      "message": "کل تبدیلیاں"
+   },
+   "travel": {
+      "message": "سفر"
+   },
+   "typeMessage": {
+      "message": "پیغام ٹائپ کریں..."
+   },
+   "undo": {
+      "message": "ان ڈو"
+   },
+   "undoDisabled": {
+      "message": "ان ڈو غیر فعال ہے۔"
+   },
+   "undoInstruction": {
+      "message": "ان ڈو: آخری موو کو ان ڈو کریں"
+   },
+   "unitConverter": {
+      "message": "یونٹ کنورٹر"
+   },
+   "unitConverterDescription": {
+      "message": "مختصر عمودی لے آؤٹ اور آف لائن استعمال کے لحاظ سے بہترین کثیر المقاصد یونٹ کنورٹر"
+   },
+   "unitConverterRootNotFound": {
+      "message": "یونٹ کنورٹر کے لئے روٹ عنصر نہیں تلاش کر سکے۔ یقینی بنائیں کہ unit-converter.html میں 'root' ID والا عنصر موجود ہو۔"
+   },
+   "unknown": {
+      "message": "نامعلوم"
+   },
+   "unpinItem": {
+      "message": "آئٹم کی پن ختم کریں"
+   },
+   "unpinnedItemsCleared": {
+      "message": "غیر پن شدہ آئٹمز مٹائے گئے"
+   },
+   "useAsPalette": {
+      "message": "بطور تختہ استعمال کریں"
+   },
+   "useClipboardPaste": {
+      "message": "اپنی ہسٹری سے آئٹمز شامل کرنے کے لئے \"کلپ بورڈ سے پیسٹ کریں\" استعمال کریں۔"
+   },
+   "utcOffset": {
+      "message": "UTC آف سیٹ"
+   },
+   "utilities": {
+      "message": "سہولیات"
+   },
+   "utilitiesDescription": {
+      "message": "عملی ٹولز تک فوری رسائی حاصل کریں جو آپ کے کاموں کو آسان کرتے ہیں اور پیداواری صلاحیت بڑھاتے ہیں۔"
+   },
+   "utility": {
+      "message": "سہولت"
+   },
+   "video": {
+      "message": "ویڈیو"
+   },
+   "volume": {
+      "message": "والیوم"
+   },
+   "wallCollision": {
+      "message": "دیوار سے ٹکراؤ"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: متبادل کنٹرولز"
+   },
+   "weather": {
+      "message": "موسم"
+   },
+   "week": {
+      "message": "ہفتہ"
+   },
+   "weight": {
+      "message": "وزن"
+   },
+   "welcomeToChat": {
+      "message": "چیٹ میں خوش آمدید!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "6 کوششوں میں 5 حرفی لفظ معلوم کریں"
+   },
+   "worksOnAllSites": {
+      "message": "تمام ویب سائٹس پر کام کرتا ہے"
+   },
+   "worldClock": {
+      "message": "عالمی گھڑی"
+   },
+   "worldClockDescription": {
+      "message": "مختلف ٹائم زونز میں وقت دیکھیں"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "گز"
+   },
+   "year": {
+      "message": "سال"
+   },
+   "youWin": {
+      "message": "آپ فاتح ہیں!"
+   },
+   "youWon": {
+      "message": "آپ جیت گئے!"
+   },
+   "youWonHeart": {
+      "message": "آپ جیت گئے! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

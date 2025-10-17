@@ -1,0 +1,36 @@
+{
+   "action": {
+      "default_icon": "icons/iconDisabled16.png",
+      "default_title": "Coupons"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "contentScript.js" ],
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_start"
+   }, {
+      "css": [ "css/fonts.css" ],
+      "matches": [ "https://*/*", "http://*/*" ],
+      "run_at": "document_start"
+   } ],
+   "default_locale": "en",
+   "description": "__MSG_extensionDescription__",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2cFTeQuQUUdLwIIlxgAWIgeGntxN4FIljfgLcx1oFg00MCcfVakw6E8+VdJYSB7k8oxaWwjHlziXlPGSULylBeI8hCubiMyqna8kJEYpmIQpn84PtAtiIqr705VRrW8TbHHaHY/6YypkqEqzVRwIZ8gKDwQD4CBLiyQcphZufzHYLDxJyUjgF5iX+jnXfa99uUbkoEpyaB5qGjaJlB/PKsXxi0XPgsFkk7/IYRElyhuJpk2F+6OaE/Mz4tQ7LwoINTSS8GHSYbn0JrpCDZY9HETkXIYQvBNPEc5HOAzbO7AQ6jPgFPbCZcOFMENvlq2avdHOVNGHlQfKqsWNLemJAQIDAQAB",
+   "manifest_version": 3,
+   "name": "Coupons",
+   "permissions": [ "storage", "alarms", "webRequest" ],
+   "version": "7.29.1.732",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "siteScript.js", "*.js.map", "*.css", "*.css.map", "fonts/*", "*.svg" ]
+   } ]
+}

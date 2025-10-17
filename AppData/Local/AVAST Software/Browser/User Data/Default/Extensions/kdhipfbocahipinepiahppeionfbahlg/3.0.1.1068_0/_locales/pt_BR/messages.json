@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "Baixe vídeos para assistir sem Internet"
+   },
+   "appName": {
+      "message": "Baixador de Vídeos"
+   },
+   "cancelDownloadText": {
+      "message": "Cancelar download"
+   },
+   "cancellingText": {
+      "message": "Cancelando..."
+   },
+   "closeText": {
+      "message": "Fechar"
+   },
+   "continue": {
+      "message": "Continuar"
+   },
+   "copyright": {
+      "message": "© 2025 Gen Digital Inc. Todos os direitos reservados."
+   },
+   "download": {
+      "message": "Baixar"
+   },
+   "downloadAudioOnly": {
+      "message": "Baixar apenas áudio:"
+   },
+   "downloadComplete": {
+      "message": "Download concluído."
+   },
+   "downloadFailed": {
+      "message": "Falha ao baixar"
+   },
+   "downloadVideo": {
+      "message": "Baixar vídeo:"
+   },
+   "eulaConfirmation": {
+      "message": "Eu entendo e aceito o Contrato de Licença do Usuário Final"
+   },
+   "eulaDescription": {
+      "message": "Ao aceitar nosso \u003Cdiv>\u003Ca target='blank' href='$link$'>Contrato de Licença do Usuário Final\u003C/a>\u003C/div>, você reconhece e concorda que é sua responsabilidade usar o Baixador de Vídeos em conformidade com as leis de direitos autorais aplicáveis e os termos de uso de qualquer site.",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "Revise e aceite os termos antes de baixar seu primeiro vídeo"
+   },
+   "extnInfoDescription": {
+      "message": "Baixe seus vídeos favoritos facilmente em HD e formato de áudio de alta qualidade."
+   },
+   "learnMore": {
+      "message": "Saiba mais"
+   },
+   "moreInformation": {
+      "message": "Mais informações"
+   },
+   "noVideosFound": {
+      "message": "Não há vídeos para baixar"
+   },
+   "noVideosFoundDesc": {
+      "message": "Isso pode ocorrer porque não há vídeos na página ou porque a resolução ou o formato do vídeo não é compatível."
+   },
+   "queued": {
+      "message": "Em fila"
+   },
+   "showInFinder": {
+      "message": "Mostrar no Finder"
+   },
+   "showInFolder": {
+      "message": "Mostrar na pasta"
+   },
+   "tryAgain": {
+      "message": "Tentar novamente"
+   },
+   "ver": {
+      "message": "versão"
+   }
+}

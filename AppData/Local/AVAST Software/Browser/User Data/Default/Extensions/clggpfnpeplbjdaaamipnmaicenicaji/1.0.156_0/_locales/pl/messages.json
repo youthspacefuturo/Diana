@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "ZGODA NA PLIKI COOKIE ROZWIĄZANA"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Automatycznie zajmuje się banerami i wyskakującymi okienkami proszącymi o zgodę na używanie plików cookie"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Menedżer zgody na pliki cookie"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Edytuj static/options.html, aby zmienić tę stronę!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Strona opcji"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Wyślij opinię"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Menedżer zgody na pliki cookie to jest wyłączony"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Menedżer zgody na pliki cookie jest włączony"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Zamknięte banery dotyczące plików cookie: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

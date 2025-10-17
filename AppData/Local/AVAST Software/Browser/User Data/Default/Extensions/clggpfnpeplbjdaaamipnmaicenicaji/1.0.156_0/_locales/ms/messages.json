@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "PERSETUJUAN KUKI DISELESAIKAN"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Mengendalikan sepanduk dan tetingkap timbul kebenaran kuki secara automatik"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Pengurus Kebenaran Kuki"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Edit static/options.html untuk mengubah halaman ini!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Halaman pilihan"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Hantar maklum balas"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Pengurus Kebenaran Kuki MATI"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Pengurus Kebenaran Kuki HIDUP"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Sepanduk kuki diselesaikan: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

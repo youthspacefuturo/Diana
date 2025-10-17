@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Łącz pola, aby dotrzeć do pola 2048"
+   },
+   "acre": {
+      "message": "Akr"
+   },
+   "addNewNote": {
+      "message": "Dodaj nową notatkę"
+   },
+   "addTimezone": {
+      "message": "Dodaj strefę czasową"
+   },
+   "addToPalette": {
+      "message": "Dodaj do palety"
+   },
+   "addWebsiteLink": {
+      "message": "Dodaj link do witryny internetowej"
+   },
+   "allItemsCleared": {
+      "message": "Wyczyszczono wszystkie elementy"
+   },
+   "alreadyAdded": {
+      "message": "Już dodano"
+   },
+   "amazonMusic": {
+      "message": "Muzyka Amazon"
+   },
+   "appleMusic": {
+      "message": "Muzyka Apple"
+   },
+   "area": {
+      "message": "Obszar"
+   },
+   "arrowKeysInstruction": {
+      "message": "Klawisze strzałek: sterowanie kierunkiem ruchu węża"
+   },
+   "autos": {
+      "message": "Motoryzacja"
+   },
+   "back": {
+      "message": "Wstecz"
+   },
+   "base64DataPlaceholder": {
+      "message": "Pojawią się tutaj dane zakodowane Base64..."
+   },
+   "base64EncodedData": {
+      "message": "Dane zakodowane Base64:"
+   },
+   "baseCurrency": {
+      "message": "Podstawowa waluta"
+   },
+   "baseCurrencyChanged": {
+      "message": "Zmieniono podstawową walutę na {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Klasyczna gra zręcznościowa z rozbijaniem cegieł"
+   },
+   "breathingMode": {
+      "message": "Oddychanie"
+   },
+   "browser2048": {
+      "message": "2048 w przeglądarce"
+   },
+   "browserBrickBreaker": {
+      "message": "Brick Breaker w przeglądarce"
+   },
+   "browserFlappyBird": {
+      "message": "Flappy Bird w przeglądarce"
+   },
+   "browserMinesweeper": {
+      "message": "Saper w przeglądarce"
+   },
+   "browserSnake": {
+      "message": "Wąż w przeglądarce"
+   },
+   "browserSolitaire": {
+      "message": "Pasjans w przeglądarce"
+   },
+   "browserTetris": {
+      "message": "Tetris w przeglądarce"
+   },
+   "browserWordle": {
+      "message": "Wordle w przeglądarce"
+   },
+   "by": {
+      "message": "Od"
+   },
+   "bytes": {
+      "message": "Bajtów"
+   },
+   "calculator": {
+      "message": "Kalkulator"
+   },
+   "calculatorDescription": {
+      "message": "Prosty kalkulator z podstawowymi funkcjami arytmetycznymi oraz funkcjami pamięci."
+   },
+   "calculatorRootNotFound": {
+      "message": "Nie udało się znaleźć elementu głównego dla kalkulatora. Upewnij się, że w pliku calculator.html występuje element „root”."
+   },
+   "cancel": {
+      "message": "Anuluj"
+   },
+   "celsius": {
+      "message": "Celsjusz"
+   },
+   "centimeter": {
+      "message": "Centymetr"
+   },
+   "chat": {
+      "message": "Czat"
+   },
+   "clear": {
+      "message": "Wyczyść"
+   },
+   "clearAllItems": {
+      "message": "Wyczyść wszystkie elementy"
+   },
+   "clearHistory": {
+      "message": "Wyczyść historię"
+   },
+   "clearUnpinnedItems": {
+      "message": "Wyczyść nieprzypięte elementy"
+   },
+   "clickInstruction": {
+      "message": "Kliknięcie: wybierz i przemieść karty"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Kliknij lub naciśnij spację, aby zamachać skrzydłami"
+   },
+   "clickStartToPlay": {
+      "message": "Aby zagrać, kliknij START"
+   },
+   "clickToSelectFile": {
+      "message": "Kliknij, aby wybrać plik"
+   },
+   "clipboardManager": {
+      "message": "Menedżer schowka"
+   },
+   "clipboardManagerDescription": {
+      "message": "Narzędzie schowka działające w trybie offline, które przechowuje ostatnio kopiowane treści"
+   },
+   "clipboardNote": {
+      "message": "Uwaga:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Do poprawnego działania menadżer schowka wymaga uprawnień dostępu do schowka."
+   },
+   "close": {
+      "message": "Zamknij"
+   },
+   "collapse": {
+      "message": "Zwiń"
+   },
+   "colorPicker": {
+      "message": "Selektor kolorów"
+   },
+   "colorPickerDescription": {
+      "message": "Wybieraj kolory i twórz palety"
+   },
+   "colorPickerTitle": {
+      "message": "Selektor kolorów i kreator palet"
+   },
+   "colorSchemes": {
+      "message": "Schematy kolorów"
+   },
+   "communication": {
+      "message": "Komunikacja"
+   },
+   "confirmDelete": {
+      "message": "Potwierdź usunięcie"
+   },
+   "confirmDeleteMessage": {
+      "message": "Czy na pewno chcesz usunąć ten element schowka?"
+   },
+   "congratulations": {
+      "message": "Gratulacje!"
+   },
+   "conversionLoaded": {
+      "message": "Wczytano konwersję z historii"
+   },
+   "convert": {
+      "message": "Konwertuj"
+   },
+   "copied": {
+      "message": "Skopiowano!"
+   },
+   "copiedToClipboard": {
+      "message": "Skopiowano do schowka!"
+   },
+   "copiedToClipboardValue": {
+      "message": "Skopiowano {0} do schowka!"
+   },
+   "copyBase64": {
+      "message": "Skopiuj Base64"
+   },
+   "copyDataOnly": {
+      "message": "Kopiuj tylko dane"
+   },
+   "copyHex": {
+      "message": "Skopiuj HEX"
+   },
+   "copyHsl": {
+      "message": "Skopiuj HSL"
+   },
+   "copyRgb": {
+      "message": "Skopiuj RGB"
+   },
+   "copyToClipboard": {
+      "message": "Kopiuj do schowka"
+   },
+   "copyToClipboardAction": {
+      "message": "Kopiuj do schowka"
+   },
+   "cup": {
+      "message": "Szklanka"
+   },
+   "currenciesFound": {
+      "message": "Znalezione waluty"
+   },
+   "currentPalette": {
+      "message": "Aktualna paleta"
+   },
+   "currentTime": {
+      "message": "Aktualny czas"
+   },
+   "custom": {
+      "message": "Własne:"
+   },
+   "customize": {
+      "message": "Dostosuj"
+   },
+   "customizeDescription": {
+      "message": "Spraw, aby przeglądarka była Twoja — dostosuj Panel boczny do swojego stylu."
+   },
+   "day": {
+      "message": "Dzień"
+   },
+   "daysAgo": {
+      "message": "{0} dni temu"
+   },
+   "deals": {
+      "message": "Oferty"
+   },
+   "dealsDescription": {
+      "message": "Znajdź dzisiejsze najlepsze oferty i duże oszczędności — sprawdzaj nowe oferty każdego dnia."
+   },
+   "delete": {
+      "message": "Usuń"
+   },
+   "deleteItem": {
+      "message": "Usuń element"
+   },
+   "deleteNote": {
+      "message": "Usuń notatkę"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Wykrywa ponad 50 walut i symboli"
+   },
+   "disabled": {
+      "message": "Wyłączono"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Podwójne kliknięcie: automatycznie przemieść karty do pola bazowego"
+   },
+   "dragInstruction": {
+      "message": "Przeciągnięcie: przemieszczaj karty między kolumnami"
+   },
+   "dstActive": {
+      "message": "Czas letni aktywny"
+   },
+   "edit": {
+      "message": "Edytuj"
+   },
+   "enabled": {
+      "message": "Włączono"
+   },
+   "energy": {
+      "message": "Energia"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/kliknięcie: wystrzel kulkę"
+   },
+   "entertainment": {
+      "message": "Rozrywka"
+   },
+   "error": {
+      "message": "Błąd"
+   },
+   "errorLoadingNews": {
+      "message": "Błąd wczytywania wiadomości"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Wydech:"
+   },
+   "extShortDesc": {
+      "message": "Rozszerzenie paska bocznego przeglądarki"
+   },
+   "extTitle": {
+      "message": "Rozszerzenie paska bocznego"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Fahrenheit"
+   },
+   "failedToCopy": {
+      "message": "Niepowodzenie kopiowania do schowka"
+   },
+   "failedToLoadNews": {
+      "message": "Niepowodzenie wczytywania wiadomości"
+   },
+   "failedToLoadSettings": {
+      "message": "Niepowodzenie wczytania ustawień"
+   },
+   "failedToReadClipboard": {
+      "message": "Nie udało się odczytać schowka. Sprawdź uprawnienia."
+   },
+   "failedToResetStats": {
+      "message": "Niepowodzenie resetowania statystyk"
+   },
+   "failedToSaveSettings": {
+      "message": "Niepowodzenie zapisania ustawień"
+   },
+   "failedToUpdateConverter": {
+      "message": "Niepowodzenie aktualizacji stanu konwertera"
+   },
+   "fast": {
+      "message": "Duża"
+   },
+   "featured": {
+      "message": "Polecane"
+   },
+   "features": {
+      "message": "Funkcje"
+   },
+   "feetPerSecond": {
+      "message": "Stopy/sekunda"
+   },
+   "fileName": {
+      "message": "Nazwa pliku:"
+   },
+   "fileSize": {
+      "message": "Rozmiar pliku:"
+   },
+   "fileSizeBase64": {
+      "message": "Rozmiar pliku i Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Konwertuj tekst i obrazy na format Base64 oraz obliczaj rozmiary plików"
+   },
+   "fileType": {
+      "message": "Typ pliku:"
+   },
+   "finalScore": {
+      "message": "Finałowy wynik"
+   },
+   "finance": {
+      "message": "Finanse"
+   },
+   "flappyBirdDescription": {
+      "message": "Prowadź ptaka przez wąskie szczeliny między rurami"
+   },
+   "fluidOunce": {
+      "message": "Uncja płynu"
+   },
+   "focusTimer": {
+      "message": "Minutnik czasu skupienia"
+   },
+   "focusTimerDescription": {
+      "message": "Narzędzia minutnika czasu Pomodoro, asystenta oddechu oraz stopera dla produktywności i uważności"
+   },
+   "foot": {
+      "message": "Stopa"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Darmowa dostawa w Amazon"
+   },
+   "from": {
+      "message": "Z"
+   },
+   "gallon": {
+      "message": "Galon (USA)"
+   },
+   "gameControls": {
+      "message": "Sterowanie grą"
+   },
+   "gameOver": {
+      "message": "Koniec gry"
+   },
+   "gameOverExclamation": {
+      "message": "Koniec gry!"
+   },
+   "gameOverExclamationMark": {
+      "message": "KONIEC GRY"
+   },
+   "gameOverMessage": {
+      "message": "Koniec gry"
+   },
+   "gameOverStatus": {
+      "message": "Koniec gry"
+   },
+   "gameOverWordWas": {
+      "message": "Koniec gry! Słowo to "
+   },
+   "gamePaused": {
+      "message": "Wstrzymano grę"
+   },
+   "gameReset": {
+      "message": "Resetuj grę"
+   },
+   "gameStats": {
+      "message": "Statystyki gry"
+   },
+   "games": {
+      "message": "Gry"
+   },
+   "gamesDescription": {
+      "message": "Potrzebujesz przerwy? Sprawdź nasze mini gry, aby szybko się oderwać i zrelaksować."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gram"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Zdrowie"
+   },
+   "hectare": {
+      "message": "Hektar"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Najlepsze wyniki"
+   },
+   "highScoreLabel": {
+      "message": "Najlepszy wynik: "
+   },
+   "history": {
+      "message": "Historia"
+   },
+   "historyCleared": {
+      "message": "Oczyszczono historię"
+   },
+   "hold": {
+      "message": "Wstrzymanie:"
+   },
+   "home": {
+      "message": "Strona główna"
+   },
+   "homeDescription": {
+      "message": "Szukaj inteligentniej z Panelem bocznym — szybko porównuj wyniki wyszukiwania i łatwo przeglądaj sieć Web."
+   },
+   "hour": {
+      "message": "Godzina"
+   },
+   "hoursAgo": {
+      "message": "{0} godz. temu"
+   },
+   "howToUse": {
+      "message": "Jak z tego korzystać"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Cal"
+   },
+   "info": {
+      "message": "Informacje"
+   },
+   "inhale": {
+      "message": "Wdech:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Dodano element do historii schowka"
+   },
+   "itemAlreadyExists": {
+      "message": "Element już istnieje w schowku"
+   },
+   "itemDeleted": {
+      "message": "Usunięto element"
+   },
+   "itemPinUpdated": {
+      "message": "Zaktualizowano status przypięcia elementu"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} elementów"
+   },
+   "justNow": {
+      "message": "Przed chwilą"
+   },
+   "kelvin": {
+      "message": "Kelwin"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilogram"
+   },
+   "kilometer": {
+      "message": "Kilometr"
+   },
+   "kilometersPerHour": {
+      "message": "Kilometry/godzina"
+   },
+   "knot": {
+      "message": "Węzeł"
+   },
+   "lap": {
+      "message": "Okrążenie"
+   },
+   "lapNumber": {
+      "message": "Okrążenie {0}"
+   },
+   "lastActivity": {
+      "message": "Ostatnia aktywność"
+   },
+   "lastModified": {
+      "message": "Ostatnio zmodyfikowano:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Strzałki w lewo/prawo: przesuń łopatkę"
+   },
+   "length": {
+      "message": "Długość"
+   },
+   "level": {
+      "message": "Poziom"
+   },
+   "levelComplete": {
+      "message": "Ukończono!"
+   },
+   "levelCompleteStatus": {
+      "message": "Ukończono poziom!"
+   },
+   "levelReady": {
+      "message": "Gotowe!"
+   },
+   "lifestyle": {
+      "message": "Styl życia"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Lekki i szybki"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Litr"
+   },
+   "lives": {
+      "message": "Życia"
+   },
+   "loading": {
+      "message": "Ładowanie…"
+   },
+   "loadingNews": {
+      "message": "Wczytywanie wiadomości..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Zapętlenie minutnika (skupienie → przerwa)"
+   },
+   "loopTimer": {
+      "message": "Zapętlenie minutnika (skupienie → przerwa)"
+   },
+   "mainMenu": {
+      "message": "Menu główne"
+   },
+   "maxFileSize": {
+      "message": "Maksymalny rozmiar pliku: 10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Metr"
+   },
+   "metersPerSecond": {
+      "message": "Metry/sekunda"
+   },
+   "mile": {
+      "message": "Mila"
+   },
+   "milesPerHour": {
+      "message": "Mile/godzina"
+   },
+   "milliliter": {
+      "message": "Mililitr"
+   },
+   "millimeter": {
+      "message": "Milimetr"
+   },
+   "minesweeperDescription": {
+      "message": "Klasyczna łamigłówka, w której należy unikać ukrytych min"
+   },
+   "minute": {
+      "message": "Minuta"
+   },
+   "minutes": {
+      "message": "minut(y)"
+   },
+   "minutesAgo": {
+      "message": "{0} min temu"
+   },
+   "month": {
+      "message": "Miesiąc"
+   },
+   "moreDeals": {
+      "message": "Więcej ofert"
+   },
+   "moreNews": {
+      "message": "Więcej wiadomości"
+   },
+   "moves": {
+      "message": "Ruchy"
+   },
+   "music": {
+      "message": "Muzyka"
+   },
+   "myWebsites": {
+      "message": "MOJE WITRYNY INTERNETOWE"
+   },
+   "never": {
+      "message": "Nigdy"
+   },
+   "newBestTime": {
+      "message": "NOWY NAJLEPSZY CZAS!"
+   },
+   "newNote": {
+      "message": "Nowa notatka"
+   },
+   "news": {
+      "message": "Wiadomości"
+   },
+   "newsDescription": {
+      "message": "Uzyskaj najnowsze wiadomości i popularne historie z całego świata."
+   },
+   "nextLevel": {
+      "message": "Następny poziom"
+   },
+   "noClipboardItems": {
+      "message": "Nie znaleziono elementów schowka."
+   },
+   "noMoveToUndo": {
+      "message": "Nie ma ruchu do cofnięcia."
+   },
+   "noNotesFound": {
+      "message": "Nie znaleziono pasujących notatek"
+   },
+   "noNotesYet": {
+      "message": "Nie ma jeszcze notatek"
+   },
+   "noTimezonesFound": {
+      "message": "Nie znaleziono strefy czasowej dla"
+   },
+   "normal": {
+      "message": "Normalna"
+   },
+   "notEnoughLetters": {
+      "message": "Za mało liter"
+   },
+   "notes": {
+      "message": "Notatki"
+   },
+   "notesDescription": {
+      "message": "Natychmiast uchwyć swoje myśli! Łatwo notuj pomysły i twórz listy."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Z lewej"
+   },
+   "onTheRight": {
+      "message": "Z prawej"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Uncja"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: wstrzymaj/wznów grę"
+   },
+   "paletteName": {
+      "message": "Nazwa palety"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Wklej ze schowka"
+   },
+   "pause": {
+      "message": "Wstrzymaj"
+   },
+   "paused": {
+      "message": "WSTRZYMANO"
+   },
+   "pausedStatus": {
+      "message": "WSTRZYMANO"
+   },
+   "pinItem": {
+      "message": "Przypnij element"
+   },
+   "pint": {
+      "message": "Pinta"
+   },
+   "playAgain": {
+      "message": "Zagraj ponownie"
+   },
+   "playing": {
+      "message": "Trwa gra"
+   },
+   "pound": {
+      "message": "Funt"
+   },
+   "powerUps": {
+      "message": "Wzmocnienia"
+   },
+   "precision": {
+      "message": "Precyzja"
+   },
+   "pressSpaceToResume": {
+      "message": "Naciśnij Spację lub kliknij Start, aby wznowić"
+   },
+   "pressure": {
+      "message": "Ciśnienie"
+   },
+   "preview": {
+      "message": "Podgląd"
+   },
+   "published": {
+      "message": "Opublikowano"
+   },
+   "quart": {
+      "message": "Kwarta"
+   },
+   "ready": {
+      "message": "Gotowe do gry"
+   },
+   "realtimeConversion": {
+      "message": "Konwersja w czasie rzeczywistym po najechaniu wskaźnikiem"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Usuń"
+   },
+   "removeTimezone": {
+      "message": "Usuń"
+   },
+   "reset": {
+      "message": "Resetuj"
+   },
+   "resetGame": {
+      "message": "Zresetuj grę"
+   },
+   "resetStatistics": {
+      "message": "Zresetuj statystyki"
+   },
+   "restart": {
+      "message": "Uruchom ponownie"
+   },
+   "restartInstruction": {
+      "message": "Uruchom ponownie: zacznij nową grę"
+   },
+   "resume": {
+      "message": "Wznów"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Zapisz paletę"
+   },
+   "savedPalettes": {
+      "message": "Zapisane palety"
+   },
+   "score": {
+      "message": "Wynik"
+   },
+   "search": {
+      "message": "Wyszukaj"
+   },
+   "searchClipboardItems": {
+      "message": "Wyszukaj elementy schowka..."
+   },
+   "searchForCity": {
+      "message": "Wyszukaj miasto"
+   },
+   "searchForNote": {
+      "message": "Wyszukaj"
+   },
+   "searchTimezone": {
+      "message": "Wyszukaj strefę czasową..."
+   },
+   "second": {
+      "message": "Sekunda"
+   },
+   "send": {
+      "message": "Wyślij"
+   },
+   "settings": {
+      "message": "Ustawienia"
+   },
+   "showTooltips": {
+      "message": "Pokazuj wskazówki narzędziowe konwersji"
+   },
+   "sidePanelPosition": {
+      "message": "POZYCJA PANELU BOCZNEGO"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Mała"
+   },
+   "smartConverterDescription": {
+      "message": "Automatycznie wykrywa wartości walut na stronach internetowych i pokazuje konwersję po najechaniu wskaźnikiem. Działa w każdej witrynie internetowej z informacjami o cenie."
+   },
+   "smartConverterDisabled": {
+      "message": "Wyłączono inteligentny konwerter jednostek"
+   },
+   "smartConverterEnabled": {
+      "message": "Włączono inteligentny konwerter jednostek"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Inteligentny konwerter jednostek"
+   },
+   "snakeDescription": {
+      "message": "Klasyczna gra w węża z nowoczesnymi funkcjami"
+   },
+   "social": {
+      "message": "Sieci społecznościowe"
+   },
+   "solitaireDescription": {
+      "message": "Klasyczna gra karciana Klondike"
+   },
+   "soundCues": {
+      "message": "Wskazówki dźwiękowe"
+   },
+   "soundNotifications": {
+      "message": "Powiadomienia dźwiękowe"
+   },
+   "spaceInstruction": {
+      "message": "Spacja: wstrzymaj/wznów grę"
+   },
+   "speed": {
+      "message": "Prędkość"
+   },
+   "speedCategory": {
+      "message": "Prędkość"
+   },
+   "sponsored": {
+      "message": "Sponsorowane"
+   },
+   "sports": {
+      "message": "Sport"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Centymetr kwadratowy"
+   },
+   "squareFoot": {
+      "message": "Stopa kwadratowa"
+   },
+   "squareInch": {
+      "message": "Cal kwadratowy"
+   },
+   "squareKilometer": {
+      "message": "Kilometr kwadratowy"
+   },
+   "squareMeter": {
+      "message": "Metr kwadratowy"
+   },
+   "standardTime": {
+      "message": "Czas standardowy"
+   },
+   "start": {
+      "message": "Uruchom"
+   },
+   "statistics": {
+      "message": "Statystyki"
+   },
+   "statisticsReset": {
+      "message": "Zresetuj statystyki"
+   },
+   "step1": {
+      "message": "1. Włącz inteligentny konwerter jednostek za pomocą przełącznika powyżej"
+   },
+   "step2": {
+      "message": "2. Odwiedź dowolną witrynę internetową z wartościami walut (np. witryny sklepów, artykuły z wiadomościami)"
+   },
+   "step3": {
+      "message": "3. Umieść wskaźnik nad wykrytymi wartościami walut, aby zobaczyć konwersję na walutę podstawową"
+   },
+   "step4": {
+      "message": "4. Po wykryciu wartości walut zostaną oznaczone przerywaną ramką"
+   },
+   "stone": {
+      "message": "Kamień"
+   },
+   "stopwatchMode": {
+      "message": "Stoper"
+   },
+   "supportsFormats": {
+      "message": "Obsługuje kilka formatów liczbowych"
+   },
+   "swap": {
+      "message": "Zamień"
+   },
+   "switchUnits": {
+      "message": "Przełącz jednostki"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Temperatura"
+   },
+   "testConversionTriggered": {
+      "message": "Uruchomiono testową konwersję — sprawdź dowolną stronę internetową z wartościami walut!"
+   },
+   "testConverter": {
+      "message": "Testuj konwerter"
+   },
+   "tetrisDescription": {
+      "message": "Klasyczna łamigłówka z układaniem bloków"
+   },
+   "time": {
+      "message": "Czas"
+   },
+   "timeDuration": {
+      "message": "Czas"
+   },
+   "timerRootNotFound": {
+      "message": "Nie udało się znaleźć elementu głównego dla minutnika. Upewnij się, że w pliku timer.html występuje element „root”."
+   },
+   "to": {
+      "message": "Na"
+   },
+   "toggleMode": {
+      "message": "Przełącz tryb ciemny/jasny"
+   },
+   "ton": {
+      "message": "Tona"
+   },
+   "tooltipsDisabled": {
+      "message": "Wskazówki narzędziowe są wyłączone"
+   },
+   "tooltipsEnabled": {
+      "message": "Wskazówki narzędziowe są włączone"
+   },
+   "topNews": {
+      "message": "Najpopularniejsze aktualności"
+   },
+   "totalConversions": {
+      "message": "Łączne konwersje"
+   },
+   "travel": {
+      "message": "Podróże"
+   },
+   "typeMessage": {
+      "message": "Wpisz wiadomość..."
+   },
+   "undo": {
+      "message": "Cofnij"
+   },
+   "undoDisabled": {
+      "message": "Cofanie jest wyłączone."
+   },
+   "undoInstruction": {
+      "message": "Cofnij: cofnij ostatni ruch"
+   },
+   "unitConverter": {
+      "message": "Konwerter jednostek"
+   },
+   "unitConverterDescription": {
+      "message": "Wszechstronny konwerter jednostek dostosowany do układu pionowego i używania w trybie offline."
+   },
+   "unitConverterRootNotFound": {
+      "message": "Nie udało się znaleźć elementu głównego dla konwertera jednostek. Upewnij się, że w pliku unit-converter.html występuje element „root”."
+   },
+   "unknown": {
+      "message": "Nieznane"
+   },
+   "unpinItem": {
+      "message": "Odepnij element"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Odpięte elementy zostały wyczyszczone"
+   },
+   "useAsPalette": {
+      "message": "Użyj jako paletę"
+   },
+   "useClipboardPaste": {
+      "message": "Użyj polecenia „Wklej ze schowka”, aby dodać elementy do historii."
+   },
+   "utcOffset": {
+      "message": "Przesunięcie czasu względem UTC"
+   },
+   "utilities": {
+      "message": "Narzędzia"
+   },
+   "utilitiesDescription": {
+      "message": "Uzyskaj szybki dostęp do praktycznych narzędzi, które uproszczą zadania i zwiększą produktywność."
+   },
+   "utility": {
+      "message": "Narzędzie"
+   },
+   "video": {
+      "message": "Wideo"
+   },
+   "volume": {
+      "message": "Objętość"
+   },
+   "wallCollision": {
+      "message": "Zderzenie ze ścianą"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: sterowanie alternatywne"
+   },
+   "weather": {
+      "message": "Pogoda"
+   },
+   "week": {
+      "message": "Tydzień"
+   },
+   "weight": {
+      "message": "Waga"
+   },
+   "welcomeToChat": {
+      "message": "Witamy na czacie!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Zgadnij 5-literowe słowo w 6 próbach"
+   },
+   "worksOnAllSites": {
+      "message": "Działa we wszystkich witrynach internetowych"
+   },
+   "worldClock": {
+      "message": "Zegar światowy"
+   },
+   "worldClockDescription": {
+      "message": "Wyświetlaj godziny różnych stref czasowych"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Jard"
+   },
+   "year": {
+      "message": "Rok"
+   },
+   "youWin": {
+      "message": "WYGRYWASZ!"
+   },
+   "youWon": {
+      "message": "Wygrana!"
+   },
+   "youWonHeart": {
+      "message": "Wygrana! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "Muzyka YouTube"
+   }
+}

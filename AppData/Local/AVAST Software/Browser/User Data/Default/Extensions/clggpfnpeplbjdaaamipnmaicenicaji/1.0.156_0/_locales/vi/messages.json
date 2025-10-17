@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "ĐÃ GIẢI QUYẾT SỰ ĐỒNG Ý COOKIE"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Tự động xử lý cửa sổ bật lên và banner chấp thuận cookie"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Trình quản lý chấp thuận cookie"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Chỉnh sửa static/options.html để thay đổi trang này!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Trang Tùy chọn"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Gửi phản hồi"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Trình quản lý chấp thuận cookie đang TẮT"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Trình quản lý chấp thuận cookie đang BẬT"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Số banner cookie đã giải quyết: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

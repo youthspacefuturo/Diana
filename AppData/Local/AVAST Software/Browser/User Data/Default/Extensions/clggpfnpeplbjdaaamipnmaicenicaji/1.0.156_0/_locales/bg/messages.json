@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "СЪГЛАСИЕ ЗА БИСКВИТКИ РАЗРЕШЕНО"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Автоматично обработва банери и изскачащи прозорци за съгласията за бисквитки"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Мениджър на съгласията за бисквитки"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Редактирайте static/options.html, за да промените тази страница!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Страница за опции"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Изпращане на отзив"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Мениджърът на съгласията за бисквитки е изключен"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Мениджърът на съгласията за бисквитки е включен"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Разрешени банери за бисквитки: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

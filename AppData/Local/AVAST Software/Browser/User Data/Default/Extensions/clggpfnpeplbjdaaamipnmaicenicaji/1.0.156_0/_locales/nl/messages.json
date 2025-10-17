@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "COOKIE TOESTEMMING OPGELOST"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Verwerkt automatisch cookie-toestemmingsbanners en -pop-ups"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Cookie Consent Manager"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Bewerk static/options.html om deze pagina te wijzigen."
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Optiepagina"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Feedback verzenden"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Cookie Consent Manager staat UIT"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Cookie Consent Manager staat AAN"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Verwerkte cookiebanners: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

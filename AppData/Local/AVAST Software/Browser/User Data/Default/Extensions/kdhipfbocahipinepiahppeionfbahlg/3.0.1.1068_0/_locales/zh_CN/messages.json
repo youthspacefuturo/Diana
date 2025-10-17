@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "下载视频以供离线观看"
+   },
+   "appName": {
+      "message": "视频下载器"
+   },
+   "cancelDownloadText": {
+      "message": "取消下载"
+   },
+   "cancellingText": {
+      "message": "正在取消..."
+   },
+   "closeText": {
+      "message": "关闭"
+   },
+   "continue": {
+      "message": "继续"
+   },
+   "copyright": {
+      "message": "© 2025 Gen Digital Inc. 版权所有。保留所有权利。"
+   },
+   "download": {
+      "message": "下载"
+   },
+   "downloadAudioOnly": {
+      "message": "仅下载音频："
+   },
+   "downloadComplete": {
+      "message": "下载完成！"
+   },
+   "downloadFailed": {
+      "message": "下载失败"
+   },
+   "downloadVideo": {
+      "message": "下载视频："
+   },
+   "eulaConfirmation": {
+      "message": "我了解并接受最终用户许可协议"
+   },
+   "eulaDescription": {
+      "message": "接受我们的 \u003Cdiv>\u003Ca target='blank' href='$link$'>最终用户许可协议 (EULA)\u003C/a>\u003C/div>，即表示您确认并同意您在使用视频下载器时务必遵守适用的版权法规及相关网站的使用条款。",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "下载第一个视频之前，请查看并接受条款"
+   },
+   "extnInfoDescription": {
+      "message": "轻松下载您喜爱的视频，支持高清和高质量音频格式。"
+   },
+   "learnMore": {
+      "message": "了解更多"
+   },
+   "moreInformation": {
+      "message": "更多信息"
+   },
+   "noVideosFound": {
+      "message": "没有可供下载的视频"
+   },
+   "noVideosFoundDesc": {
+      "message": "可能的原因是页面上没有视频或者上面的视频分辨率或格式不受支持。"
+   },
+   "queued": {
+      "message": "已排队"
+   },
+   "showInFinder": {
+      "message": "在 Finder 中显示"
+   },
+   "showInFolder": {
+      "message": "在文件夹中显示"
+   },
+   "tryAgain": {
+      "message": "重试"
+   },
+   "ver": {
+      "message": "版本"
+   }
+}

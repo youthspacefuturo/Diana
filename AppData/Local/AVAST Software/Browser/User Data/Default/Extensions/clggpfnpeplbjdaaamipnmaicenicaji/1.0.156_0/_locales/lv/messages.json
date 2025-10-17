@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "SĪKDATŅU PIEKRIŠANA ATRISINĀTA"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Automātiski apstrādā sīkfailu piekrišanas reklāmkarogus un uznirstošos logus"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Sīkfailu piekrišanas pārvaldnieks"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Lai mainītu šo lapu, rediģējiet static/options.html!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Opciju poga"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Nosūtīt atsauksmi"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Sīkfailu piekrišanas pārvaldnieks ir izslēgts"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Sīkfailu piekrišanas pārvaldnieks ir ieslēgts"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Atrisinātie sīkfailu baneri: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

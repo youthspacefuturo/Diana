@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Gabungkan jubin untuk mencapai jubin 2048"
+   },
+   "acre": {
+      "message": "Ekar"
+   },
+   "addNewNote": {
+      "message": "Tambah nota baharu"
+   },
+   "addTimezone": {
+      "message": "Tambah Zon Waktu"
+   },
+   "addToPalette": {
+      "message": "Tambah ke Palet"
+   },
+   "addWebsiteLink": {
+      "message": "Tambah pautan tapak web"
+   },
+   "allItemsCleared": {
+      "message": "Semua item dikosongkan"
+   },
+   "alreadyAdded": {
+      "message": "Telah ditambah"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Keluasan"
+   },
+   "arrowKeysInstruction": {
+      "message": "Kekunci Anak Panah: Kawal arah ular"
+   },
+   "autos": {
+      "message": "Auto"
+   },
+   "back": {
+      "message": "Kembali"
+   },
+   "base64DataPlaceholder": {
+      "message": "Data dikodkan Base64 akan muncul di sini..."
+   },
+   "base64EncodedData": {
+      "message": "Data Dikodkan Base64:"
+   },
+   "baseCurrency": {
+      "message": "Mata Wang Asas"
+   },
+   "baseCurrencyChanged": {
+      "message": "Mata wang asas ditukar kepada {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Permainan arked pemecah bata klasik"
+   },
+   "breathingMode": {
+      "message": "Pernafasan"
+   },
+   "browser2048": {
+      "message": "2048 Pelayar"
+   },
+   "browserBrickBreaker": {
+      "message": "Brick Breaker Pelayar"
+   },
+   "browserFlappyBird": {
+      "message": "Flappy Bird Pelayar"
+   },
+   "browserMinesweeper": {
+      "message": "Minesweeper Pelayar"
+   },
+   "browserSnake": {
+      "message": "Snake Pelayar"
+   },
+   "browserSolitaire": {
+      "message": "Solitaire Pelayar"
+   },
+   "browserTetris": {
+      "message": "Tetris Pelayar"
+   },
+   "browserWordle": {
+      "message": "Wordle Pelayar"
+   },
+   "by": {
+      "message": "Oleh"
+   },
+   "bytes": {
+      "message": "Bait"
+   },
+   "calculator": {
+      "message": "Kalkulator"
+   },
+   "calculatorDescription": {
+      "message": "Kalkulator ringkas dengan operasi aritmetik dan fungsi memori asas."
+   },
+   "calculatorRootNotFound": {
+      "message": "Gagal mencari unsur punca untuk Kalkulator. Pastikan unsur dengan ‘punca’ ID wujud dalam calculator.html."
+   },
+   "cancel": {
+      "message": "Batal"
+   },
+   "celsius": {
+      "message": "Celsius"
+   },
+   "centimeter": {
+      "message": "Sentimeter"
+   },
+   "chat": {
+      "message": "Sembang"
+   },
+   "clear": {
+      "message": "Kosongkan"
+   },
+   "clearAllItems": {
+      "message": "Kosongkan Semua Item"
+   },
+   "clearHistory": {
+      "message": "Kosongkan Sejarah"
+   },
+   "clearUnpinnedItems": {
+      "message": "Kosongkan Item Tidak Dipinkan"
+   },
+   "clickInstruction": {
+      "message": "Klik: Pilih dan gerakkan kad"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Klik atau Tekan Penjarak untuk Mengibas"
+   },
+   "clickStartToPlay": {
+      "message": "Klik MULA untuk bermain"
+   },
+   "clickToSelectFile": {
+      "message": "Klik untuk memilih fail"
+   },
+   "clipboardManager": {
+      "message": "Pengurus Papan Klip"
+   },
+   "clipboardManagerDescription": {
+      "message": "Sebuah alat papan klip luar talian yang menyimpan coretan teks yang disalin baru-baru ini secara setempat"
+   },
+   "clipboardNote": {
+      "message": "Nota:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Pengurus papan klip memerlukan kebenaran papan klip untuk berfungsi dengan betul."
+   },
+   "close": {
+      "message": "Tutup"
+   },
+   "collapse": {
+      "message": "Runtuhkan"
+   },
+   "colorPicker": {
+      "message": "Pemungut Warna"
+   },
+   "colorPickerDescription": {
+      "message": "Pilih warna dan cipta palet"
+   },
+   "colorPickerTitle": {
+      "message": "Pemungut Warna & Pencipta Palet"
+   },
+   "colorSchemes": {
+      "message": "Skema Warna"
+   },
+   "communication": {
+      "message": "Komunikasi"
+   },
+   "confirmDelete": {
+      "message": "Sahkan Padam"
+   },
+   "confirmDeleteMessage": {
+      "message": "Adakah anda pasti ingin memadamkan item papan klip ini?"
+   },
+   "congratulations": {
+      "message": "Tahniah!"
+   },
+   "conversionLoaded": {
+      "message": "Penukaran dimuatkan daripada sejarah"
+   },
+   "convert": {
+      "message": "Tukar"
+   },
+   "copied": {
+      "message": "Disalin!"
+   },
+   "copiedToClipboard": {
+      "message": "Disalin ke papan klip!"
+   },
+   "copiedToClipboardValue": {
+      "message": "{0} disalin ke papan klip!"
+   },
+   "copyBase64": {
+      "message": "Salin Base64"
+   },
+   "copyDataOnly": {
+      "message": "Salin Data Sahaja"
+   },
+   "copyHex": {
+      "message": "Salin HEX"
+   },
+   "copyHsl": {
+      "message": "Salin HSL"
+   },
+   "copyRgb": {
+      "message": "Salin RGB"
+   },
+   "copyToClipboard": {
+      "message": "Salin ke papan klip"
+   },
+   "copyToClipboardAction": {
+      "message": "Salin ke papan klip"
+   },
+   "cup": {
+      "message": "Cawan"
+   },
+   "currenciesFound": {
+      "message": "Mata Wang Ditemui"
+   },
+   "currentPalette": {
+      "message": "Palet Semasa"
+   },
+   "currentTime": {
+      "message": "Waktu Semasa"
+   },
+   "custom": {
+      "message": "Tersuai:"
+   },
+   "customize": {
+      "message": "Sesuaikan"
+   },
+   "customizeDescription": {
+      "message": "Miliki pelayar anda — sesuaikan Panel Sisi untuk memadankan gaya anda."
+   },
+   "day": {
+      "message": "Hari"
+   },
+   "daysAgo": {
+      "message": "{0}h yang lalu"
+   },
+   "deals": {
+      "message": "Tawaran"
+   },
+   "dealsDescription": {
+      "message": "Dapatkan tawaran terbaik hari ini dan jimat banyak — semak tawaran baharu setiap hari."
+   },
+   "delete": {
+      "message": "Padamkan"
+   },
+   "deleteItem": {
+      "message": "Padam item"
+   },
+   "deleteNote": {
+      "message": "Padam nota"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Mengesan lebih 50 mata wang dan simbol"
+   },
+   "disabled": {
+      "message": "Dinyahdayakan"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Dwiklik: Gerakkan kad secara automatik ke asas"
+   },
+   "dragInstruction": {
+      "message": "Seret: Gerakkan kad antara lajur"
+   },
+   "dstActive": {
+      "message": "DST Aktif"
+   },
+   "edit": {
+      "message": "Edit"
+   },
+   "enabled": {
+      "message": "Didayakan"
+   },
+   "energy": {
+      "message": "Tenaga"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/Klik: Lancarkan bola"
+   },
+   "entertainment": {
+      "message": "Hiburan"
+   },
+   "error": {
+      "message": "Ralat"
+   },
+   "errorLoadingNews": {
+      "message": "Ralat memuatkan berita"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Hembus Nafas:"
+   },
+   "extShortDesc": {
+      "message": "Sambungan Panel Sisi Pelayar"
+   },
+   "extTitle": {
+      "message": "Sambungan Panel Sisi"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Fahrenheit"
+   },
+   "failedToCopy": {
+      "message": "Gagal menyalin ke papan klip"
+   },
+   "failedToLoadNews": {
+      "message": "Gagal memuatkan berita"
+   },
+   "failedToLoadSettings": {
+      "message": "Gagal memuatkan tetapan"
+   },
+   "failedToReadClipboard": {
+      "message": "Gagal membaca papan klip. Sila semak kebenaran."
+   },
+   "failedToResetStats": {
+      "message": "Gagal menetapkan semula statistik"
+   },
+   "failedToSaveSettings": {
+      "message": "Gagal menyimpan tetapan"
+   },
+   "failedToUpdateConverter": {
+      "message": "Gagal mengemas kini keadaan penukar"
+   },
+   "fast": {
+      "message": "Laju"
+   },
+   "featured": {
+      "message": "Dicirikan"
+   },
+   "features": {
+      "message": "Ciri"
+   },
+   "feetPerSecond": {
+      "message": "Kaki/Saat"
+   },
+   "fileName": {
+      "message": "Nama Fail:"
+   },
+   "fileSize": {
+      "message": "Saiz Fail:"
+   },
+   "fileSizeBase64": {
+      "message": "Saiz Fail & Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Tukar teks & imej kepada base64 dan kira saiz fail"
+   },
+   "fileType": {
+      "message": "Jenis Fail:"
+   },
+   "finalScore": {
+      "message": "Skor Muktamad"
+   },
+   "finance": {
+      "message": "Kewangan"
+   },
+   "flappyBirdDescription": {
+      "message": "Navigasi seekor burung melalui ruang paip sempit"
+   },
+   "fluidOunce": {
+      "message": "Auns Bendalir"
+   },
+   "focusTimer": {
+      "message": "Pemasa Fokus"
+   },
+   "focusTimerDescription": {
+      "message": "Pemasa Pomodoro, panduan pernafasan dan alat jam randik untuk produktiviti dan ketara sedar"
+   },
+   "foot": {
+      "message": "Kaki"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Penghantaran percuma di Amazon"
+   },
+   "from": {
+      "message": "Daripada"
+   },
+   "gallon": {
+      "message": "Gelen (AS)"
+   },
+   "gameControls": {
+      "message": "Kawalan Permainan"
+   },
+   "gameOver": {
+      "message": "Permainan Tamat"
+   },
+   "gameOverExclamation": {
+      "message": "Permainan Tamat!"
+   },
+   "gameOverExclamationMark": {
+      "message": "PERMAINAN TAMAT"
+   },
+   "gameOverMessage": {
+      "message": "Permainan Tamat"
+   },
+   "gameOverStatus": {
+      "message": "Permainan Tamat"
+   },
+   "gameOverWordWas": {
+      "message": "Permainan Tamat! Perkataan ialah "
+   },
+   "gamePaused": {
+      "message": "Permainan Dijeda"
+   },
+   "gameReset": {
+      "message": "Set Semula Permainan"
+   },
+   "gameStats": {
+      "message": "Statistik Permainan"
+   },
+   "games": {
+      "message": "Permainan"
+   },
+   "gamesDescription": {
+      "message": "Perlu berehat? Cuba permainan mini kami untuk berehat sebentar dan santai."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gram"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Kesihatan"
+   },
+   "hectare": {
+      "message": "Hektar"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Skor Tinggi"
+   },
+   "highScoreLabel": {
+      "message": "Skor Tinggi: "
+   },
+   "history": {
+      "message": "Sejarah"
+   },
+   "historyCleared": {
+      "message": "Sejarah dikosongkan"
+   },
+   "hold": {
+      "message": "Tahan Nafas:"
+   },
+   "home": {
+      "message": "Rumah"
+   },
+   "homeDescription": {
+      "message": "Cari lebih pintar dari Panel Sisi — bandingkan hasil carian dengan pantas dan terokai web dengan mudah."
+   },
+   "hour": {
+      "message": "Jam"
+   },
+   "hoursAgo": {
+      "message": "{0}j yang lalu"
+   },
+   "howToUse": {
+      "message": "Cara Menggunakan"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Inci"
+   },
+   "info": {
+      "message": "Maklumat"
+   },
+   "inhale": {
+      "message": "Tarik Nafas:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Item ditambah ke sejarah papan klip"
+   },
+   "itemAlreadyExists": {
+      "message": "Item telah wujud dalam papan klip"
+   },
+   "itemDeleted": {
+      "message": "Item dipadam"
+   },
+   "itemPinUpdated": {
+      "message": "Status pin item dikemas kini"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} item"
+   },
+   "justNow": {
+      "message": "Sebentar tadi"
+   },
+   "kelvin": {
+      "message": "Kelvin"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilogram"
+   },
+   "kilometer": {
+      "message": "Kilometer"
+   },
+   "kilometersPerHour": {
+      "message": "Kilometer/Jam"
+   },
+   "knot": {
+      "message": "Knot"
+   },
+   "lap": {
+      "message": "Pusingan"
+   },
+   "lapNumber": {
+      "message": "Pusingan {0}"
+   },
+   "lastActivity": {
+      "message": "Aktiviti Terakhir"
+   },
+   "lastModified": {
+      "message": "Diubah suai Terakhir:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Anak Panah Kiri/Kanan: Gerakkan pendayung"
+   },
+   "length": {
+      "message": "Panjang"
+   },
+   "level": {
+      "message": "Tahap"
+   },
+   "levelComplete": {
+      "message": "Selesai!"
+   },
+   "levelCompleteStatus": {
+      "message": "Tahap Selesai!"
+   },
+   "levelReady": {
+      "message": "Sedia!"
+   },
+   "lifestyle": {
+      "message": "Gaya Hidup"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Ringan dan laju"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Liter"
+   },
+   "lives": {
+      "message": "Nyawa"
+   },
+   "loading": {
+      "message": "Memuatkan..."
+   },
+   "loadingNews": {
+      "message": "Memuatkan berita..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Pemasa Gelung (Fokus → Rehat)"
+   },
+   "loopTimer": {
+      "message": "Pemasa Gelung (Fokus → Rehat)"
+   },
+   "mainMenu": {
+      "message": "Menu Utama"
+   },
+   "maxFileSize": {
+      "message": "Saiz fail maksimum: 10MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Meter"
+   },
+   "metersPerSecond": {
+      "message": "Meter/Saat"
+   },
+   "mile": {
+      "message": "Batu"
+   },
+   "milesPerHour": {
+      "message": "Batu/Jam"
+   },
+   "milliliter": {
+      "message": "Mililiter"
+   },
+   "millimeter": {
+      "message": "Milimeter"
+   },
+   "minesweeperDescription": {
+      "message": "Permainan teka-teki klasik yang anda mengelak periuk api tersembunyi"
+   },
+   "minute": {
+      "message": "Minit"
+   },
+   "minutes": {
+      "message": "minit"
+   },
+   "minutesAgo": {
+      "message": "{0}m yang lalu"
+   },
+   "month": {
+      "message": "Bulan"
+   },
+   "moreDeals": {
+      "message": "Lebih banyak tawaran"
+   },
+   "moreNews": {
+      "message": "Lebih banyak berita"
+   },
+   "moves": {
+      "message": "Pergerakan"
+   },
+   "music": {
+      "message": "Muzik"
+   },
+   "myWebsites": {
+      "message": "TAPAK WEB SAYA"
+   },
+   "never": {
+      "message": "Jangan sekali-kali"
+   },
+   "newBestTime": {
+      "message": "REKOD MASA TERBAIK BAHARU!"
+   },
+   "newNote": {
+      "message": "Tambah nota"
+   },
+   "news": {
+      "message": "Berita"
+   },
+   "newsDescription": {
+      "message": "Dapatkan berita terkini dan kisah sohor kini dari seluruh dunia."
+   },
+   "nextLevel": {
+      "message": "Tahap Seterusnya"
+   },
+   "noClipboardItems": {
+      "message": "Tiada item papan klip ditemui."
+   },
+   "noMoveToUndo": {
+      "message": "Tiada pergerakan untuk dibuat asal."
+   },
+   "noNotesFound": {
+      "message": "Tiada nota sepadan ditemui"
+   },
+   "noNotesYet": {
+      "message": "Belum ada nota"
+   },
+   "noTimezonesFound": {
+      "message": "Tiada zon waktu ditemui untuk"
+   },
+   "normal": {
+      "message": "Normal"
+   },
+   "notEnoughLetters": {
+      "message": "Huruf tidak mencukupi"
+   },
+   "notes": {
+      "message": "Nota"
+   },
+   "notesDescription": {
+      "message": "Rekodkan fikiran anda serta-merta! Catit idea dan cipta senarai dengan mudah."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Di sebelah kiri"
+   },
+   "onTheRight": {
+      "message": "Di sebelah kanan"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Auns"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: Jeda/Teruskan permainan"
+   },
+   "paletteName": {
+      "message": "Nama palet"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Tampalan dari papan klip"
+   },
+   "pause": {
+      "message": "Jeda"
+   },
+   "paused": {
+      "message": "DIJEDA"
+   },
+   "pausedStatus": {
+      "message": "DIJEDA"
+   },
+   "pinItem": {
+      "message": "Pin item"
+   },
+   "pint": {
+      "message": "Pain"
+   },
+   "playAgain": {
+      "message": "Main Lagi"
+   },
+   "playing": {
+      "message": "Bermain"
+   },
+   "pound": {
+      "message": "Paun"
+   },
+   "powerUps": {
+      "message": "Peningkatan tahap"
+   },
+   "precision": {
+      "message": "Ketepatan"
+   },
+   "pressSpaceToResume": {
+      "message": "Tekan Penjarak atau klik Teruskan untuk meneruskan"
+   },
+   "pressure": {
+      "message": "Tekanan"
+   },
+   "preview": {
+      "message": "Pratonton"
+   },
+   "published": {
+      "message": "Diterbitkan"
+   },
+   "quart": {
+      "message": "Kuart"
+   },
+   "ready": {
+      "message": "Sedia untuk bermain"
+   },
+   "realtimeConversion": {
+      "message": "Penukaran masa nyata semada dituding"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Alih keluar"
+   },
+   "removeTimezone": {
+      "message": "Alih keluar"
+   },
+   "reset": {
+      "message": "Set Semula"
+   },
+   "resetGame": {
+      "message": "Set Semula Permainan"
+   },
+   "resetStatistics": {
+      "message": "Set Semula Statistik"
+   },
+   "restart": {
+      "message": "Mulakan semula"
+   },
+   "restartInstruction": {
+      "message": "Mula semula: Mulakan permainan baharu"
+   },
+   "resume": {
+      "message": "Teruskan"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Simpan Palet"
+   },
+   "savedPalettes": {
+      "message": "Palet Disimpan"
+   },
+   "score": {
+      "message": "Skor"
+   },
+   "search": {
+      "message": "Cari"
+   },
+   "searchClipboardItems": {
+      "message": "Cari item papan klip..."
+   },
+   "searchForCity": {
+      "message": "Cari bandar."
+   },
+   "searchForNote": {
+      "message": "Cari"
+   },
+   "searchTimezone": {
+      "message": "Cari zon waktu..."
+   },
+   "second": {
+      "message": "Saat"
+   },
+   "send": {
+      "message": "Hantar"
+   },
+   "settings": {
+      "message": "Tetapan"
+   },
+   "showTooltips": {
+      "message": "Tunjukkan Petua Alat Penukar"
+   },
+   "sidePanelPosition": {
+      "message": "KEDUDUKAN PANEL SISI"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Perlahan"
+   },
+   "smartConverterDescription": {
+      "message": "Mengesan nilai mata wang secara automatik pada halaman web dan menunjukkan penukaran semasa dituding. Berfungsi pada mana-mana tapak web dengan maklumat harga."
+   },
+   "smartConverterDisabled": {
+      "message": "Penukar Unit Pintar dinyahdayakan"
+   },
+   "smartConverterEnabled": {
+      "message": "Penukar Unit Pintar didayakan"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Penukar Unit Pintar"
+   },
+   "snakeDescription": {
+      "message": "Permainan ular klasik dengan ciri moden"
+   },
+   "social": {
+      "message": "Sosial"
+   },
+   "solitaireDescription": {
+      "message": "Permainan kad Klondike klasik"
+   },
+   "soundCues": {
+      "message": "Isyarat Bunyi"
+   },
+   "soundNotifications": {
+      "message": "Pemberitahuan Bunyi"
+   },
+   "spaceInstruction": {
+      "message": "Penjarak: Jeda/Teruskan permainan"
+   },
+   "speed": {
+      "message": "Speed"
+   },
+   "speedCategory": {
+      "message": "Speed"
+   },
+   "sponsored": {
+      "message": "Ditaja"
+   },
+   "sports": {
+      "message": "Sukan"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Sentimeter Persegi"
+   },
+   "squareFoot": {
+      "message": "Kaki Persegi"
+   },
+   "squareInch": {
+      "message": "Inci Persegi"
+   },
+   "squareKilometer": {
+      "message": "Kilometer Persegi"
+   },
+   "squareMeter": {
+      "message": "Meter Persegi"
+   },
+   "standardTime": {
+      "message": "Waktu Standard"
+   },
+   "start": {
+      "message": "Mula"
+   },
+   "statistics": {
+      "message": "Statistik"
+   },
+   "statisticsReset": {
+      "message": "Set semula statistik"
+   },
+   "step1": {
+      "message": "1. Dayakan Penukar Unit Pintar menggunakan togol di atas"
+   },
+   "step2": {
+      "message": "2. Lawati mana-mana tapak web dengan nilai mata wang (cth. Tapak beli-belah, artikel berita)"
+   },
+   "step3": {
+      "message": "3. Tuding pada nilai mata wang yang dikesan untuk melihat penukaran kepada mata wang asas anda"
+   },
+   "step4": {
+      "message": "4. Nilai mata wang akan diserlahkan dengan birai putus-putus apabila dikesan"
+   },
+   "stone": {
+      "message": "Ston"
+   },
+   "stopwatchMode": {
+      "message": "Jam randik"
+   },
+   "supportsFormats": {
+      "message": "Menyokong berbilang format nombor"
+   },
+   "swap": {
+      "message": "Tukar Tempat"
+   },
+   "switchUnits": {
+      "message": "Tukar unit"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Suhu"
+   },
+   "testConversionTriggered": {
+      "message": "Penukaran ujian dicetuskan - semak mana-mana halaman web dengan nilai mata wang!"
+   },
+   "testConverter": {
+      "message": "Uji Penukar"
+   },
+   "tetrisDescription": {
+      "message": "Permainan teka-teki tindanan blok klasik"
+   },
+   "time": {
+      "message": "Masa"
+   },
+   "timeDuration": {
+      "message": "Masa"
+   },
+   "timerRootNotFound": {
+      "message": "Gagal mencari unsur punca untuk Pemasa. Pastikan unsur dengan ‘punca’ ID wujud dalam timer.html."
+   },
+   "to": {
+      "message": "Kepada"
+   },
+   "toggleMode": {
+      "message": "Togol mod gelap/cerah"
+   },
+   "ton": {
+      "message": "Tan"
+   },
+   "tooltipsDisabled": {
+      "message": "Petua alat dinyahdakan"
+   },
+   "tooltipsEnabled": {
+      "message": "Petua alat didayakan"
+   },
+   "topNews": {
+      "message": "Berita Utama"
+   },
+   "totalConversions": {
+      "message": "Jumlah Penukaran"
+   },
+   "travel": {
+      "message": "Pelancongan"
+   },
+   "typeMessage": {
+      "message": "Taip mesej..."
+   },
+   "undo": {
+      "message": "Buat asal"
+   },
+   "undoDisabled": {
+      "message": "Buat asal dinyahdayakan."
+   },
+   "undoInstruction": {
+      "message": "Buat asal: Buat asal pergerakan terakhir"
+   },
+   "unitConverter": {
+      "message": "Penukar Unit"
+   },
+   "unitConverterDescription": {
+      "message": "Sebuah penukar unit serba guna yang dioptimumkan untuk tataletak menegak yang padat dan penggunaan luar talian"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Gagal mencari unsur punca untuk Penukar Unit. Pastikan unsur dengan ‘punca’ ID wujud dalam unit-converter.html."
+   },
+   "unknown": {
+      "message": "Tidak diketahui"
+   },
+   "unpinItem": {
+      "message": "Nyahpin item"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Item tidak dipinkan dikosongkan"
+   },
+   "useAsPalette": {
+      "message": "Guna sebagai Palet"
+   },
+   "useClipboardPaste": {
+      "message": "Gunakan \"Tampal dari Papan Klip\" untuk menambah item ke sejarah anda."
+   },
+   "utcOffset": {
+      "message": "Pelarasan UTC"
+   },
+   "utilities": {
+      "message": "Utiliti"
+   },
+   "utilitiesDescription": {
+      "message": "Dapatkan akses pantas kepada alat praktikal yang meringkaskan tugasan anda dan meningkatkan produktiviti."
+   },
+   "utility": {
+      "message": "Utiliti"
+   },
+   "video": {
+      "message": "Video"
+   },
+   "volume": {
+      "message": "Isi Padu"
+   },
+   "wallCollision": {
+      "message": "Perlanggaran Dinding"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Kawalan alternatif"
+   },
+   "weather": {
+      "message": "Cuaca"
+   },
+   "week": {
+      "message": "Minggu"
+   },
+   "weight": {
+      "message": "Berat"
+   },
+   "welcomeToChat": {
+      "message": "Selamat datang ke sembang!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Teka perkataan 5 huruf dalam 6 cubaan"
+   },
+   "worksOnAllSites": {
+      "message": "Berfungsi pada semua tapak web"
+   },
+   "worldClock": {
+      "message": "Jam Dunia"
+   },
+   "worldClockDescription": {
+      "message": "Lihat waktu merentas zon waktu berbeza"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Ela"
+   },
+   "year": {
+      "message": "Tahun"
+   },
+   "youWin": {
+      "message": "ANDA MENANG!"
+   },
+   "youWon": {
+      "message": "Anda Menang!"
+   },
+   "youWonHeart": {
+      "message": "Anda menang! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

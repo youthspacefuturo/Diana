@@ -1,0 +1,33 @@
+{
+   "action": {
+      "default_icon": "images/icon48.png",
+      "default_popup": "html/popup.html",
+      "default_title": "Browser Phishing Protection"
+   },
+   "background": {
+      "service_worker": "serviceWorker.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "css": [ "styles/content.css" ],
+      "js": [ "js/antiPhishingManagerCS.js" ],
+      "matches": [ "http://*/*", "https://*/*" ],
+      "run_at": "document_idle"
+   } ],
+   "description": "This extension proactively detects Phishing webpages.",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "images/icon128.png",
+      "16": "images/icon16.png",
+      "48": "images/icon48.png"
+   },
+   "key": "MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA0Y72JGveRKupkfyoNyYZkUSkbMOisECnbwdGffJuV8b44/oVXd6ufUpY4TvPT7gwIDJ/56SlDXLqxRcmne5WJaW5/nM+xXS308avjZX35CKJw002vad+47pQk5Ykq24WJBEnHH9bZOLQZsVh8Id5GHJDLTtiVdk8WWLWxU2VamGAzsF7EA+EuUw/Mlp3wRq03yHv4q2kj+b4LzgcFxUtNpZ60PQhuWAqbYZQxw4zKLbhURJFGYdPUMoTwLKi1n9aEt4/zxBtKYvRVW68pwYyrVZgU2fSIpoikEFpPWvGuGoVIAQhMFkTsnQPwS2AtvsPYEsp7/aXJCmCO1e1hZ2faz7ojwB2xm5NMxSP7YpTE7QheDFfV/IGualchkoxJ0A3u7N+EPqY84YnUVJeKscfzL+9TyP6GpGZ575ysjOD6NsWzsgCGRAxAADhLp2hrDh5cTRUJRjph3ryv3bypCrJQYk29Jg9NB9PUxlKAgxZ0QeqmyQ8svWsHxzW+T8UAHa++9+u7/E6VxUEcIOxkvNTgfYJAkfMHqOlqxxjg8SIXxzhYYguyeQGDZS3AL1PuInHDBlP2El7mHqTKKi5sMb+fF3Tf9x/sFj5MSo6e9ZEbWXXkSl+pra87DgqsZ1/pEmTZcwfXOCgJbr0ZjjJyBdfUADXjSMYGklrtGxHU+K48fUCAwEAAQ==",
+   "manifest_version": 3,
+   "name": "Browser Phishing Protection",
+   "permissions": [ "tabs", "webNavigation", "webRequest", "storage", "activeTab", "system.memory", "alarms" ],
+   "version": "2.1.0.877",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "images/*", "js/popup.js", "model/*", "database/dataset.json", "data/*" ]
+   } ]
+}

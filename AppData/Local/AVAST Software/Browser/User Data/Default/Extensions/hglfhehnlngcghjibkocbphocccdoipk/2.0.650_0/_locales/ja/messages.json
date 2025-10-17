@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "2048のタイルに到達できるようタイルを組み合わせます"
+   },
+   "acre": {
+      "message": "エーカー"
+   },
+   "addNewNote": {
+      "message": "新しいメモを追加する"
+   },
+   "addTimezone": {
+      "message": "タイムゾーンを追加する"
+   },
+   "addToPalette": {
+      "message": "パレットに追加する"
+   },
+   "addWebsiteLink": {
+      "message": "Webサイトのリンクを追加する"
+   },
+   "allItemsCleared": {
+      "message": "すべての項目が消去されました"
+   },
+   "alreadyAdded": {
+      "message": "追加済み"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "面積"
+   },
+   "arrowKeysInstruction": {
+      "message": "矢印キー：ヘビの方向をコントロールする"
+   },
+   "autos": {
+      "message": "自動車"
+   },
+   "back": {
+      "message": "戻る"
+   },
+   "base64DataPlaceholder": {
+      "message": "Base64エンコードデータがここに表示されます..."
+   },
+   "base64EncodedData": {
+      "message": "Base64エンコードデータ："
+   },
+   "baseCurrency": {
+      "message": "基本通貨"
+   },
+   "baseCurrencyChanged": {
+      "message": "基本通貨を{0}に変更しました"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "定番のブロック崩しアーケードゲーム"
+   },
+   "breathingMode": {
+      "message": "呼吸"
+   },
+   "browser2048": {
+      "message": "ブラウザ版の2048"
+   },
+   "browserBrickBreaker": {
+      "message": "ブラウザ版のブロック崩しゲーム"
+   },
+   "browserFlappyBird": {
+      "message": "ブラウザ版のフラッピーバード"
+   },
+   "browserMinesweeper": {
+      "message": "ブラウザ版のマインスイーパー"
+   },
+   "browserSnake": {
+      "message": "ブラウザ版のヘビゲーム"
+   },
+   "browserSolitaire": {
+      "message": "ブラウザ版のソリティア"
+   },
+   "browserTetris": {
+      "message": "ブラウザ版のテトリス"
+   },
+   "browserWordle": {
+      "message": "ブラウザ版のWordle"
+   },
+   "by": {
+      "message": "提供："
+   },
+   "bytes": {
+      "message": "バイト"
+   },
+   "calculator": {
+      "message": "電卓"
+   },
+   "calculatorDescription": {
+      "message": "基本的な計算機能とメモリ機能が付いたシンプルな計算機"
+   },
+   "calculatorRootNotFound": {
+      "message": "ルート要素が計算機に見つかりませんでした。計算機のHTMLに「ルート」というIDを持つ要素があることを確認してください。"
+   },
+   "cancel": {
+      "message": "キャンセルする"
+   },
+   "celsius": {
+      "message": "摂氏"
+   },
+   "centimeter": {
+      "message": "センチメートル"
+   },
+   "chat": {
+      "message": "チャット"
+   },
+   "clear": {
+      "message": "消去する"
+   },
+   "clearAllItems": {
+      "message": "すべての項目を消去する"
+   },
+   "clearHistory": {
+      "message": "履歴を消去する"
+   },
+   "clearUnpinnedItems": {
+      "message": "ピン留めされていない項目を消去する"
+   },
+   "clickInstruction": {
+      "message": "クリック：カードを選択して移動させる"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "マウスかスペースキーをクリックして鳥を操作"
+   },
+   "clickStartToPlay": {
+      "message": "[スタート] をクリックしてプレイを開始"
+   },
+   "clickToSelectFile": {
+      "message": "クリックしてファイルを選択"
+   },
+   "clipboardManager": {
+      "message": "クリップボードマネージャー"
+   },
+   "clipboardManagerDescription": {
+      "message": "オフラインで利用できるクリップボードツール。直近でコピーした文章をローカルに保存できます"
+   },
+   "clipboardNote": {
+      "message": "注意："
+   },
+   "clipboardPermissionsNote": {
+      "message": "このクリップボードマネージャーには、正常な動作を促すためにクリップボードの許可が必要です。"
+   },
+   "close": {
+      "message": "閉じる"
+   },
+   "collapse": {
+      "message": "折りたたむ"
+   },
+   "colorPicker": {
+      "message": "色選択ツール"
+   },
+   "colorPickerDescription": {
+      "message": "色を選択してパレットを作成"
+   },
+   "colorPickerTitle": {
+      "message": "色選択ツールとパレット作成ツール"
+   },
+   "colorSchemes": {
+      "message": "配色"
+   },
+   "communication": {
+      "message": "コミュニケーション"
+   },
+   "confirmDelete": {
+      "message": "削除を確定する"
+   },
+   "confirmDeleteMessage": {
+      "message": "このクリップボードの項目を削除しますか？"
+   },
+   "congratulations": {
+      "message": "おめでとうございます"
+   },
+   "conversionLoaded": {
+      "message": "換算値が履歴から読み込まれました"
+   },
+   "convert": {
+      "message": "換算する"
+   },
+   "copied": {
+      "message": "コピーされました"
+   },
+   "copiedToClipboard": {
+      "message": "クリップボードにコピーしました"
+   },
+   "copiedToClipboardValue": {
+      "message": "{0}をクリップボードにコピーしました"
+   },
+   "copyBase64": {
+      "message": "Base64をコピーする"
+   },
+   "copyDataOnly": {
+      "message": "データのコピーのみ"
+   },
+   "copyHex": {
+      "message": "HEXをコピーする"
+   },
+   "copyHsl": {
+      "message": "HSLをコピーする"
+   },
+   "copyRgb": {
+      "message": "RGBをコピーする"
+   },
+   "copyToClipboard": {
+      "message": "クリップボードにコピーする"
+   },
+   "copyToClipboardAction": {
+      "message": "クリップボードにコピーする"
+   },
+   "cup": {
+      "message": "カップ"
+   },
+   "currenciesFound": {
+      "message": "通貨が見つかりました"
+   },
+   "currentPalette": {
+      "message": "現在のパレット"
+   },
+   "currentTime": {
+      "message": "現在の時刻"
+   },
+   "custom": {
+      "message": "カスタム："
+   },
+   "customize": {
+      "message": "カスタマイズする"
+   },
+   "customizeDescription": {
+      "message": "個々のスタイルに合わせて、サイドパネルをカスタマイズすれば、ブラウザが使いやすくなります。"
+   },
+   "day": {
+      "message": "日"
+   },
+   "daysAgo": {
+      "message": "{0}日前"
+   },
+   "deals": {
+      "message": "お得な情報"
+   },
+   "dealsDescription": {
+      "message": "最新のキャンペーンを見逃さないように、毎日更新されるお得な情報をチェックしましょう。"
+   },
+   "delete": {
+      "message": "削除する"
+   },
+   "deleteItem": {
+      "message": "項目を削除する"
+   },
+   "deleteNote": {
+      "message": "メモを削除する"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "50種類以上の通貨と通貨記号を検出"
+   },
+   "disabled": {
+      "message": "オフ"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "ダブルクリック：カードを組札に自動的に移動させる"
+   },
+   "dragInstruction": {
+      "message": "ドラッグ：カードを列から列に移動させる"
+   },
+   "dstActive": {
+      "message": "夏時間が有効"
+   },
+   "edit": {
+      "message": "編集する"
+   },
+   "enabled": {
+      "message": "オン"
+   },
+   "energy": {
+      "message": "エネルギー"
+   },
+   "enterClickInstruction": {
+      "message": "Enterキー／クリック：ボールを発射する"
+   },
+   "entertainment": {
+      "message": "エンターテインメント"
+   },
+   "error": {
+      "message": "エラー"
+   },
+   "errorLoadingNews": {
+      "message": "ニュースの読み込みエラー"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "息を吐く："
+   },
+   "extShortDesc": {
+      "message": "ブラウザのサイドパネル拡張"
+   },
+   "extTitle": {
+      "message": "サイドパネル拡張"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "華氏"
+   },
+   "failedToCopy": {
+      "message": "クリップボードへのコピーを失敗しました"
+   },
+   "failedToLoadNews": {
+      "message": "ニュースの読み込みに失敗しました"
+   },
+   "failedToLoadSettings": {
+      "message": "設定の読み込みに失敗しました"
+   },
+   "failedToReadClipboard": {
+      "message": "クリップボードの読み込みに失敗しました。許可を確認してください。"
+   },
+   "failedToResetStats": {
+      "message": "統計をリセットできませんでした"
+   },
+   "failedToSaveSettings": {
+      "message": "設定の保存に失敗しました"
+   },
+   "failedToUpdateConverter": {
+      "message": "換算ツールの状態を更新できませんでした"
+   },
+   "fast": {
+      "message": "速い"
+   },
+   "featured": {
+      "message": "特集"
+   },
+   "features": {
+      "message": "機能"
+   },
+   "feetPerSecond": {
+      "message": "フィート／秒"
+   },
+   "fileName": {
+      "message": "ファイル名："
+   },
+   "fileSize": {
+      "message": "ファイルサイズ："
+   },
+   "fileSizeBase64": {
+      "message": "ファイルサイズとBase64"
+   },
+   "fileSizeBase64Description": {
+      "message": "テキストや画像をBase64に変換して、ファイルサイズを計算できます"
+   },
+   "fileType": {
+      "message": "ファイルの種類："
+   },
+   "finalScore": {
+      "message": "最終スコア"
+   },
+   "finance": {
+      "message": "ファイナンス"
+   },
+   "flappyBirdDescription": {
+      "message": "鳥を操作して土管の間の狭い隙間を進ませます"
+   },
+   "fluidOunce": {
+      "message": "液量オンス"
+   },
+   "focusTimer": {
+      "message": "フォーカスタイマー"
+   },
+   "focusTimerDescription": {
+      "message": "ポモドーロタイマー、呼吸ガイド、ストップウォッチなどのツール。生産性やマインドフルネスのために利用できます"
+   },
+   "foot": {
+      "message": "フィート"
+   },
+   "freeShippingAmazon": {
+      "message": "+ アマゾンでの無料配送"
+   },
+   "from": {
+      "message": "前"
+   },
+   "gallon": {
+      "message": "ガロン（米国）"
+   },
+   "gameControls": {
+      "message": "ゲームコントロール"
+   },
+   "gameOver": {
+      "message": "ゲームオーバー"
+   },
+   "gameOverExclamation": {
+      "message": "ゲームオーバー"
+   },
+   "gameOverExclamationMark": {
+      "message": "ゲームオーバー"
+   },
+   "gameOverMessage": {
+      "message": "ゲームオーバー"
+   },
+   "gameOverStatus": {
+      "message": "ゲームオーバー"
+   },
+   "gameOverWordWas": {
+      "message": "ゲームオーバー正解の英単語： "
+   },
+   "gamePaused": {
+      "message": "ゲームが一時停止しました"
+   },
+   "gameReset": {
+      "message": "ゲームのリセット"
+   },
+   "gameStats": {
+      "message": "ゲームの状況"
+   },
+   "games": {
+      "message": "ゲーム"
+   },
+   "gamesDescription": {
+      "message": "息抜きをお探しですか？気分転換にはミニゲームがおすすめです。"
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "グラム"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "健康"
+   },
+   "hectare": {
+      "message": "ヘクタール"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "ハイスコア"
+   },
+   "highScoreLabel": {
+      "message": "ハイスコア： "
+   },
+   "history": {
+      "message": "履歴"
+   },
+   "historyCleared": {
+      "message": "履歴が消去されました"
+   },
+   "hold": {
+      "message": "息を止める："
+   },
+   "home": {
+      "message": "ホーム"
+   },
+   "homeDescription": {
+      "message": "サイドパネルからスマート検索が可能です。検索結果を見比べたり、Webサイトを検索したりすることが簡単にできます。"
+   },
+   "hour": {
+      "message": "時間"
+   },
+   "hoursAgo": {
+      "message": "{0}時間前"
+   },
+   "howToUse": {
+      "message": "使用方法"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "インチ"
+   },
+   "info": {
+      "message": "情報"
+   },
+   "inhale": {
+      "message": "息を吸い込む："
+   },
+   "itemAddedToClipboard": {
+      "message": "クリップボードの履歴に追加された項目"
+   },
+   "itemAlreadyExists": {
+      "message": "クリップボードにすでに存在している項目"
+   },
+   "itemDeleted": {
+      "message": "項目が削除されました"
+   },
+   "itemPinUpdated": {
+      "message": "項目のピン留めの状態が更新されました"
+   },
+   "itemsCount": {
+      "message": "{0}／{1}個の項目"
+   },
+   "justNow": {
+      "message": "たった今"
+   },
+   "kelvin": {
+      "message": "ケルビン"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "キログラム"
+   },
+   "kilometer": {
+      "message": "キロメートル"
+   },
+   "kilometersPerHour": {
+      "message": "キロメートル／時"
+   },
+   "knot": {
+      "message": "ノット"
+   },
+   "lap": {
+      "message": "ラップ"
+   },
+   "lapNumber": {
+      "message": "ラップ{0}"
+   },
+   "lastActivity": {
+      "message": "直近の操作"
+   },
+   "lastModified": {
+      "message": "最終更新日："
+   },
+   "leftRightArrowsInstruction": {
+      "message": "左右の矢印：ラケットを移動させる"
+   },
+   "length": {
+      "message": "長さ"
+   },
+   "level": {
+      "message": "レベル"
+   },
+   "levelComplete": {
+      "message": "完了"
+   },
+   "levelCompleteStatus": {
+      "message": "ステージをクリアしました"
+   },
+   "levelReady": {
+      "message": "準備完了"
+   },
+   "lifestyle": {
+      "message": "ライフスタイル"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "動作が軽くて快適"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "リットル"
+   },
+   "lives": {
+      "message": "個"
+   },
+   "loading": {
+      "message": "読み込み中..."
+   },
+   "loadingNews": {
+      "message": "ニュースを読み込んでいます..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "ループタイマー（集中→休憩）"
+   },
+   "loopTimer": {
+      "message": "ループタイマー（集中→休憩）"
+   },
+   "mainMenu": {
+      "message": "メインメニュー"
+   },
+   "maxFileSize": {
+      "message": "最大ファイルサイズ：10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "メートル"
+   },
+   "metersPerSecond": {
+      "message": "メートル／秒"
+   },
+   "mile": {
+      "message": "マイル"
+   },
+   "milesPerHour": {
+      "message": "マイル／時"
+   },
+   "milliliter": {
+      "message": "ミリリットル"
+   },
+   "millimeter": {
+      "message": "ミリメートル"
+   },
+   "minesweeperDescription": {
+      "message": "隠された地雷を避ける定番のパズルゲーム"
+   },
+   "minute": {
+      "message": "分"
+   },
+   "minutes": {
+      "message": "分"
+   },
+   "minutesAgo": {
+      "message": "{0}分前"
+   },
+   "month": {
+      "message": "月"
+   },
+   "moreDeals": {
+      "message": "お得な情報をもっと見る"
+   },
+   "moreNews": {
+      "message": "ニュースをもっと見る"
+   },
+   "moves": {
+      "message": "回"
+   },
+   "music": {
+      "message": "音楽"
+   },
+   "myWebsites": {
+      "message": "My Webサイト"
+   },
+   "never": {
+      "message": "なし"
+   },
+   "newBestTime": {
+      "message": "最短の新記録です"
+   },
+   "newNote": {
+      "message": "新しいメモ"
+   },
+   "news": {
+      "message": "ニュース"
+   },
+   "newsDescription": {
+      "message": "世界中の最新ニュースやトレンドを確認できます。"
+   },
+   "nextLevel": {
+      "message": "次のレベル"
+   },
+   "noClipboardItems": {
+      "message": "クリップボードの項目が見つかりません。"
+   },
+   "noMoveToUndo": {
+      "message": "元に戻る操作はありません"
+   },
+   "noNotesFound": {
+      "message": "マッチするメモが見つかりません"
+   },
+   "noNotesYet": {
+      "message": "メモはまだありません"
+   },
+   "noTimezonesFound": {
+      "message": "タイムゾーンが見つかりません"
+   },
+   "normal": {
+      "message": "ノーマル"
+   },
+   "notEnoughLetters": {
+      "message": "文字数が足りません"
+   },
+   "notes": {
+      "message": "メモ"
+   },
+   "notesDescription": {
+      "message": "思いついたことをすぐに記録しましょう。アイデアをメモしてリストを簡単に作成できます。"
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "左側"
+   },
+   "onTheRight": {
+      "message": "右側"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "オンス"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P：ゲームを一時停止／再開する"
+   },
+   "paletteName": {
+      "message": "パレット名"
+   },
+   "pasteFromClipboard": {
+      "message": "📋クリップボードから貼り付ける"
+   },
+   "pause": {
+      "message": "一時停止する"
+   },
+   "paused": {
+      "message": "一時停止しました"
+   },
+   "pausedStatus": {
+      "message": "一時停止しました"
+   },
+   "pinItem": {
+      "message": "項目をピン留めする"
+   },
+   "pint": {
+      "message": "パイント"
+   },
+   "playAgain": {
+      "message": "もう一度プレイする"
+   },
+   "playing": {
+      "message": "プレイ中"
+   },
+   "pound": {
+      "message": "ポンド"
+   },
+   "powerUps": {
+      "message": "パワーアップ"
+   },
+   "precision": {
+      "message": "精度"
+   },
+   "pressSpaceToResume": {
+      "message": "スペースキーを押すか、[再開する] をクリックして再開"
+   },
+   "pressure": {
+      "message": "圧力"
+   },
+   "preview": {
+      "message": "プレビュー"
+   },
+   "published": {
+      "message": "公開済み"
+   },
+   "quart": {
+      "message": "クォート"
+   },
+   "ready": {
+      "message": "プレイの準備が完了"
+   },
+   "realtimeConversion": {
+      "message": "マウスカーソルを重ねた時にリアルタイムで表示"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "削除する"
+   },
+   "removeTimezone": {
+      "message": "削除する"
+   },
+   "reset": {
+      "message": "リセット"
+   },
+   "resetGame": {
+      "message": "ゲームをリセットする"
+   },
+   "resetStatistics": {
+      "message": "統計をリセットする"
+   },
+   "restart": {
+      "message": "再スタートする"
+   },
+   "restartInstruction": {
+      "message": "再スタート：ゲームを新しく開始する"
+   },
+   "resume": {
+      "message": "再開する"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "パレットを保存する"
+   },
+   "savedPalettes": {
+      "message": "保存されたパレット"
+   },
+   "score": {
+      "message": "スコア"
+   },
+   "search": {
+      "message": "検索"
+   },
+   "searchClipboardItems": {
+      "message": "クリップボードの項目を検索..."
+   },
+   "searchForCity": {
+      "message": "都市を検索"
+   },
+   "searchForNote": {
+      "message": "検索"
+   },
+   "searchTimezone": {
+      "message": "タイムゾーンを検索..."
+   },
+   "second": {
+      "message": "秒"
+   },
+   "send": {
+      "message": "送信"
+   },
+   "settings": {
+      "message": "設定"
+   },
+   "showTooltips": {
+      "message": "換算のツールチップを表示"
+   },
+   "sidePanelPosition": {
+      "message": "サイドパネルの位置"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "ゆっくり"
+   },
+   "smartConverterDescription": {
+      "message": "Webページ上の通貨を自動検出して、マウスカーソルを重ねた時に換算値を表示します。価格情報が掲載されているサイトならどのサイトでも利用できます。"
+   },
+   "smartConverterDisabled": {
+      "message": "スマート単位換算ツールがオフです"
+   },
+   "smartConverterEnabled": {
+      "message": "スマート単位換算ツールがオンです"
+   },
+   "smartUnitConverter": {
+      "message": "💱スマート単位換算ツール"
+   },
+   "snakeDescription": {
+      "message": "定番のヘビゲーム（最新機能付き）"
+   },
+   "social": {
+      "message": "ソーシャル"
+   },
+   "solitaireDescription": {
+      "message": "定番のソリティアカードゲーム"
+   },
+   "soundCues": {
+      "message": "サウンドキュー"
+   },
+   "soundNotifications": {
+      "message": "サウンド通知"
+   },
+   "spaceInstruction": {
+      "message": "スペースキー：ゲームを一時停止／再開する"
+   },
+   "speed": {
+      "message": "スピード"
+   },
+   "speedCategory": {
+      "message": "スピード"
+   },
+   "sponsored": {
+      "message": "スポンサー"
+   },
+   "sports": {
+      "message": "スポーツ"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "平方センチメートル"
+   },
+   "squareFoot": {
+      "message": "平方フィート"
+   },
+   "squareInch": {
+      "message": "平方インチ"
+   },
+   "squareKilometer": {
+      "message": "平方キロメートル"
+   },
+   "squareMeter": {
+      "message": "平方メートル"
+   },
+   "standardTime": {
+      "message": "標準時"
+   },
+   "start": {
+      "message": "スタート"
+   },
+   "statistics": {
+      "message": "統計"
+   },
+   "statisticsReset": {
+      "message": "統計のリセット"
+   },
+   "step1": {
+      "message": "1.上のトグルボタンを使って、スマート単位換算ツールをオンにします"
+   },
+   "step2": {
+      "message": "2.通貨が掲載されているWebサイト（ショッピングサイトやニュース記事）にアクセスします"
+   },
+   "step3": {
+      "message": "3.検出された通貨の上にマウスカーソルを重ねると、基本通貨に換算された値を確認できます"
+   },
+   "step4": {
+      "message": "4.検出された通貨は破線で強調表示されます"
+   },
+   "stone": {
+      "message": "ストーン"
+   },
+   "stopwatchMode": {
+      "message": "ストップウォッチ"
+   },
+   "supportsFormats": {
+      "message": "複数の数字表記に対応"
+   },
+   "swap": {
+      "message": "置き換える"
+   },
+   "switchUnits": {
+      "message": "単位を切り替える"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "気温"
+   },
+   "testConversionTriggered": {
+      "message": "テスト換算を実行しました。Webページで通貨を確認してください。"
+   },
+   "testConverter": {
+      "message": "テスト換算ツール"
+   },
+   "tetrisDescription": {
+      "message": "定番のブロック積み上げパズルゲーム"
+   },
+   "time": {
+      "message": "時間"
+   },
+   "timeDuration": {
+      "message": "時間"
+   },
+   "timerRootNotFound": {
+      "message": "ルート要素がタイマーに見つかりませんでした。タイマーのHTMLに「ルート」というIDを持つ要素があることを確認してください。"
+   },
+   "to": {
+      "message": "後"
+   },
+   "toggleMode": {
+      "message": "トグルボタンのダーク／ライトモード"
+   },
+   "ton": {
+      "message": "トン"
+   },
+   "tooltipsDisabled": {
+      "message": "ツールチップがオフです"
+   },
+   "tooltipsEnabled": {
+      "message": "ツールチップがオンです"
+   },
+   "topNews": {
+      "message": "トップニュース"
+   },
+   "totalConversions": {
+      "message": "換算値の合計"
+   },
+   "travel": {
+      "message": "旅行"
+   },
+   "typeMessage": {
+      "message": "メッセージを入力..."
+   },
+   "undo": {
+      "message": "元に戻す"
+   },
+   "undoDisabled": {
+      "message": "元に戻る操作は無効です"
+   },
+   "undoInstruction": {
+      "message": "元に戻す：直近の操作を元に戻す"
+   },
+   "unitConverter": {
+      "message": "単位換算ツール"
+   },
+   "unitConverterDescription": {
+      "message": "多目的に使える単位換算ツール。縦並びにコンパクトに配置され、オフラインで利用できます"
+   },
+   "unitConverterRootNotFound": {
+      "message": "ルート要素が単位換算ツールに見つかりませんでした。単位換算ツールのHTMLに「ルート」というIDを持つ要素があることを確認してください。"
+   },
+   "unknown": {
+      "message": "不明"
+   },
+   "unpinItem": {
+      "message": "項目のピン留めを外す"
+   },
+   "unpinnedItemsCleared": {
+      "message": "ピン留めされていない項目が消去されました"
+   },
+   "useAsPalette": {
+      "message": "パレットとして使用"
+   },
+   "useClipboardPaste": {
+      "message": "[クリップボードから貼り付ける] を使用して、項目を履歴に追加します。"
+   },
+   "utcOffset": {
+      "message": "協定世界時との差"
+   },
+   "utilities": {
+      "message": "ユーティリティーズ"
+   },
+   "utilitiesDescription": {
+      "message": "便利なツールに簡単にアクセスできます。タスクが楽になり、生産性が向上します。"
+   },
+   "utility": {
+      "message": "ユーティリティ"
+   },
+   "video": {
+      "message": "動画"
+   },
+   "volume": {
+      "message": "体積"
+   },
+   "wallCollision": {
+      "message": "壁衝突"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD：代わりのコントロールキー"
+   },
+   "weather": {
+      "message": "天気予報"
+   },
+   "week": {
+      "message": "週"
+   },
+   "weight": {
+      "message": "重さ"
+   },
+   "welcomeToChat": {
+      "message": "チャットへようこそ"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "5文字の英単語を推理（チャンスは6回）"
+   },
+   "worksOnAllSites": {
+      "message": "あらゆるWebサイトで利用可能"
+   },
+   "worldClock": {
+      "message": "世界時計"
+   },
+   "worldClockDescription": {
+      "message": "異なるタイムゾーンの時刻を表示"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo!メール"
+   },
+   "yard": {
+      "message": "ヤード"
+   },
+   "year": {
+      "message": "年"
+   },
+   "youWin": {
+      "message": "勝利しました"
+   },
+   "youWon": {
+      "message": "勝利しました"
+   },
+   "youWonHeart": {
+      "message": "勝利しました♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

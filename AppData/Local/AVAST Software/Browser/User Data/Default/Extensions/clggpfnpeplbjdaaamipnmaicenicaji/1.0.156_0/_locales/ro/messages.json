@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "CONSIMȚĂMÂNT PENTRU COOKIE-URI REZOLVAT"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Gestionează automat bannerele și popup-urile de consimțământ pentru modulele cookie"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Manager de aprobare pentru module cookie"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Editați static/options.html pentru a modifica această pagină!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Pagina Opțiuni"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Trimiteți feedback"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Managerul de aprobare pentru module cookie este OPRIT"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Managerul de aprobare pentru module cookie este PORNIT"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Bannere module cookie rezolvate: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Обединявайте плочки, за да достигнете до 2048 плочки"
+   },
+   "acre": {
+      "message": "Акър"
+   },
+   "addNewNote": {
+      "message": "Добавяне на нова бележка"
+   },
+   "addTimezone": {
+      "message": "Добавяне на часова зона"
+   },
+   "addToPalette": {
+      "message": "Добавяне в палитра"
+   },
+   "addWebsiteLink": {
+      "message": "Добавяне на връзка към уеб сайт"
+   },
+   "allItemsCleared": {
+      "message": "Всички елементи са изчистени"
+   },
+   "alreadyAdded": {
+      "message": "Вече е добавено"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Зона"
+   },
+   "arrowKeysInstruction": {
+      "message": "Клавиши със стрелки Контролирайте посоката на змията"
+   },
+   "autos": {
+      "message": "Автомобили"
+   },
+   "back": {
+      "message": "Назад"
+   },
+   "base64DataPlaceholder": {
+      "message": "Base64 кодираните данни ще се появят тук..."
+   },
+   "base64EncodedData": {
+      "message": "Base64 кодирани данни:"
+   },
+   "baseCurrency": {
+      "message": "Основна валута"
+   },
+   "baseCurrencyChanged": {
+      "message": "Основната валута е сменена на {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Класическа аркадна игра с чупене на тухли"
+   },
+   "breathingMode": {
+      "message": "Дишане"
+   },
+   "browser2048": {
+      "message": "Browser 2048"
+   },
+   "browserBrickBreaker": {
+      "message": "Browser Brick Breaker"
+   },
+   "browserFlappyBird": {
+      "message": "Browser Flappy Bird"
+   },
+   "browserMinesweeper": {
+      "message": "Browser Minesweeper"
+   },
+   "browserSnake": {
+      "message": "Browser Snake"
+   },
+   "browserSolitaire": {
+      "message": "Browser Solitaire"
+   },
+   "browserTetris": {
+      "message": "Browser Tetris"
+   },
+   "browserWordle": {
+      "message": "Browser Wordle"
+   },
+   "by": {
+      "message": "От"
+   },
+   "bytes": {
+      "message": "Байта"
+   },
+   "calculator": {
+      "message": "Калкулатор"
+   },
+   "calculatorDescription": {
+      "message": "Обикновен калкулатор с основни аритметични операции и функции за памет"
+   },
+   "calculatorRootNotFound": {
+      "message": "Неуспешно откриване на коренния елемент за Калкулатор Уверете се, че съществува елемент с ИД „root“ в calculator.html."
+   },
+   "cancel": {
+      "message": "Отказ"
+   },
+   "celsius": {
+      "message": "Целзий"
+   },
+   "centimeter": {
+      "message": "Сантиметър"
+   },
+   "chat": {
+      "message": "Чат"
+   },
+   "clear": {
+      "message": "Изчистване"
+   },
+   "clearAllItems": {
+      "message": "Изчистване на всички елементи"
+   },
+   "clearHistory": {
+      "message": "Изчистване на история"
+   },
+   "clearUnpinnedItems": {
+      "message": "Изчистване на откачени елементи"
+   },
+   "clickInstruction": {
+      "message": "Щракване: Изберете и придвижвайте картите"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Щракнете или натиснете клавиша за интервал за пляскане с крила"
+   },
+   "clickStartToPlay": {
+      "message": "Щракнете върху СТАРТ, за да играете"
+   },
+   "clickToSelectFile": {
+      "message": "Щракнете, за да изберете файл"
+   },
+   "clipboardManager": {
+      "message": "Диспечер на клипборд"
+   },
+   "clipboardManagerDescription": {
+      "message": "Офлайн клипборд инструмент, който съхранява локално наскоро копирани текстови фрагменти"
+   },
+   "clipboardNote": {
+      "message": "Забележка:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Този диспечер на клипборда изисква разрешения за клипборда, за да функционира правилно."
+   },
+   "close": {
+      "message": "Затваряне"
+   },
+   "collapse": {
+      "message": "Свиване"
+   },
+   "colorPicker": {
+      "message": "Избирач на цветове"
+   },
+   "colorPickerDescription": {
+      "message": "Избиране на цветове и създаване на палитри"
+   },
+   "colorPickerTitle": {
+      "message": "Избирач на цветове и създател на палитри"
+   },
+   "colorSchemes": {
+      "message": "Цветови схеми"
+   },
+   "communication": {
+      "message": "Комуникация"
+   },
+   "confirmDelete": {
+      "message": "Потвърждаване на изтриването"
+   },
+   "confirmDeleteMessage": {
+      "message": "Наистина ли искате да изтриете този елемент в клипборда?"
+   },
+   "congratulations": {
+      "message": "Поздравления!"
+   },
+   "conversionLoaded": {
+      "message": "Конвертиране, заредено от историята"
+   },
+   "convert": {
+      "message": "Преобразуване"
+   },
+   "copied": {
+      "message": "Копирано!"
+   },
+   "copiedToClipboard": {
+      "message": "Копирано в клипборда!"
+   },
+   "copiedToClipboardValue": {
+      "message": "Копиране на {0} в клипборда!"
+   },
+   "copyBase64": {
+      "message": "Копиране на Base64"
+   },
+   "copyDataOnly": {
+      "message": "Копиране само на данни"
+   },
+   "copyHex": {
+      "message": "Копиране на HEX"
+   },
+   "copyHsl": {
+      "message": "Копиране на HSL"
+   },
+   "copyRgb": {
+      "message": "Копиране на RGB"
+   },
+   "copyToClipboard": {
+      "message": "Копирай в клипборда"
+   },
+   "copyToClipboardAction": {
+      "message": "Копирай в клипборда"
+   },
+   "cup": {
+      "message": "Чаша"
+   },
+   "currenciesFound": {
+      "message": "Открити валути"
+   },
+   "currentPalette": {
+      "message": "Текуща палитра"
+   },
+   "currentTime": {
+      "message": "Текущо време"
+   },
+   "custom": {
+      "message": "Персонализирано:"
+   },
+   "customize": {
+      "message": "Персонализиране"
+   },
+   "customizeDescription": {
+      "message": "Направете браузъра си свой собствен – персонализирайте Страничния панел, за да съответства на вашия стил."
+   },
+   "day": {
+      "message": "Ден"
+   },
+   "daysAgo": {
+      "message": "Преди {0}d"
+   },
+   "deals": {
+      "message": "Оферти"
+   },
+   "dealsDescription": {
+      "message": "Вземете най-добрите оферти за деня и спестете много – проверявайте новите предложения всеки ден."
+   },
+   "delete": {
+      "message": "Изтриване"
+   },
+   "deleteItem": {
+      "message": "Изтриване на елемент"
+   },
+   "deleteNote": {
+      "message": "Изтриване на бележка"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Открива над 50 валути и символи"
+   },
+   "disabled": {
+      "message": "Дезактивиран"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Двукратно щракване: Автоматично преместване на карта до основата"
+   },
+   "dragInstruction": {
+      "message": "Плъзгане: Преместване на карти между колоните"
+   },
+   "dstActive": {
+      "message": "DST активно"
+   },
+   "edit": {
+      "message": "Редактиране"
+   },
+   "enabled": {
+      "message": "Активиран"
+   },
+   "energy": {
+      "message": "Енергия"
+   },
+   "enterClickInstruction": {
+      "message": "Клавиш Enter/щракване: Стартиране на топче"
+   },
+   "entertainment": {
+      "message": "Забавление"
+   },
+   "error": {
+      "message": "Грешка"
+   },
+   "errorLoadingNews": {
+      "message": "Грешка при зареждане на новини"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Издишване:"
+   },
+   "extShortDesc": {
+      "message": "Разширение на страничния панел на браузъра"
+   },
+   "extTitle": {
+      "message": "Разширение на страничния панел"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Фаренхайт"
+   },
+   "failedToCopy": {
+      "message": "Неуспешно копиране в клипборда"
+   },
+   "failedToLoadNews": {
+      "message": "Неуспешно зареждане на новини"
+   },
+   "failedToLoadSettings": {
+      "message": "Неуспешно зареждане на настройки"
+   },
+   "failedToReadClipboard": {
+      "message": "Неуспешно прочитане на клипборда. Проверете разрешенията."
+   },
+   "failedToResetStats": {
+      "message": "Неуспешно нулиране на статистиката"
+   },
+   "failedToSaveSettings": {
+      "message": "Неуспешно записване на настройки"
+   },
+   "failedToUpdateConverter": {
+      "message": "Неуспешно актуализиране на състоянието на конвертора"
+   },
+   "fast": {
+      "message": "Бързо"
+   },
+   "featured": {
+      "message": "Актуални"
+   },
+   "features": {
+      "message": "Функции"
+   },
+   "feetPerSecond": {
+      "message": "Фута/секунда"
+   },
+   "fileName": {
+      "message": "Име на файла:"
+   },
+   "fileSize": {
+      "message": "Размер на файла:"
+   },
+   "fileSizeBase64": {
+      "message": "Размер на файла и Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Конвертиране на текст и изображения в base64 и изчисляване на размерите на файловете"
+   },
+   "fileType": {
+      "message": "Тип на файла:"
+   },
+   "finalScore": {
+      "message": "Краен резултат"
+   },
+   "finance": {
+      "message": "Финанси"
+   },
+   "flappyBirdDescription": {
+      "message": "Навигирайте птица през тесни пролуки в тръбите"
+   },
+   "fluidOunce": {
+      "message": "Течна унция"
+   },
+   "focusTimer": {
+      "message": "Таймер за фокусиране"
+   },
+   "focusTimerDescription": {
+      "message": "Pomodoro таймер, ръководство за дишане и хронометър за продуктивност и съзнателност"
+   },
+   "foot": {
+      "message": "Фут"
+   },
+   "freeShippingAmazon": {
+      "message": "+ безплатна доставка в Amazon"
+   },
+   "from": {
+      "message": "От"
+   },
+   "gallon": {
+      "message": "Галон (САЩ)"
+   },
+   "gameControls": {
+      "message": "Контроли на играта"
+   },
+   "gameOver": {
+      "message": "Край на играта"
+   },
+   "gameOverExclamation": {
+      "message": "Край на играта!"
+   },
+   "gameOverExclamationMark": {
+      "message": "КРАЙ НА ИГРАТА"
+   },
+   "gameOverMessage": {
+      "message": "Край на играта"
+   },
+   "gameOverStatus": {
+      "message": "Край на играта"
+   },
+   "gameOverWordWas": {
+      "message": "Край на играта! Думата беше "
+   },
+   "gamePaused": {
+      "message": "Играта е на пауза"
+   },
+   "gameReset": {
+      "message": "Играта се нулира"
+   },
+   "gameStats": {
+      "message": "Статистики за играта"
+   },
+   "games": {
+      "message": "Игри"
+   },
+   "gamesDescription": {
+      "message": "Нуждаете се от почивка? Изпробвайте нашите мини игри за бързо и релаксиращо бягство."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Грам"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Здраве"
+   },
+   "hectare": {
+      "message": "Хектар"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Най-висок резултат"
+   },
+   "highScoreLabel": {
+      "message": "Най-висок резултат: "
+   },
+   "history": {
+      "message": "История"
+   },
+   "historyCleared": {
+      "message": "Историята е изчистена"
+   },
+   "hold": {
+      "message": "Задържане:"
+   },
+   "home": {
+      "message": "Дом"
+   },
+   "homeDescription": {
+      "message": "Търсете по-интелигентно с помощта на Страничен панел – сравнявайте бързо резултатите от търсенето и изследвайте мрежата с лекота."
+   },
+   "hour": {
+      "message": "Час"
+   },
+   "hoursAgo": {
+      "message": "Преди {0}h"
+   },
+   "howToUse": {
+      "message": "Начин на употреба"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Инч"
+   },
+   "info": {
+      "message": "Информация"
+   },
+   "inhale": {
+      "message": "Вдишване:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Добавен елемент в историята на клипборда"
+   },
+   "itemAlreadyExists": {
+      "message": "Елементът вече съществува в клипборда"
+   },
+   "itemDeleted": {
+      "message": "Елементът е изтрит"
+   },
+   "itemPinUpdated": {
+      "message": "Актуализиран статус на закачен елемент"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} елемента"
+   },
+   "justNow": {
+      "message": "Току-що"
+   },
+   "kelvin": {
+      "message": "Келвин"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Килограм"
+   },
+   "kilometer": {
+      "message": "Километър"
+   },
+   "kilometersPerHour": {
+      "message": "Километри/час"
+   },
+   "knot": {
+      "message": "Възел"
+   },
+   "lap": {
+      "message": "Обиколка"
+   },
+   "lapNumber": {
+      "message": "Обиколка {0}"
+   },
+   "lastActivity": {
+      "message": "Последна дейност"
+   },
+   "lastModified": {
+      "message": "Последна промяна:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Стрелки наляво/надясно: Преместване на греблото"
+   },
+   "length": {
+      "message": "Дължина"
+   },
+   "level": {
+      "message": "Ниво"
+   },
+   "levelComplete": {
+      "message": "Завършено!"
+   },
+   "levelCompleteStatus": {
+      "message": "Нивото завърши!"
+   },
+   "levelReady": {
+      "message": "Готово!"
+   },
+   "lifestyle": {
+      "message": "Начин на живот"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Леко и бързо"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Литър"
+   },
+   "lives": {
+      "message": "Животи"
+   },
+   "loading": {
+      "message": "Зареждане..."
+   },
+   "loadingNews": {
+      "message": "Зареждане на новини..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Таймер за цикъл (Фокус → Почивка)"
+   },
+   "loopTimer": {
+      "message": "Таймер за цикъл (Фокус → Почивка)"
+   },
+   "mainMenu": {
+      "message": "Главно меню"
+   },
+   "maxFileSize": {
+      "message": "Максимален размер на файла: 10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Метър"
+   },
+   "metersPerSecond": {
+      "message": "Метри/секунда"
+   },
+   "mile": {
+      "message": "Миля"
+   },
+   "milesPerHour": {
+      "message": "Мили/час"
+   },
+   "milliliter": {
+      "message": "Милилитър"
+   },
+   "millimeter": {
+      "message": "Милиметър"
+   },
+   "minesweeperDescription": {
+      "message": "Класическа пъзел игра, в която избягвате скрити мини"
+   },
+   "minute": {
+      "message": "Минута"
+   },
+   "minutes": {
+      "message": "минути"
+   },
+   "minutesAgo": {
+      "message": "Преди {0}m"
+   },
+   "month": {
+      "message": "Месец"
+   },
+   "moreDeals": {
+      "message": "Още оферти"
+   },
+   "moreNews": {
+      "message": "Още новини"
+   },
+   "moves": {
+      "message": "Ходове"
+   },
+   "music": {
+      "message": "Музика"
+   },
+   "myWebsites": {
+      "message": "МОИТЕ УЕБСАЙТОВЕ"
+   },
+   "never": {
+      "message": "Никога"
+   },
+   "newBestTime": {
+      "message": "НОВО НАЙ-ДОБРО ВРЕМЕ"
+   },
+   "newNote": {
+      "message": "Нова бележка"
+   },
+   "news": {
+      "message": "Новини"
+   },
+   "newsDescription": {
+      "message": "Получавайте най-новите новини и актуални истории от целия свят."
+   },
+   "nextLevel": {
+      "message": "Следващо ниво"
+   },
+   "noClipboardItems": {
+      "message": "Няма намерени елементи в клипборда."
+   },
+   "noMoveToUndo": {
+      "message": "Няма ход за отмяна."
+   },
+   "noNotesFound": {
+      "message": "Не са намерени бележки, съответстващи на"
+   },
+   "noNotesYet": {
+      "message": "Все още няма бележки"
+   },
+   "noTimezonesFound": {
+      "message": "Не са намерени часови зони за"
+   },
+   "normal": {
+      "message": "Нормално"
+   },
+   "notEnoughLetters": {
+      "message": "Няма достатъчно букви"
+   },
+   "notes": {
+      "message": "Бележки"
+   },
+   "notesDescription": {
+      "message": "Улавяйте мислите си мигновено! Записвайте идеи и създавайте списъци с лекота."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "От лявата страна"
+   },
+   "onTheRight": {
+      "message": "От дясната страна"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Унция"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: Пауза/възобновяване на играта"
+   },
+   "paletteName": {
+      "message": "Име на палитра"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Поставяне от клипборда"
+   },
+   "pause": {
+      "message": "Пауза"
+   },
+   "paused": {
+      "message": "НА ПАУЗА"
+   },
+   "pausedStatus": {
+      "message": "НА ПАУЗА"
+   },
+   "pinItem": {
+      "message": "Закачане на елемент"
+   },
+   "pint": {
+      "message": "Пинта"
+   },
+   "playAgain": {
+      "message": "Играйте отново"
+   },
+   "playing": {
+      "message": "Възпроизвеждане"
+   },
+   "pound": {
+      "message": "Паунд"
+   },
+   "powerUps": {
+      "message": "Бонуси за усилване"
+   },
+   "precision": {
+      "message": "Прецизност"
+   },
+   "pressSpaceToResume": {
+      "message": "Натиснете клавиша за интервал или щракнете върху Възобновяване, за да възобновите"
+   },
+   "pressure": {
+      "message": "Натиск"
+   },
+   "preview": {
+      "message": "Визуализация"
+   },
+   "published": {
+      "message": "Публикувано"
+   },
+   "quart": {
+      "message": "Кварта"
+   },
+   "ready": {
+      "message": "Готови за възпроизвеждане"
+   },
+   "realtimeConversion": {
+      "message": "Конвертиране в реално време при посочване с курсора на мишката"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Премахване"
+   },
+   "removeTimezone": {
+      "message": "Премахване"
+   },
+   "reset": {
+      "message": "Нулиране"
+   },
+   "resetGame": {
+      "message": "Нулиране на играта"
+   },
+   "resetStatistics": {
+      "message": "Нулиране на статистиката"
+   },
+   "restart": {
+      "message": "Рестартиране"
+   },
+   "restartInstruction": {
+      "message": "Рестартиране: Започване на нова игра"
+   },
+   "resume": {
+      "message": "Възобновяване"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Записване на палитра"
+   },
+   "savedPalettes": {
+      "message": "Записани палитри"
+   },
+   "score": {
+      "message": "Резултат"
+   },
+   "search": {
+      "message": "Търсене"
+   },
+   "searchClipboardItems": {
+      "message": "Търсене на елементи в клипборда..."
+   },
+   "searchForCity": {
+      "message": "Търсене на град"
+   },
+   "searchForNote": {
+      "message": "Търсене"
+   },
+   "searchTimezone": {
+      "message": "Търсене на часова зона..."
+   },
+   "second": {
+      "message": "Секунда"
+   },
+   "send": {
+      "message": "Изпрати"
+   },
+   "settings": {
+      "message": "Настройки"
+   },
+   "showTooltips": {
+      "message": "Показване на пояснения за конвертиране"
+   },
+   "sidePanelPosition": {
+      "message": "ПОЗИЦИЯ НА СТРАНИЧЕН ПАНЕЛ"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Бавно"
+   },
+   "smartConverterDescription": {
+      "message": "Автоматично открива валутните стойности в уебстраниците и показва конвертиранията при посочване с курсора на мишката. Работи във всеки уебсайт с информация за цените."
+   },
+   "smartConverterDisabled": {
+      "message": "Дезактивиран Smart Unit Converter"
+   },
+   "smartConverterEnabled": {
+      "message": "Активиран Smart Unit Converter"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Smart Unit Converter"
+   },
+   "snakeDescription": {
+      "message": "Класическа игра със змия с модерни функции"
+   },
+   "social": {
+      "message": "Социални мрежи"
+   },
+   "solitaireDescription": {
+      "message": "Класическа игра с карти тип пасианс"
+   },
+   "soundCues": {
+      "message": "Звукови подсказки"
+   },
+   "soundNotifications": {
+      "message": "Звукови известия"
+   },
+   "spaceInstruction": {
+      "message": "Интервал: Пауза/възобновяване на играта"
+   },
+   "speed": {
+      "message": "Скорост"
+   },
+   "speedCategory": {
+      "message": "Скорост"
+   },
+   "sponsored": {
+      "message": "Спонсорирано"
+   },
+   "sports": {
+      "message": "Спорт"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Квадратен сантиметър"
+   },
+   "squareFoot": {
+      "message": "Квадратен фут"
+   },
+   "squareInch": {
+      "message": "Квадратен инч"
+   },
+   "squareKilometer": {
+      "message": "Квадратен километър"
+   },
+   "squareMeter": {
+      "message": "Квадратен метър"
+   },
+   "standardTime": {
+      "message": "Стандартно време"
+   },
+   "start": {
+      "message": "Старт"
+   },
+   "statistics": {
+      "message": "Статистика"
+   },
+   "statisticsReset": {
+      "message": "Статистиката е нулирана"
+   },
+   "step1": {
+      "message": "1. Активирайте Smart Unit Converter с помощта на превключвателя по-горе"
+   },
+   "step2": {
+      "message": "2. Посетете всеки уебсайт с валутни стойности (например сайтове за пазаруване, новинарски статии)"
+   },
+   "step3": {
+      "message": "3. Посочете с курсора на мишката върху откритите валутни стойности, за да видите конвертирането им в основната ви валута."
+   },
+   "step4": {
+      "message": "4. Валутните стойности ще бъдат подчертани с пунктир, когато бъдат открити"
+   },
+   "stone": {
+      "message": "Стоун"
+   },
+   "stopwatchMode": {
+      "message": "Хронометър"
+   },
+   "supportsFormats": {
+      "message": "Поддържа множество формати на числа"
+   },
+   "swap": {
+      "message": "Размяна"
+   },
+   "switchUnits": {
+      "message": "Превключване на мерни единици"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Температура"
+   },
+   "testConversionTriggered": {
+      "message": "Задействано тестово конвертиране – проверете всяка уебстраница с валутни стойности!"
+   },
+   "testConverter": {
+      "message": "Тестване на конвертор"
+   },
+   "tetrisDescription": {
+      "message": "Класическа пъзел игра с подреждане на блокове"
+   },
+   "time": {
+      "message": "Час"
+   },
+   "timeDuration": {
+      "message": "Час"
+   },
+   "timerRootNotFound": {
+      "message": "Неуспешно откриване на коренния елемент за Таймер. Уверете се, че съществува елемент с ИД „root“ в timer.html."
+   },
+   "to": {
+      "message": "Към"
+   },
+   "toggleMode": {
+      "message": "Превключване на тъмен/светъл режим"
+   },
+   "ton": {
+      "message": "Тон"
+   },
+   "tooltipsDisabled": {
+      "message": "Дезактивирани пояснения"
+   },
+   "tooltipsEnabled": {
+      "message": "Активирани пояснения"
+   },
+   "topNews": {
+      "message": "Водещи новини"
+   },
+   "totalConversions": {
+      "message": "Общо конвертирания"
+   },
+   "travel": {
+      "message": "Пътуване"
+   },
+   "typeMessage": {
+      "message": "Въведете съобщение..."
+   },
+   "undo": {
+      "message": "Отмени"
+   },
+   "undoDisabled": {
+      "message": "Опцията за отмяна е дезактивирана."
+   },
+   "undoInstruction": {
+      "message": "Отмяна: Отмяна на последния ход"
+   },
+   "unitConverter": {
+      "message": "Конвертор на мерни единици"
+   },
+   "unitConverterDescription": {
+      "message": "Универсален конвертор на мерни единици, оптимизиран за компактно вертикално оформление и офлайн употреба"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Неуспешно откриване на коренния елемент за Конвертор на мерни единици. Уверете се, че съществува елемент с ИД „root“ в unit-converter.html."
+   },
+   "unknown": {
+      "message": "Неизвестен"
+   },
+   "unpinItem": {
+      "message": "Откачане на елемент"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Откачените елементи са изчистени"
+   },
+   "useAsPalette": {
+      "message": "Използване като палитра"
+   },
+   "useClipboardPaste": {
+      "message": "Използвайте „Поставяне от клипборда“, за да добавите елементи към историята си."
+   },
+   "utcOffset": {
+      "message": "UTC изместване"
+   },
+   "utilities": {
+      "message": "Съоръжения"
+   },
+   "utilitiesDescription": {
+      "message": "Получавайте бърз достъп до практични инструменти, които опростяват задачите ви и повишават производителността."
+   },
+   "utility": {
+      "message": "Помощна програма"
+   },
+   "video": {
+      "message": "Видео"
+   },
+   "volume": {
+      "message": "Сила на звука"
+   },
+   "wallCollision": {
+      "message": "Сблъсък със стена"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Алтернативни контроли"
+   },
+   "weather": {
+      "message": "Време"
+   },
+   "week": {
+      "message": "Седмица"
+   },
+   "weight": {
+      "message": "Тегло"
+   },
+   "welcomeToChat": {
+      "message": "Добре дошли в чата!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Познайте 5-буквена дума с 6 опита"
+   },
+   "worksOnAllSites": {
+      "message": "Работи на всички уебсайтове"
+   },
+   "worldClock": {
+      "message": "Световен часовник"
+   },
+   "worldClockDescription": {
+      "message": "Преглед на часовете в различни часови зони"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Ярд"
+   },
+   "year": {
+      "message": "Година"
+   },
+   "youWin": {
+      "message": "ВИЕ ПЕЧЕЛИТЕ!"
+   },
+   "youWon": {
+      "message": "Спечелихте!"
+   },
+   "youWonHeart": {
+      "message": "Спечелихте! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

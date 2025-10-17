@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "הסכמת עוגיות נפתרה"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "מטפל אוטומטית בבאנרים וחלונות קופצים של הסכמת קבצי Cookie"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "מנהל ההסכמה לשימוש בקובצי Cookie"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "ערוך static/options.html כדי לשנות דף זה!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "עמוד אפשרויות"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "שליחת משוב"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "מנהל ההסכמה לשימוש בקובצי Cookie כבוי"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "מנהל ההסכמה לשימוש בקובצי Cookie פעיל"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "באנרי Cookie שנפתרו: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

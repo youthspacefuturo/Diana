@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "رضایت کوکی حل شد"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "به طور خودکار بنرها و پاپ آپ های رضایت کوکی را مدیریت می کند"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "مدیر رضایت کوکی"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "برای تغییر این صفحه، فایل static/options.html را ویرایش کنید!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "صفحه گزینه ها"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "ارسال بازخورد"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "مدیر رضایت کوکی غیرفعال است"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "مدیر رضایت کوکی فعال است"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "تعداد بنرهای کوکی های حل و فصل شده: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

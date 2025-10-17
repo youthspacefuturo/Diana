@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "SAMTYKKE TIL INFORMASJONSKAPSLER LØST"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Håndterer automatisk bannere og popup-vinduer om samtykke til informasjonskapsler"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Håndtering av samtykke til informasjonskapsler"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Rediger static/options.html for å endre denne siden."
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Alternativer-side"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Send tilbakemelding"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Håndtering av samtykke til informasjonskapsler er AV"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Håndtering av samtykke til informasjonskapsler er PÅ"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Løste informasjonskapselbannere: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

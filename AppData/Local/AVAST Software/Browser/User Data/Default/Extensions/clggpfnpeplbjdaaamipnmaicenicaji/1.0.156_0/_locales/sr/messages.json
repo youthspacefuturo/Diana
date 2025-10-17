@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "САГЛАСНОСТ ЗА КОЛАЧИЋЕ ЈЕ РЕШЕНА"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Automatski odgovara na banere i iskačuće prozore o saglasnostima za kolačiće"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Upravljač saglasnostima za kolačiće"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Uredite static/options.html da biste izmenili ovu stranicu!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Stranica Opcije"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Pošaljite povratne informacije"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Upravljač saglasnostima za kolačiće je isključen"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Upravljač saglasnostima za kolačiće je uključen"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Broj rešenih banera o saglasnostima za kolačiće: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "การยินยอมคุกกี้ได้รับการแก้ไขแล้ว"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "จัดการกับแบนเนอร์และป๊อปอัพการยินยอมคุกกี้โดยอัตโนมัติ"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "ตัวจัดการการยินยอมคุกกี้"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "แก้ไข static/options.html เพื่อเปลี่ยนแปลงหน้านี้!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "หน้าตัวเลือก"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "ส่งความคิดเห็น"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "ตัวจัดการการยินยอมคุกกี้ปิดอยู่"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "ตัวจัดการการยินยอมคุกกี้เปิดอยู่"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "จัดการกับแบนเนอร์คุกกี้ไปแล้ว: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

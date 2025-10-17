@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Ghép các ô số để đạt đến ô 2048"
+   },
+   "acre": {
+      "message": "Mẫu"
+   },
+   "addNewNote": {
+      "message": "Thêm ghi chú mới"
+   },
+   "addTimezone": {
+      "message": "Thêm múi giờ"
+   },
+   "addToPalette": {
+      "message": "Thêm vào bảng màu"
+   },
+   "addWebsiteLink": {
+      "message": "Thêm liên kết trang web"
+   },
+   "allItemsCleared": {
+      "message": "Đã xóa tất cả các mục"
+   },
+   "alreadyAdded": {
+      "message": "Đã thêm rồi"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Diện tích"
+   },
+   "arrowKeysInstruction": {
+      "message": "Phím mũi tên: Điều khiển hướng di chuyển của rắn"
+   },
+   "autos": {
+      "message": "Ô tô"
+   },
+   "back": {
+      "message": "Quay lại"
+   },
+   "base64DataPlaceholder": {
+      "message": "Dữ liệu được mã hóa Base64 sẽ xuất hiện ở đây..."
+   },
+   "base64EncodedData": {
+      "message": "Dữ liệu được mã hóa Base64:"
+   },
+   "baseCurrency": {
+      "message": "Đơn vị tiền tệ cơ sở"
+   },
+   "baseCurrencyChanged": {
+      "message": "Đã đổi đơn vị tiền tệ cơ sở thành {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Trò chơi arcade phá gạch cổ điển"
+   },
+   "breathingMode": {
+      "message": "Thở"
+   },
+   "browser2048": {
+      "message": "2048 trên trình duyệt"
+   },
+   "browserBrickBreaker": {
+      "message": "Brick Breaker trên trình duyệt"
+   },
+   "browserFlappyBird": {
+      "message": "Flappy Bird trên trình duyệt"
+   },
+   "browserMinesweeper": {
+      "message": "Minesweeper trên trình duyệt"
+   },
+   "browserSnake": {
+      "message": "Snake trên trình duyệt"
+   },
+   "browserSolitaire": {
+      "message": "Solitaire trên trình duyệt"
+   },
+   "browserTetris": {
+      "message": "Tetris trên trình duyệt"
+   },
+   "browserWordle": {
+      "message": "Wordle trên trình duyệt"
+   },
+   "by": {
+      "message": "Người đăng"
+   },
+   "bytes": {
+      "message": "Byte"
+   },
+   "calculator": {
+      "message": "Máy tính"
+   },
+   "calculatorDescription": {
+      "message": "Máy tính đơn giản có chức năng ghi nhớ và thực hiện các phép toán cơ bản"
+   },
+   "calculatorRootNotFound": {
+      "message": "Không tìm thấy phần tử gốc cho Máy tính. Hãy đảm bảo tập tin calculator.html có một phần tử với ID “root”."
+   },
+   "cancel": {
+      "message": "Hủy"
+   },
+   "celsius": {
+      "message": "Độ C"
+   },
+   "centimeter": {
+      "message": "Centimét"
+   },
+   "chat": {
+      "message": "Trò chuyện"
+   },
+   "clear": {
+      "message": "Xóa"
+   },
+   "clearAllItems": {
+      "message": "Xóa tất cả các mục"
+   },
+   "clearHistory": {
+      "message": "Xóa lịch sử"
+   },
+   "clearUnpinnedItems": {
+      "message": "Xóa các mục chưa ghim"
+   },
+   "clickInstruction": {
+      "message": "Nhấp: Chọn và di chuyển lá bài"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Nhấp hoặc nhấn phím Space để bay"
+   },
+   "clickStartToPlay": {
+      "message": "Nhấp vào BẮT ĐẦU để chơi"
+   },
+   "clickToSelectFile": {
+      "message": "Nhấp để chọn tập tin"
+   },
+   "clipboardManager": {
+      "message": "Công cụ quản lý bảng nhớ tạm"
+   },
+   "clipboardManagerDescription": {
+      "message": "Công cụ quản lý bảng nhớ tạm hoạt động khi không có mạng, dùng để lưu trữ các đoạn văn bản đã sao chép gần đây trên thiết bị"
+   },
+   "clipboardNote": {
+      "message": "Lưu ý:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Công cụ quản lý bảng nhớ tạm này cần có quyền truy cập vào bảng nhớ tạm để hoạt động chính xác."
+   },
+   "close": {
+      "message": "Đóng"
+   },
+   "collapse": {
+      "message": "Thu gọn"
+   },
+   "colorPicker": {
+      "message": "Công cụ chọn màu"
+   },
+   "colorPickerDescription": {
+      "message": "Chọn màu và tạo bảng màu"
+   },
+   "colorPickerTitle": {
+      "message": "Công cụ chọn màu và công cụ tạo bảng màu"
+   },
+   "colorSchemes": {
+      "message": "Bảng phối màu"
+   },
+   "communication": {
+      "message": "Giao tiếp"
+   },
+   "confirmDelete": {
+      "message": "Xác nhận xóa"
+   },
+   "confirmDeleteMessage": {
+      "message": "Bạn có chắc chắn muốn xóa mục này khỏi bảng nhớ tạm không?"
+   },
+   "congratulations": {
+      "message": "Chúc mừng!"
+   },
+   "conversionLoaded": {
+      "message": "Đã tải dữ liệu chuyển đổi từ lịch sử"
+   },
+   "convert": {
+      "message": "Chuyển đổi"
+   },
+   "copied": {
+      "message": "Đã sao chép!"
+   },
+   "copiedToClipboard": {
+      "message": "Đã sao chép vào bảng nhớ tạm!"
+   },
+   "copiedToClipboardValue": {
+      "message": "Đã sao chép {0} vào bảng nhớ tạm!"
+   },
+   "copyBase64": {
+      "message": "Sao chép Base64"
+   },
+   "copyDataOnly": {
+      "message": "Chỉ sao chép dữ liệu"
+   },
+   "copyHex": {
+      "message": "Sao chép HEX"
+   },
+   "copyHsl": {
+      "message": "Sao chép HSL"
+   },
+   "copyRgb": {
+      "message": "Sao chép RGB"
+   },
+   "copyToClipboard": {
+      "message": "Sao chép vào bảng nhớ tạm"
+   },
+   "copyToClipboardAction": {
+      "message": "Sao chép vào bảng nhớ tạm"
+   },
+   "cup": {
+      "message": "Cốc"
+   },
+   "currenciesFound": {
+      "message": "Số đơn vị tiền tệ đã phát hiện"
+   },
+   "currentPalette": {
+      "message": "Bảng màu hiện tại"
+   },
+   "currentTime": {
+      "message": "Giờ hiện tại"
+   },
+   "custom": {
+      "message": "Tùy chỉnh:"
+   },
+   "customize": {
+      "message": "Tùy chỉnh"
+   },
+   "customizeDescription": {
+      "message": "Biến trình duyệt thành của bạn – tùy chỉnh Bảng điều khiển bên theo phong cách riêng."
+   },
+   "day": {
+      "message": "Ngày"
+   },
+   "daysAgo": {
+      "message": "{0} ngày trước"
+   },
+   "deals": {
+      "message": "Ưu đãi"
+   },
+   "dealsDescription": {
+      "message": "Nắm bắt ưu đãi tốt nhất hôm nay và tiết kiệm nhiều hơn – xem ưu đãi mới mỗi ngày."
+   },
+   "delete": {
+      "message": "Xóa"
+   },
+   "deleteItem": {
+      "message": "Xóa mục"
+   },
+   "deleteNote": {
+      "message": "Xóa ghi chú"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Phát hiện hơn 50 đơn vị tiền tệ và ký hiệu"
+   },
+   "disabled": {
+      "message": "Đã tắt"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Nhấp đúp: Tự động di chuyển lá bài đến cột đích"
+   },
+   "dragInstruction": {
+      "message": "Kéo: Di chuyển lá bài giữa các cột"
+   },
+   "dstActive": {
+      "message": "Đang áp dụng DST"
+   },
+   "edit": {
+      "message": "Chỉnh sửa"
+   },
+   "enabled": {
+      "message": "Đã bật"
+   },
+   "energy": {
+      "message": "Năng lượng"
+   },
+   "enterClickInstruction": {
+      "message": "Phím Enter/Nhấp: Bắn bóng"
+   },
+   "entertainment": {
+      "message": "Giải trí"
+   },
+   "error": {
+      "message": "Lỗi"
+   },
+   "errorLoadingNews": {
+      "message": "Lỗi khi tải tin tức"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Thở ra:"
+   },
+   "extShortDesc": {
+      "message": "Tiện ích mở rộng Bảng điều khiển bên của trình duyệt"
+   },
+   "extTitle": {
+      "message": "Tiện ích mở rộng Bảng điều khiển bên"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Độ F"
+   },
+   "failedToCopy": {
+      "message": "Không sao chép được vào bảng nhớ tạm"
+   },
+   "failedToLoadNews": {
+      "message": "Không tải được tin tức"
+   },
+   "failedToLoadSettings": {
+      "message": "Không tải được cài đặt"
+   },
+   "failedToReadClipboard": {
+      "message": "Không đọc được bảng nhớ tạm. Vui lòng kiểm tra quyền."
+   },
+   "failedToResetStats": {
+      "message": "Không đặt lại được số liệu thống kê"
+   },
+   "failedToSaveSettings": {
+      "message": "Không lưu được cài đặt"
+   },
+   "failedToUpdateConverter": {
+      "message": "Không cập nhật được trạng thái của công cụ chuyển đổi"
+   },
+   "fast": {
+      "message": "Nhanh"
+   },
+   "featured": {
+      "message": "Nổi bật"
+   },
+   "features": {
+      "message": "Tính năng"
+   },
+   "feetPerSecond": {
+      "message": "Feet/giây"
+   },
+   "fileName": {
+      "message": "Tên tập tin:"
+   },
+   "fileSize": {
+      "message": "Kích thước tập tin:"
+   },
+   "fileSizeBase64": {
+      "message": "Kích thước tập tin và Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Chuyển đổi văn bản, hình ảnh sang base64 và tính toán kích thước tập tin"
+   },
+   "fileType": {
+      "message": "Loại tập tin:"
+   },
+   "finalScore": {
+      "message": "Điểm số cuối cùng"
+   },
+   "finance": {
+      "message": "Tài chính"
+   },
+   "flappyBirdDescription": {
+      "message": "Điều khiển chú chim bay qua khoảng cách hẹp giữa các ống nước"
+   },
+   "fluidOunce": {
+      "message": "Ounce chất lỏng"
+   },
+   "focusTimer": {
+      "message": "Công cụ hẹn giờ tập trung"
+   },
+   "focusTimerDescription": {
+      "message": "Công cụ hẹn giờ, hướng dẫn thở và bấm giờ theo phương pháp Pomodoro, giúp tăng năng suất và khả năng chánh niệm"
+   },
+   "foot": {
+      "message": "Feet"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Miễn phí giao hàng trên Amazon"
+   },
+   "from": {
+      "message": "Từ"
+   },
+   "gallon": {
+      "message": "Gallon (Mỹ)"
+   },
+   "gameControls": {
+      "message": "Cách điều khiển trong trò chơi"
+   },
+   "gameOver": {
+      "message": "Trò chơi kết thúc"
+   },
+   "gameOverExclamation": {
+      "message": "Trò chơi kết thúc!"
+   },
+   "gameOverExclamationMark": {
+      "message": "TRÒ CHƠI KẾT THÚC"
+   },
+   "gameOverMessage": {
+      "message": "Trò chơi kết thúc"
+   },
+   "gameOverStatus": {
+      "message": "Trò chơi kết thúc"
+   },
+   "gameOverWordWas": {
+      "message": "Trò chơi kết thúc! Từ đúng là "
+   },
+   "gamePaused": {
+      "message": "Đã tạm dừng trò chơi"
+   },
+   "gameReset": {
+      "message": "Đã đặt lại trò chơi"
+   },
+   "gameStats": {
+      "message": "Số liệu thống kê về trò chơi"
+   },
+   "games": {
+      "message": "Trò chơi"
+   },
+   "gamesDescription": {
+      "message": "Bạn cần xả hơi? Hãy thử các trò chơi nhỏ của chúng tôi để giải trí nhanh và thư giãn đầu óc."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gram"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Sức khỏe"
+   },
+   "hectare": {
+      "message": "Hecta"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Điểm cao"
+   },
+   "highScoreLabel": {
+      "message": "Điểm cao: "
+   },
+   "history": {
+      "message": "Lịch sử"
+   },
+   "historyCleared": {
+      "message": "Đã xóa lịch sử"
+   },
+   "hold": {
+      "message": "Giữ:"
+   },
+   "home": {
+      "message": "Trang chủ"
+   },
+   "homeDescription": {
+      "message": "Tìm kiếm thông minh hơn từ Bảng điều khiển bên – so sánh nhanh kết quả tìm kiếm và dễ dàng khám phá web."
+   },
+   "hour": {
+      "message": "Giờ"
+   },
+   "hoursAgo": {
+      "message": "{0} giờ trước"
+   },
+   "howToUse": {
+      "message": "Cách sử dụng"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Inch"
+   },
+   "info": {
+      "message": "Thông tin"
+   },
+   "inhale": {
+      "message": "Hít vào:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Đã thêm mục này vào lịch sử bảng nhớ tạm"
+   },
+   "itemAlreadyExists": {
+      "message": "Mục này đã có trong bảng nhớ tạm"
+   },
+   "itemDeleted": {
+      "message": "Đã xóa mục này"
+   },
+   "itemPinUpdated": {
+      "message": "Đã cập nhật trạng thái ghim mục"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} mục"
+   },
+   "justNow": {
+      "message": "Ngay bây giờ"
+   },
+   "kelvin": {
+      "message": "Độ K"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilogram"
+   },
+   "kilometer": {
+      "message": "Kilômét"
+   },
+   "kilometersPerHour": {
+      "message": "Kilômét/giờ"
+   },
+   "knot": {
+      "message": "Knot"
+   },
+   "lap": {
+      "message": "Vòng"
+   },
+   "lapNumber": {
+      "message": "Vòng {0}"
+   },
+   "lastActivity": {
+      "message": "Hoạt động gần đây nhất"
+   },
+   "lastModified": {
+      "message": "Lần sửa đổi gần nhất:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Phím mũi tên trái/phải: Di chuyển thanh đỡ"
+   },
+   "length": {
+      "message": "Chiều dài"
+   },
+   "level": {
+      "message": "Cấp độ"
+   },
+   "levelComplete": {
+      "message": "Hoàn tất!"
+   },
+   "levelCompleteStatus": {
+      "message": "Hoàn thành cấp độ!"
+   },
+   "levelReady": {
+      "message": "Sẵn sàng!"
+   },
+   "lifestyle": {
+      "message": "Phong cách sống"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Nhẹ và nhanh"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Lít"
+   },
+   "lives": {
+      "message": "Mạng sống"
+   },
+   "loading": {
+      "message": "Đang tải..."
+   },
+   "loadingNews": {
+      "message": "Đang tải tin tức..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Hẹn giờ lặp lại (Tập trung → Giải lao)"
+   },
+   "loopTimer": {
+      "message": "Hẹn giờ lặp lại (Tập trung → Giải lao)"
+   },
+   "mainMenu": {
+      "message": "Menu chính"
+   },
+   "maxFileSize": {
+      "message": "Kích thước tập tin tối đa: 10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Mét"
+   },
+   "metersPerSecond": {
+      "message": "Mét/giây"
+   },
+   "mile": {
+      "message": "Dặm"
+   },
+   "milesPerHour": {
+      "message": "Dặm/giờ"
+   },
+   "milliliter": {
+      "message": "Mililít"
+   },
+   "millimeter": {
+      "message": "Milimét"
+   },
+   "minesweeperDescription": {
+      "message": "Trò chơi tránh mìn cổ điển"
+   },
+   "minute": {
+      "message": "Phút"
+   },
+   "minutes": {
+      "message": "phút"
+   },
+   "minutesAgo": {
+      "message": "{0} phút trước"
+   },
+   "month": {
+      "message": "Tháng"
+   },
+   "moreDeals": {
+      "message": "Xem thêm ưu đãi"
+   },
+   "moreNews": {
+      "message": "Xem thêm tin tức"
+   },
+   "moves": {
+      "message": "Nước đi"
+   },
+   "music": {
+      "message": "Nhạc"
+   },
+   "myWebsites": {
+      "message": "WEBSITE CỦA TÔI"
+   },
+   "never": {
+      "message": "Không bao giờ"
+   },
+   "newBestTime": {
+      "message": "KỶ LỤC THỜI GIAN MỚI!"
+   },
+   "newNote": {
+      "message": "Ghi chú mới"
+   },
+   "news": {
+      "message": "Tin tức"
+   },
+   "newsDescription": {
+      "message": "Cập nhật những tin tức mới nhất và câu chuyện đang thịnh hành từ khắp nơi trên thế giới."
+   },
+   "nextLevel": {
+      "message": "Cấp độ tiếp theo"
+   },
+   "noClipboardItems": {
+      "message": "Không tìm thấy mục nào trong bảng nhớ tạm."
+   },
+   "noMoveToUndo": {
+      "message": "Không có nước đi nào để hoàn tác."
+   },
+   "noNotesFound": {
+      "message": "Không tìm thấy ghi chú nào phù hợp"
+   },
+   "noNotesYet": {
+      "message": "Chưa có ghi chú nào"
+   },
+   "noTimezonesFound": {
+      "message": "Không tìm thấy múi giờ cho"
+   },
+   "normal": {
+      "message": "Bình thường"
+   },
+   "notEnoughLetters": {
+      "message": "Không đủ chữ cái"
+   },
+   "notes": {
+      "message": "Ghi chú"
+   },
+   "notesDescription": {
+      "message": "Ghi lại suy nghĩ tức thì! Ghi chú nhanh và tạo danh sách dễ dàng."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Ở bên trái"
+   },
+   "onTheRight": {
+      "message": "Ở bên phải"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Ounce"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "Phím P: Tạm dừng/Tiếp tục trò chơi"
+   },
+   "paletteName": {
+      "message": "Tên bảng màu"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Dán từ bảng nhớ tạm"
+   },
+   "pause": {
+      "message": "Tạm dừng"
+   },
+   "paused": {
+      "message": "ĐÃ TẠM DỪNG"
+   },
+   "pausedStatus": {
+      "message": "ĐÃ TẠM DỪNG"
+   },
+   "pinItem": {
+      "message": "Ghim mục"
+   },
+   "pint": {
+      "message": "Pint"
+   },
+   "playAgain": {
+      "message": "Chơi lại"
+   },
+   "playing": {
+      "message": "Đang chơi"
+   },
+   "pound": {
+      "message": "Pound"
+   },
+   "powerUps": {
+      "message": "Tăng sức mạnh"
+   },
+   "precision": {
+      "message": "Độ chính xác"
+   },
+   "pressSpaceToResume": {
+      "message": "Nhấn phím Space hoặc nhấp vào Tiếp tục để tiếp tục"
+   },
+   "pressure": {
+      "message": "Áp suất"
+   },
+   "preview": {
+      "message": "Xem trước"
+   },
+   "published": {
+      "message": "Đã đăng"
+   },
+   "quart": {
+      "message": "Quart"
+   },
+   "ready": {
+      "message": "Sẵn sàng chơi"
+   },
+   "realtimeConversion": {
+      "message": "Chuyển đổi theo thời gian thực khi di chuột qua"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Xóa"
+   },
+   "removeTimezone": {
+      "message": "Xóa"
+   },
+   "reset": {
+      "message": "Đặt lại"
+   },
+   "resetGame": {
+      "message": "Đặt lại trò chơi"
+   },
+   "resetStatistics": {
+      "message": "Đặt lại số liệu thống kê"
+   },
+   "restart": {
+      "message": "Chơi lại"
+   },
+   "restartInstruction": {
+      "message": "Chơi lại: Bắt đầu ván mới"
+   },
+   "resume": {
+      "message": "Tiếp tục"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Lưu bảng màu"
+   },
+   "savedPalettes": {
+      "message": "Bảng màu đã lưu"
+   },
+   "score": {
+      "message": "Điểm số"
+   },
+   "search": {
+      "message": "Tìm kiếm"
+   },
+   "searchClipboardItems": {
+      "message": "Tìm mục trong bảng nhớ tạm..."
+   },
+   "searchForCity": {
+      "message": "Tìm kiếm thành phố"
+   },
+   "searchForNote": {
+      "message": "Tìm kiếm"
+   },
+   "searchTimezone": {
+      "message": "Tìm kiếm múi giờ..."
+   },
+   "second": {
+      "message": "Giây"
+   },
+   "send": {
+      "message": "Gửi"
+   },
+   "settings": {
+      "message": "Cài đặt"
+   },
+   "showTooltips": {
+      "message": "Hiện chú thích chuyển đổi"
+   },
+   "sidePanelPosition": {
+      "message": "VỊ TRÍ BẢNG ĐIỀU KHIỂN BÊN"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Chậm"
+   },
+   "smartConverterDescription": {
+      "message": "Tự động phát hiện giá trị tiền tệ trên trang web và hiển thị giá trị chuyển đổi khi di chuột qua. Hoạt động trên mọi website có thông tin giá cả."
+   },
+   "smartConverterDisabled": {
+      "message": "Đã tắt Công cụ chuyển đổi đơn vị thông minh"
+   },
+   "smartConverterEnabled": {
+      "message": "Đã bật Công cụ chuyển đổi đơn vị thông minh"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Công cụ chuyển đổi đơn vị thông minh"
+   },
+   "snakeDescription": {
+      "message": "Trò chơi rắn săn mồi cổ điển với tính năng hiện đại"
+   },
+   "social": {
+      "message": "Xã hội"
+   },
+   "solitaireDescription": {
+      "message": "Trò chơi đánh bài Klondike cổ điển"
+   },
+   "soundCues": {
+      "message": "Tín hiệu âm thanh"
+   },
+   "soundNotifications": {
+      "message": "Thông báo bằng âm thanh"
+   },
+   "spaceInstruction": {
+      "message": "Phím Space: Tạm dừng/Tiếp tục trò chơi"
+   },
+   "speed": {
+      "message": "Tốc độ"
+   },
+   "speedCategory": {
+      "message": "Tốc độ"
+   },
+   "sponsored": {
+      "message": "Được tài trợ"
+   },
+   "sports": {
+      "message": "Thể thao"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Centimét vuông"
+   },
+   "squareFoot": {
+      "message": "Feet vuông"
+   },
+   "squareInch": {
+      "message": "Inch vuông"
+   },
+   "squareKilometer": {
+      "message": "Kilômét vuông"
+   },
+   "squareMeter": {
+      "message": "Mét vuông"
+   },
+   "standardTime": {
+      "message": "Giờ chuẩn"
+   },
+   "start": {
+      "message": "Bắt đầu"
+   },
+   "statistics": {
+      "message": "Số liệu thống kê"
+   },
+   "statisticsReset": {
+      "message": "Đã đặt lại số liệu thống kê"
+   },
+   "step1": {
+      "message": "1. Dùng nút bật/tắt phía trên để bật Công cụ chuyển đổi đơn vị thông minh"
+   },
+   "step2": {
+      "message": "2. Truy cập website bất kỳ có giá trị tiền tệ (ví dụ: trang mua sắm, tin bài)"
+   },
+   "step3": {
+      "message": "3. Di chuột qua giá trị tiền tệ được phát hiện để xem giá trị chuyển đổi sang đơn vị tiền tệ cơ sở"
+   },
+   "step4": {
+      "message": "4. Khi được phát hiện, giá trị tiền tệ sẽ được đánh dấu bằng đường viền đứt nét"
+   },
+   "stone": {
+      "message": "Stone"
+   },
+   "stopwatchMode": {
+      "message": "Bấm giờ"
+   },
+   "supportsFormats": {
+      "message": "Hỗ trợ nhiều định dạng số"
+   },
+   "swap": {
+      "message": "Hoán đổi"
+   },
+   "switchUnits": {
+      "message": "Chuyển đổi đơn vị"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Nhiệt độ"
+   },
+   "testConversionTriggered": {
+      "message": "Đã kích hoạt chế độ chuyển đổi thử nghiệm – hãy kiểm tra bất kỳ trang web nào có giá trị tiền tệ!"
+   },
+   "testConverter": {
+      "message": "Công cụ chuyển đổi thử nghiệm"
+   },
+   "tetrisDescription": {
+      "message": "Trò chơi xếp hình cổ điển"
+   },
+   "time": {
+      "message": "Thời gian"
+   },
+   "timeDuration": {
+      "message": "Thời gian"
+   },
+   "timerRootNotFound": {
+      "message": "Không tìm thấy phần tử gốc cho Công cụ hẹn giờ. Hãy đảm bảo tập tin timer.html có một phần tử với ID “root”."
+   },
+   "to": {
+      "message": "Sang"
+   },
+   "toggleMode": {
+      "message": "Bật/Tắt chế độ tối/sáng"
+   },
+   "ton": {
+      "message": "Tấn"
+   },
+   "tooltipsDisabled": {
+      "message": "Đã tắt chú thích"
+   },
+   "tooltipsEnabled": {
+      "message": "Đã bật chú thích"
+   },
+   "topNews": {
+      "message": "Tin tức hàng đầu"
+   },
+   "totalConversions": {
+      "message": "Tổng số lượt chuyển đổi"
+   },
+   "travel": {
+      "message": "Du lịch"
+   },
+   "typeMessage": {
+      "message": "Nhập tin nhắn..."
+   },
+   "undo": {
+      "message": "Hoàn tác"
+   },
+   "undoDisabled": {
+      "message": "Chức năng hoàn tác đã bị vô hiệu hóa."
+   },
+   "undoInstruction": {
+      "message": "Hoàn tác: Hoàn tác nước đi trước"
+   },
+   "unitConverter": {
+      "message": "Công cụ chuyển đổi đơn vị"
+   },
+   "unitConverterDescription": {
+      "message": "Công cụ chuyển đổi đơn vị đa năng, được tối ưu hóa cho bố cục dọc nhỏ gọn và có thể dùng khi không có mạng"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Không tìm thấy phần tử gốc cho Công cụ chuyển đổi đơn vị. Hãy đảm bảo tập tin unit-converter.html có một phần tử với ID “root”."
+   },
+   "unknown": {
+      "message": "Không rõ"
+   },
+   "unpinItem": {
+      "message": "Bỏ ghim mục"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Đã xóa các mục chưa ghim"
+   },
+   "useAsPalette": {
+      "message": "Dùng làm bảng màu"
+   },
+   "useClipboardPaste": {
+      "message": "Dùng \"Dán từ bảng nhớ tạm\" để thêm các mục vào lịch sử của bạn."
+   },
+   "utcOffset": {
+      "message": "Độ lệch so với UTC"
+   },
+   "utilities": {
+      "message": "Tiện ích"
+   },
+   "utilitiesDescription": {
+      "message": "Truy cập nhanh những công cụ thiết thực giúp đơn giản hóa công việc và tăng năng suất."
+   },
+   "utility": {
+      "message": "Tiện ích"
+   },
+   "video": {
+      "message": "Video"
+   },
+   "volume": {
+      "message": "Thể tích"
+   },
+   "wallCollision": {
+      "message": "Va chạm tường"
+   },
+   "wasdKeysInstruction": {
+      "message": "Phím WASD: Cách điều khiển thay thế"
+   },
+   "weather": {
+      "message": "Thời tiết"
+   },
+   "week": {
+      "message": "Tuần"
+   },
+   "weight": {
+      "message": "Khối lượng"
+   },
+   "welcomeToChat": {
+      "message": "Chào mừng bạn đến với tính năng trò chuyện!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Đoán một từ gồm 5 chữ cái trong 6 lần thử"
+   },
+   "worksOnAllSites": {
+      "message": "Hoạt động trên mọi website"
+   },
+   "worldClock": {
+      "message": "Đồng hồ thế giới"
+   },
+   "worldClockDescription": {
+      "message": "Xem giờ ở nhiều múi giờ"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Yard"
+   },
+   "year": {
+      "message": "Năm"
+   },
+   "youWin": {
+      "message": "BẠN THẮNG RỒI!"
+   },
+   "youWon": {
+      "message": "Bạn đã thắng!"
+   },
+   "youWonHeart": {
+      "message": "Bạn đã thắng! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

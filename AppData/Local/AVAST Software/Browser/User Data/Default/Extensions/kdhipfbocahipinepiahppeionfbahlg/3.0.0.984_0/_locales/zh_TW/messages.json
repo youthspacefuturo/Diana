@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "下載影片以離線觀看"
+   },
+   "appName": {
+      "message": "視訊下載器"
+   },
+   "cancelDownloadText": {
+      "message": "取消下載"
+   },
+   "cancellingText": {
+      "message": "正在取消……"
+   },
+   "closeText": {
+      "message": "關閉"
+   },
+   "continue": {
+      "message": "繼續"
+   },
+   "copyright": {
+      "message": "© 2025 Gen Digital Inc. 著作權所有，並保留一切權利。"
+   },
+   "download": {
+      "message": "下載"
+   },
+   "downloadAudioOnly": {
+      "message": "僅下載音訊："
+   },
+   "downloadComplete": {
+      "message": "下載完成！"
+   },
+   "downloadFailed": {
+      "message": "下載失敗"
+   },
+   "downloadVideo": {
+      "message": "下載影片："
+   },
+   "eulaConfirmation": {
+      "message": "我理解並接受使用者授權合約"
+   },
+   "eulaDescription": {
+      "message": "接受我們的 \u003Cdiv>\u003Ca target='blank' href='$link$'>使用者授權合約 (EULA)\u003C/a>\u003C/div>即表示您已確認並同意根據適用的版權法律和任何網站的使用條款自行承擔視訊下載器的使用責任。",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "在下載第一部影片前，請務必先查看並接受相關條款"
+   },
+   "extnInfoDescription": {
+      "message": "輕鬆下載您喜愛的影片，暢享高畫質及高音質格式的影音饗宴。"
+   },
+   "learnMore": {
+      "message": "深入瞭解"
+   },
+   "moreInformation": {
+      "message": "詳細資訊"
+   },
+   "noVideosFound": {
+      "message": "沒有影片可供下載"
+   },
+   "noVideosFoundDesc": {
+      "message": "這可能是因為頁面上沒有任何影片，或是無法支援影片解析度或格式。"
+   },
+   "queued": {
+      "message": "已排入佇列"
+   },
+   "showInFinder": {
+      "message": "在尋找程式中顯示"
+   },
+   "showInFolder": {
+      "message": "在資料夾中顯示"
+   },
+   "tryAgain": {
+      "message": "再試一次"
+   },
+   "ver": {
+      "message": "版本"
+   }
+}

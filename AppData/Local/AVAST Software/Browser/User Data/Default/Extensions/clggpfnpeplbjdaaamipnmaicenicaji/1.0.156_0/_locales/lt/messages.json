@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "SLAPUKŲ SUTIKIMAS IŠSPRĘSTAS"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Automatiškai valdo slapukų sutikimo iššokančius langus ir kaičiąsias reklamas"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Slapukų sutikimo valdiklis"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Paredaguokite static/options.html, kad pakeistumėte šį puslapį!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Parinkčių puslapis"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Siųsti atsiliepimą"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Slapukų sutikimo valdiklis IŠJUNGTAS"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Slapukų sutikimo valdiklis ĮJUNGTAS"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Išspręsta kaičiųjų slapukų reklamų: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

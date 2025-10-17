@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Sujunkite plyteles, kad pasiektumėte 2048 plytelę"
+   },
+   "acre": {
+      "message": "Akras"
+   },
+   "addNewNote": {
+      "message": "Pridėti naują užrašą"
+   },
+   "addTimezone": {
+      "message": "Pridėti laiko juostą"
+   },
+   "addToPalette": {
+      "message": "Įtraukti į paletę"
+   },
+   "addWebsiteLink": {
+      "message": "Pridėti svetainės nuorodą"
+   },
+   "allItemsCleared": {
+      "message": "Visi elementai išvalyti"
+   },
+   "alreadyAdded": {
+      "message": "Jau pridėta"
+   },
+   "amazonMusic": {
+      "message": "„Amazon Music“"
+   },
+   "appleMusic": {
+      "message": "„Apple Music“"
+   },
+   "area": {
+      "message": "Vietovė"
+   },
+   "arrowKeysInstruction": {
+      "message": "Rodyklių mygtukai: Valdo gyvatėlės judėjimo kryptį"
+   },
+   "autos": {
+      "message": "Automatiškai"
+   },
+   "back": {
+      "message": "Atgal"
+   },
+   "base64DataPlaceholder": {
+      "message": "Čia bus rodomi „Base64“  užšifruoti duomenys..."
+   },
+   "base64EncodedData": {
+      "message": "„Base64“ šifravimo duomenys:"
+   },
+   "baseCurrency": {
+      "message": "Pagrindinė valiuta"
+   },
+   "baseCurrencyChanged": {
+      "message": "Pagrindinė valiuta pakeista į {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Klasikinis žaidimų aparatų žaidimas, kuriame reikia daužyti plytas"
+   },
+   "breathingMode": {
+      "message": "Kvėpavimas"
+   },
+   "browser2048": {
+      "message": "„Browser 2048“"
+   },
+   "browserBrickBreaker": {
+      "message": "„Browser Brick Breaker“"
+   },
+   "browserFlappyBird": {
+      "message": "„Browser Flappy Bird“"
+   },
+   "browserMinesweeper": {
+      "message": "„Browser Minesweeper“"
+   },
+   "browserSnake": {
+      "message": "„Browser Snake“"
+   },
+   "browserSolitaire": {
+      "message": "„Browser Solitaire“"
+   },
+   "browserTetris": {
+      "message": "„Browser Tetris“"
+   },
+   "browserWordle": {
+      "message": "„Browser Wordle“"
+   },
+   "by": {
+      "message": "Autorius"
+   },
+   "bytes": {
+      "message": "Baitai"
+   },
+   "calculator": {
+      "message": "Skaičiuoklis"
+   },
+   "calculatorDescription": {
+      "message": "Paprastas skaičiuoklis su pagrindiniais matematiniais veiksmais ir atminties funkcija"
+   },
+   "calculatorRootNotFound": {
+      "message": "Nepavyko rasti Skaičiuoklio pagrindinio elemento. Patikrinkite, ar calculator.html faile yra elementas su ID „root“."
+   },
+   "cancel": {
+      "message": "Atšaukti"
+   },
+   "celsius": {
+      "message": "Celsijaus"
+   },
+   "centimeter": {
+      "message": "Centimetras"
+   },
+   "chat": {
+      "message": "Pokalbiai"
+   },
+   "clear": {
+      "message": "Išvalyti"
+   },
+   "clearAllItems": {
+      "message": "Išvalyti visus elementus"
+   },
+   "clearHistory": {
+      "message": "Išvalyti istoriją"
+   },
+   "clearUnpinnedItems": {
+      "message": "Išvalyti neprisegtus elementus"
+   },
+   "clickInstruction": {
+      "message": "Spustelėkite pele: Pasirinkite ir perkelkite kortas"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Paspauskite pele ar tarpą, kad plasnotumėte"
+   },
+   "clickStartToPlay": {
+      "message": "Spustelėkite „Pradėti“ ir žaiskite"
+   },
+   "clickToSelectFile": {
+      "message": "Paspauskite, kad pasirinktumėte failą"
+   },
+   "clipboardManager": {
+      "message": "Iškarpinės tvarkyklė"
+   },
+   "clipboardManagerDescription": {
+      "message": "Iškarpinė, kurioje vietiniame režime saugomi paskutiniai nukopijuoti tekstai"
+   },
+   "clipboardNote": {
+      "message": "Pastaba:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Tam, kad iškarpinės tvarkyklė tinkamai veiktų, jam reikia suteikti iškarpinės leidimus."
+   },
+   "close": {
+      "message": "Užverti"
+   },
+   "collapse": {
+      "message": "Suskleisti"
+   },
+   "colorPicker": {
+      "message": "Spalvų parinkiklis"
+   },
+   "colorPickerDescription": {
+      "message": "Pasirinkite spalvas ir kurkite paletes"
+   },
+   "colorPickerTitle": {
+      "message": "Spalvų parinkiklis ir paletės kūrimas"
+   },
+   "colorSchemes": {
+      "message": "Spalvų rinkiniai"
+   },
+   "communication": {
+      "message": "Komunikacija"
+   },
+   "confirmDelete": {
+      "message": "Patvirtinti ištrynimą"
+   },
+   "confirmDeleteMessage": {
+      "message": "Ar tikrai norite ištrinti šį iškarpinės elementą?"
+   },
+   "congratulations": {
+      "message": "Sveikiname!"
+   },
+   "conversionLoaded": {
+      "message": "Pokalbis įkeltas iš istorijos"
+   },
+   "convert": {
+      "message": "Keisti"
+   },
+   "copied": {
+      "message": "Nukopijuota!"
+   },
+   "copiedToClipboard": {
+      "message": "Nukopijuota į iškarpinę!"
+   },
+   "copiedToClipboardValue": {
+      "message": "{0} nukopijuota į iškarpinę!"
+   },
+   "copyBase64": {
+      "message": "Kopijuoti „Base64“"
+   },
+   "copyDataOnly": {
+      "message": "Kopijuoti tik duomenis"
+   },
+   "copyHex": {
+      "message": "Kopijuoti HEX"
+   },
+   "copyHsl": {
+      "message": "Kopijuoti HSL"
+   },
+   "copyRgb": {
+      "message": "Kopijuoti RGB"
+   },
+   "copyToClipboard": {
+      "message": "Kopijuoti į iškarpinę"
+   },
+   "copyToClipboardAction": {
+      "message": "Kopijuoti į iškarpinę"
+   },
+   "cup": {
+      "message": "Puodelis"
+   },
+   "currenciesFound": {
+      "message": "Aptiktos valiutos"
+   },
+   "currentPalette": {
+      "message": "Dabartinė paletė"
+   },
+   "currentTime": {
+      "message": "Dabartinis laikas"
+   },
+   "custom": {
+      "message": "Pasirinktinis:"
+   },
+   "customize": {
+      "message": "Pritaikyti"
+   },
+   "customizeDescription": {
+      "message": "Personalizuokite savo naršyklę — pasirinkite Šoninio skydelio stilių pagal savo poreikius."
+   },
+   "day": {
+      "message": "Diena"
+   },
+   "daysAgo": {
+      "message": "Prieš {0}d"
+   },
+   "deals": {
+      "message": "Pasiūlymai"
+   },
+   "dealsDescription": {
+      "message": "Pasinaudokite geriausiais šios dienos pasiūlymais ir sutaupykite — peržiūrėkite naujus pasiūlymus kasdien."
+   },
+   "delete": {
+      "message": "Ištrinti"
+   },
+   "deleteItem": {
+      "message": "Ištrinti elementą"
+   },
+   "deleteNote": {
+      "message": "Ištrinti užrašą"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Aptinka 50+ valiutų ir simbolių"
+   },
+   "disabled": {
+      "message": "Išjungta"
+   },
+   "discord": {
+      "message": "„Discord“"
+   },
+   "doubleClickInstruction": {
+      "message": "Dukart spustelėkite pele: Automatiškai perkelti kortą į apačią"
+   },
+   "dragInstruction": {
+      "message": "Tempkite: Perkelkite kortas tarp stulpelių"
+   },
+   "dstActive": {
+      "message": "DST aktyvus"
+   },
+   "edit": {
+      "message": "Redaguoti"
+   },
+   "enabled": {
+      "message": "Įjungta"
+   },
+   "energy": {
+      "message": "Energetika"
+   },
+   "enterClickInstruction": {
+      "message": "„Enter“ / spustelėti pele: Paleisti kamuoliuką"
+   },
+   "entertainment": {
+      "message": "Pramogos"
+   },
+   "error": {
+      "message": "Klaida"
+   },
+   "errorLoadingNews": {
+      "message": "Klaida įkeliant naujienas"
+   },
+   "evernote": {
+      "message": "„Evernote“"
+   },
+   "exhale": {
+      "message": "Iškvėpkite:"
+   },
+   "extShortDesc": {
+      "message": "Naršyklės šoninio skydelio plėtinys"
+   },
+   "extTitle": {
+      "message": "Šoninio skydelio plėtinys"
+   },
+   "facebook": {
+      "message": "„Facebook“"
+   },
+   "fahrenheit": {
+      "message": "Farenheito"
+   },
+   "failedToCopy": {
+      "message": "Nepavyko nukopijuoti į iškarpinę"
+   },
+   "failedToLoadNews": {
+      "message": "Nepavyko įkelti naujienų"
+   },
+   "failedToLoadSettings": {
+      "message": "Nepavyko įkelti nustatymų"
+   },
+   "failedToReadClipboard": {
+      "message": "Nepavyk nuskaityti iškarpinės. Patikrinkite leidimus."
+   },
+   "failedToResetStats": {
+      "message": "Nepavyko atstatyti statistikos"
+   },
+   "failedToSaveSettings": {
+      "message": "Nepavyko įrašyti nustatymų"
+   },
+   "failedToUpdateConverter": {
+      "message": "Nepavyko atnaujinti keitiklio būsenos"
+   },
+   "fast": {
+      "message": "Greitai"
+   },
+   "featured": {
+      "message": "Teminiai"
+   },
+   "features": {
+      "message": "Funkcijos"
+   },
+   "feetPerSecond": {
+      "message": "Pėda / sek."
+   },
+   "fileName": {
+      "message": "Failo pavadinimas:"
+   },
+   "fileSize": {
+      "message": "Failo dydis:"
+   },
+   "fileSizeBase64": {
+      "message": "Failo dydis ir „Base64“"
+   },
+   "fileSizeBase64Description": {
+      "message": "Keiskite tekstą ir vaizdus į „Base64“ ir apskaičiuokite failų dydžius"
+   },
+   "fileType": {
+      "message": "Failo tipas:"
+   },
+   "finalScore": {
+      "message": "Galutinis rezultatas"
+   },
+   "finance": {
+      "message": "Finansai"
+   },
+   "flappyBirdDescription": {
+      "message": "Padėkite paukščiui praskristi pro siaurus vamzdžius"
+   },
+   "fluidOunce": {
+      "message": "Skysčių uncija"
+   },
+   "focusTimer": {
+      "message": "Koncentracijos laikmatis"
+   },
+   "focusTimerDescription": {
+      "message": "„Pomodoro“ laikmatis, kvėpavimo gidas ir chronometro įrankiai produktyvumui ir susikaupimui didinti"
+   },
+   "foot": {
+      "message": "Pėda"
+   },
+   "freeShippingAmazon": {
+      "message": "+ nemokamas siuntimas „Amazon“"
+   },
+   "from": {
+      "message": "Iš"
+   },
+   "gallon": {
+      "message": "Galonas (JAV)"
+   },
+   "gameControls": {
+      "message": "Valdymas žaidimo metu"
+   },
+   "gameOver": {
+      "message": "Žaidimas baigtas"
+   },
+   "gameOverExclamation": {
+      "message": "Žaidimas baigtas!"
+   },
+   "gameOverExclamationMark": {
+      "message": "ŽAIDIMAS BAIGTAS"
+   },
+   "gameOverMessage": {
+      "message": "Žaidimas baigtas"
+   },
+   "gameOverStatus": {
+      "message": "Žaidimas baigtas"
+   },
+   "gameOverWordWas": {
+      "message": "Žaidimas baigtas! Žodis buvo "
+   },
+   "gamePaused": {
+      "message": "Žaidimo pauzė"
+   },
+   "gameReset": {
+      "message": "Žaidimo atstatymas iš naujo"
+   },
+   "gameStats": {
+      "message": "Žaidimų statistika"
+   },
+   "games": {
+      "message": "Žaidimai"
+   },
+   "gamesDescription": {
+      "message": "Reikia pertraukos? Išbandykite mūsų mini žaidimus, kad greitai ir veiksmingai pailsėtumėte."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "„Gmail“"
+   },
+   "googleKeep": {
+      "message": "„Google Keep“"
+   },
+   "gram": {
+      "message": "Gramas"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Sveikata"
+   },
+   "hectare": {
+      "message": "Hektaras"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Geriausi rezultatai"
+   },
+   "highScoreLabel": {
+      "message": "Geriausi rezultatai: "
+   },
+   "history": {
+      "message": "Istorija"
+   },
+   "historyCleared": {
+      "message": "Istorija išvalyta"
+   },
+   "hold": {
+      "message": "Sulaikykite:"
+   },
+   "home": {
+      "message": "Namai"
+   },
+   "homeDescription": {
+      "message": "Ieškokite išmaniau naudodami šoninį skydelį — greitai palyginkite paieškos rezultatus ir lengvai naršykite internete."
+   },
+   "hour": {
+      "message": "Valanda"
+   },
+   "hoursAgo": {
+      "message": "Prieš {0}h"
+   },
+   "howToUse": {
+      "message": "Kaip naudotis"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Colis"
+   },
+   "info": {
+      "message": "Informacija"
+   },
+   "inhale": {
+      "message": "Įkvėpkite:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Elementas įtrauktas į iškarpinės istoriją"
+   },
+   "itemAlreadyExists": {
+      "message": "Elementas jau yra iškarpinėje"
+   },
+   "itemDeleted": {
+      "message": "Elementas ištrintas"
+   },
+   "itemPinUpdated": {
+      "message": "Elemento prisegimo būsena atnaujinta"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} elementai"
+   },
+   "justNow": {
+      "message": "Ką tik"
+   },
+   "kelvin": {
+      "message": "Kelvinas"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilogramas"
+   },
+   "kilometer": {
+      "message": "Kilometras"
+   },
+   "kilometersPerHour": {
+      "message": "Kilometrai / val."
+   },
+   "knot": {
+      "message": "Mazgas"
+   },
+   "lap": {
+      "message": "Ratas"
+   },
+   "lapNumber": {
+      "message": "Ratas {0}"
+   },
+   "lastActivity": {
+      "message": "Paskutinis veiksmas"
+   },
+   "lastModified": {
+      "message": "Paskutinis pakeitimas:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Rodyklės į kairę / dešinę Judinti irklą"
+   },
+   "length": {
+      "message": "Ilgis"
+   },
+   "level": {
+      "message": "Lygis"
+   },
+   "levelComplete": {
+      "message": "Baigta!"
+   },
+   "levelCompleteStatus": {
+      "message": "Lygis baigtas!"
+   },
+   "levelReady": {
+      "message": "Paruošta!"
+   },
+   "lifestyle": {
+      "message": "Gyvenimo būdas"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Lengvai ir greitai"
+   },
+   "linkedin": {
+      "message": "„LinkedIn“"
+   },
+   "liter": {
+      "message": "Litras"
+   },
+   "lives": {
+      "message": "Gyvybės"
+   },
+   "loading": {
+      "message": "Įkeliama..."
+   },
+   "loadingNews": {
+      "message": "Įkeliamos naujienos..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Ratų laikmatis (Koncentracija → Pertrauka)"
+   },
+   "loopTimer": {
+      "message": "Ratų laikmatis (Koncentracija → Pertrauka)"
+   },
+   "mainMenu": {
+      "message": "Pagrindinis meniu"
+   },
+   "maxFileSize": {
+      "message": "Didžiausias failo dydis: 10MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "„Messenger“"
+   },
+   "meter": {
+      "message": "Metras"
+   },
+   "metersPerSecond": {
+      "message": "Metrai / sek."
+   },
+   "mile": {
+      "message": "Mylia"
+   },
+   "milesPerHour": {
+      "message": "Mylios / val."
+   },
+   "milliliter": {
+      "message": "Mililitras"
+   },
+   "millimeter": {
+      "message": "Milimetras"
+   },
+   "minesweeperDescription": {
+      "message": "Klasikinis galvosūkis, kuriame reikia vengti užminuotų langelių"
+   },
+   "minute": {
+      "message": "Minutė"
+   },
+   "minutes": {
+      "message": "minutės"
+   },
+   "minutesAgo": {
+      "message": "Prieš {0}m"
+   },
+   "month": {
+      "message": "Mėnuo"
+   },
+   "moreDeals": {
+      "message": "Daugiau pasiūlymų"
+   },
+   "moreNews": {
+      "message": "Daugiau naujienų"
+   },
+   "moves": {
+      "message": "Judesiai"
+   },
+   "music": {
+      "message": "Muzika"
+   },
+   "myWebsites": {
+      "message": "MANO SVETAINĖS"
+   },
+   "never": {
+      "message": "Niekada"
+   },
+   "newBestTime": {
+      "message": "NAUJAS GERIAUSIAS LAIKAS!"
+   },
+   "newNote": {
+      "message": "Naujas užrašas"
+   },
+   "news": {
+      "message": "Naujienos"
+   },
+   "newsDescription": {
+      "message": "Gaukite paskutines naujienas ir aktualiausius įvykius iš viso pasaulio."
+   },
+   "nextLevel": {
+      "message": "Kitas lygis"
+   },
+   "noClipboardItems": {
+      "message": "Iškarpinės elementų nerasta."
+   },
+   "noMoveToUndo": {
+      "message": "Nėra atšaukiamų veiksmų."
+   },
+   "noNotesFound": {
+      "message": "Nerasta atitinkančių užrašų"
+   },
+   "noNotesYet": {
+      "message": "Užrašų dar nėra"
+   },
+   "noTimezonesFound": {
+      "message": "Laiko juostų nerasta"
+   },
+   "normal": {
+      "message": "Normalus"
+   },
+   "notEnoughLetters": {
+      "message": "Nepakanka raidžių"
+   },
+   "notes": {
+      "message": "Pastabos"
+   },
+   "notesDescription": {
+      "message": "Iškart užfiksuokite savo mintis! Užsirašykite idėjas ir lengvai kurkite sąrašus."
+   },
+   "notion": {
+      "message": "„Notion“"
+   },
+   "onTheLeft": {
+      "message": "Kairėje"
+   },
+   "onTheRight": {
+      "message": "Dešinėje"
+   },
+   "oneNote": {
+      "message": "„OneNote“"
+   },
+   "ounce": {
+      "message": "Uncija"
+   },
+   "outlook": {
+      "message": "„Outlook“"
+   },
+   "pInstruction": {
+      "message": "P: Pauzė / tęsti"
+   },
+   "paletteName": {
+      "message": "Paletės pavadinimas"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Įklijuoti iš iškarpinės"
+   },
+   "pause": {
+      "message": "Pristabdyti"
+   },
+   "paused": {
+      "message": "PAUZĖ"
+   },
+   "pausedStatus": {
+      "message": "PAUZĖ"
+   },
+   "pinItem": {
+      "message": "Prisegti elementą"
+   },
+   "pint": {
+      "message": "Pinta"
+   },
+   "playAgain": {
+      "message": "Žaisti dar kartą"
+   },
+   "playing": {
+      "message": "Leidžiama"
+   },
+   "pound": {
+      "message": "Svaras"
+   },
+   "powerUps": {
+      "message": "Pagerinimai"
+   },
+   "precision": {
+      "message": "Tikslumas"
+   },
+   "pressSpaceToResume": {
+      "message": "Paspauskite tarpą arba „Tęsti“, kad pratęstumėte"
+   },
+   "pressure": {
+      "message": "Slėgis"
+   },
+   "preview": {
+      "message": "Peržiūra"
+   },
+   "published": {
+      "message": "Paskelbta"
+   },
+   "quart": {
+      "message": "Kvorta"
+   },
+   "ready": {
+      "message": "Paruošta leisti"
+   },
+   "realtimeConversion": {
+      "message": "Pakeitimas realiu laiku užvedus pelę"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Pašalinti"
+   },
+   "removeTimezone": {
+      "message": "Pašalinti"
+   },
+   "reset": {
+      "message": "Nustatyti iš naujo"
+   },
+   "resetGame": {
+      "message": "Atstatyti žaidimą iš naujo"
+   },
+   "resetStatistics": {
+      "message": "Atstatyti statistiką"
+   },
+   "restart": {
+      "message": "Paleisti iš naujo"
+   },
+   "restartInstruction": {
+      "message": "Paleisti iš naujo: Pradėti naują žaidimą"
+   },
+   "resume": {
+      "message": "Tęsti"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Išsaugoti paletę"
+   },
+   "savedPalettes": {
+      "message": "Išsaugotos paletės"
+   },
+   "score": {
+      "message": "Rezultatas"
+   },
+   "search": {
+      "message": "Ieškoti"
+   },
+   "searchClipboardItems": {
+      "message": "Ieškoti iškarpinės elementų..."
+   },
+   "searchForCity": {
+      "message": "Ieškoti miesto"
+   },
+   "searchForNote": {
+      "message": "Ieškoti"
+   },
+   "searchTimezone": {
+      "message": "Ieškoma laiko juosta..."
+   },
+   "second": {
+      "message": "Sekundė"
+   },
+   "send": {
+      "message": "Siųsti"
+   },
+   "settings": {
+      "message": "Nuostatos"
+   },
+   "showTooltips": {
+      "message": "Rodyti pakeitimo informacinį laukelį"
+   },
+   "sidePanelPosition": {
+      "message": "ŠONINIO SKYDELIO PADĖTIS"
+   },
+   "slack": {
+      "message": "„Slack“"
+   },
+   "slow": {
+      "message": "Lėtai"
+   },
+   "smartConverterDescription": {
+      "message": "Automatiškai aptinka valiutų vertes svetainėse ir užvedus pelę rodo pakeistą vertę. Veikia bet kurioje svetainėje su kainų informacija."
+   },
+   "smartConverterDisabled": {
+      "message": "Išmanusis vienetų keitiklis išjungtas"
+   },
+   "smartConverterEnabled": {
+      "message": "Įjungtas išmanusis vienetų keitiklis"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Išmanusis vienetų keitiklis"
+   },
+   "snakeDescription": {
+      "message": "Klasikinis gyvatėlės žaidimas su šiuolaikiniais elementais"
+   },
+   "social": {
+      "message": "Socialinis"
+   },
+   "solitaireDescription": {
+      "message": "„Classic Klondike“ kortų žaidimas"
+   },
+   "soundCues": {
+      "message": "Garsiniai nurodymai"
+   },
+   "soundNotifications": {
+      "message": "Garsiniai pranešimai"
+   },
+   "spaceInstruction": {
+      "message": "Tarpas: Pauzė / tęsti"
+   },
+   "speed": {
+      "message": "Greitis"
+   },
+   "speedCategory": {
+      "message": "Greitis"
+   },
+   "sponsored": {
+      "message": "Rėmėjų turinys"
+   },
+   "sports": {
+      "message": "Sportas"
+   },
+   "spotify": {
+      "message": "„Spotify“"
+   },
+   "squareCentimeter": {
+      "message": "Kvadratinis centimetras"
+   },
+   "squareFoot": {
+      "message": "Kvadratinė pėda"
+   },
+   "squareInch": {
+      "message": "Kvadratinis colis"
+   },
+   "squareKilometer": {
+      "message": "Kvadratinis kilometras"
+   },
+   "squareMeter": {
+      "message": "Kvadratinis metras"
+   },
+   "standardTime": {
+      "message": "Standartinis laikas"
+   },
+   "start": {
+      "message": "Paleisti"
+   },
+   "statistics": {
+      "message": "Statistika"
+   },
+   "statisticsReset": {
+      "message": "Statistikos atstatymas"
+   },
+   "step1": {
+      "message": "1. Naudodami aukščiau esantį jungiklį įjunkite išmanųjį vienetų keitiklį."
+   },
+   "step2": {
+      "message": "2. Apsilankykite bet kokioje svetainėje su valiutų vertėmis (pvz., el. parduotuvėje ar naujienų straipsnyje)."
+   },
+   "step3": {
+      "message": "3. Užveskite pelę ant aptiktos valiutos vertės ir matykite į pagrindinę valiutą pakeistą sumą."
+   },
+   "step4": {
+      "message": "4. Aptikus valiutų vertes jos bus pažymėtos brūkšniuotu rėmeliu."
+   },
+   "stone": {
+      "message": "Stonas"
+   },
+   "stopwatchMode": {
+      "message": "Chronometras"
+   },
+   "supportsFormats": {
+      "message": "Veikia su įvairiais skaičių formatais"
+   },
+   "swap": {
+      "message": "Sukeisti"
+   },
+   "switchUnits": {
+      "message": "Pakeisti vienetus"
+   },
+   "teams": {
+      "message": "„Teams“"
+   },
+   "temperature": {
+      "message": "Temperatūra"
+   },
+   "testConversionTriggered": {
+      "message": "Aktyvuotas bandomasis keitimas - patikrinkite bet kurią svetainę su valiutos vertėmis!"
+   },
+   "testConverter": {
+      "message": "Išbandyti keitimą"
+   },
+   "tetrisDescription": {
+      "message": "Klasikinis figūrų sustatymo žaidimas"
+   },
+   "time": {
+      "message": "Laikas"
+   },
+   "timeDuration": {
+      "message": "Laikas"
+   },
+   "timerRootNotFound": {
+      "message": "Nepavyko rasti Laikmačio pagrindinio elemento. Patikrinkite, ar timer.html faile yra elementas su ID „root“."
+   },
+   "to": {
+      "message": "Į"
+   },
+   "toggleMode": {
+      "message": "Perjungti tamsų / šviesų režimą"
+   },
+   "ton": {
+      "message": "Tona"
+   },
+   "tooltipsDisabled": {
+      "message": "Informaciniai laukeliai išjungti"
+   },
+   "tooltipsEnabled": {
+      "message": "Informaciniai laukeliai įjungti"
+   },
+   "topNews": {
+      "message": "Svarbiausios naujienos"
+   },
+   "totalConversions": {
+      "message": "Iš viso pakeitimų"
+   },
+   "travel": {
+      "message": "Kelionės"
+   },
+   "typeMessage": {
+      "message": "Parašykite žinutę..."
+   },
+   "undo": {
+      "message": "Anuliuoti"
+   },
+   "undoDisabled": {
+      "message": "Atšaukimas išjungtas."
+   },
+   "undoInstruction": {
+      "message": "Anuliuoti: Anuliuoti paskutinį veiksmą"
+   },
+   "unitConverter": {
+      "message": "Vienetų keitiklis"
+   },
+   "unitConverterDescription": {
+      "message": "Universalus matavimo vienetų keitiklis, optimizuotas naudojimui atsijungus, išdėstytas kompaktiškai vertikaliai"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Nepavyko rasti Vienetų keitiklio pagrindinio elemento. Patikrinkite, ar faile unit-converter.html yra elementas su ID „root“."
+   },
+   "unknown": {
+      "message": "Nežinomas"
+   },
+   "unpinItem": {
+      "message": "Atsegti elementą"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Neprisegti elementai išvalyti"
+   },
+   "useAsPalette": {
+      "message": "Naudoti kaip paletę"
+   },
+   "useClipboardPaste": {
+      "message": "Naudokite \"Įklijuoti iš iškarpinės\", kad pridėtumėte elementus į savo istoriją."
+   },
+   "utcOffset": {
+      "message": "UTC poslinkis"
+   },
+   "utilities": {
+      "message": "Įrankiai"
+   },
+   "utilitiesDescription": {
+      "message": "Greitai pasiekite praktiškus įrankius, supaprastinančius jūsų užduotis ir didinančius produktyvumą."
+   },
+   "utility": {
+      "message": "Įrankis"
+   },
+   "video": {
+      "message": "Vaizdo įrašai"
+   },
+   "volume": {
+      "message": "Garsumas"
+   },
+   "wallCollision": {
+      "message": "Atsitrenkimas į sieną"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Alternatyvūs valdikliai"
+   },
+   "weather": {
+      "message": "Orai"
+   },
+   "week": {
+      "message": "Savaitė"
+   },
+   "weight": {
+      "message": "Svoris"
+   },
+   "welcomeToChat": {
+      "message": "Sveiki atvykę į pokalbius!"
+   },
+   "whatsApp": {
+      "message": "„WhatsApp“"
+   },
+   "wordleDescription": {
+      "message": "Atspėkite 5 raidžių žodį iš 6 bandymų"
+   },
+   "worksOnAllSites": {
+      "message": "Veikia visose svetainėse"
+   },
+   "worldClock": {
+      "message": "Pasaulio laikrodis"
+   },
+   "worldClockDescription": {
+      "message": "Peržiūrėkite skirtingų laiko juostų laiką"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "„Yahoo Mail“"
+   },
+   "yard": {
+      "message": "Jardas"
+   },
+   "year": {
+      "message": "Metai"
+   },
+   "youWin": {
+      "message": "LAIMĖJOTE!"
+   },
+   "youWon": {
+      "message": "Jūs laimėjote!"
+   },
+   "youWonHeart": {
+      "message": "Laimėjote! ♡"
+   },
+   "youtube": {
+      "message": "„YouTube“"
+   },
+   "youtubeMusic": {
+      "message": "„YouTube Music“"
+   }
+}

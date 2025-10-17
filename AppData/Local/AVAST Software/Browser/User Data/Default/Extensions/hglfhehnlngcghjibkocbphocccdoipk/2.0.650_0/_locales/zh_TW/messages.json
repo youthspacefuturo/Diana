@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "合併磚塊，堆到 2048 塊"
+   },
+   "acre": {
+      "message": "英畝"
+   },
+   "addNewNote": {
+      "message": "新增筆記"
+   },
+   "addTimezone": {
+      "message": "新增時區"
+   },
+   "addToPalette": {
+      "message": "新增至調色盤"
+   },
+   "addWebsiteLink": {
+      "message": "新增網站連結"
+   },
+   "allItemsCleared": {
+      "message": "所有項目皆已清除"
+   },
+   "alreadyAdded": {
+      "message": "已新增"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "區域"
+   },
+   "arrowKeysInstruction": {
+      "message": "箭號鍵：控制爬行方向"
+   },
+   "autos": {
+      "message": "汽車"
+   },
+   "back": {
+      "message": "上一步"
+   },
+   "base64DataPlaceholder": {
+      "message": "Base64 編碼資料將列於此處……"
+   },
+   "base64EncodedData": {
+      "message": "Base64 編碼資料："
+   },
+   "baseCurrency": {
+      "message": "基準貨幣"
+   },
+   "baseCurrencyChanged": {
+      "message": "基礎貨幣已變更為 {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "經典消除磚塊機台遊戲"
+   },
+   "breathingMode": {
+      "message": "呼吸"
+   },
+   "browser2048": {
+      "message": "瀏覽器 2048"
+   },
+   "browserBrickBreaker": {
+      "message": "瀏覽器打磚塊遊戲"
+   },
+   "browserFlappyBird": {
+      "message": "瀏覽器 Flappy Bird"
+   },
+   "browserMinesweeper": {
+      "message": "瀏覽器踩地雷"
+   },
+   "browserSnake": {
+      "message": "瀏覽器貪食蛇"
+   },
+   "browserSolitaire": {
+      "message": "瀏覽器接龍"
+   },
+   "browserTetris": {
+      "message": "瀏覽器 Tetris"
+   },
+   "browserWordle": {
+      "message": "瀏覽器 Wordle"
+   },
+   "by": {
+      "message": "由"
+   },
+   "bytes": {
+      "message": "位元組"
+   },
+   "calculator": {
+      "message": "計算機"
+   },
+   "calculatorDescription": {
+      "message": "此簡易版計算機可用於基本的數學運算，且具備記憶功能"
+   },
+   "calculatorRootNotFound": {
+      "message": "找不到計算機的 root 元素。請確保 calculator.html 存在 ID 為「root」的元素。"
+   },
+   "cancel": {
+      "message": "取消"
+   },
+   "celsius": {
+      "message": "攝氏"
+   },
+   "centimeter": {
+      "message": "公分"
+   },
+   "chat": {
+      "message": "對談"
+   },
+   "clear": {
+      "message": "清除"
+   },
+   "clearAllItems": {
+      "message": "清除所有項目"
+   },
+   "clearHistory": {
+      "message": "清除歷程記錄"
+   },
+   "clearUnpinnedItems": {
+      "message": "清除取消釘選的項目"
+   },
+   "clickInstruction": {
+      "message": "按一下：選擇並移動卡牌"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "點擊或按下空格鍵以翻頁"
+   },
+   "clickStartToPlay": {
+      "message": "按一下「開始」以啟動遊戲"
+   },
+   "clickToSelectFile": {
+      "message": "按一下以選擇檔案"
+   },
+   "clipboardManager": {
+      "message": "剪貼簿管理工具"
+   },
+   "clipboardManagerDescription": {
+      "message": "此離線的剪貼簿工具可將近期複製的文字片段儲存於本機"
+   },
+   "clipboardNote": {
+      "message": "注意："
+   },
+   "clipboardPermissionsNote": {
+      "message": "此剪貼簿管理工具需要取得剪貼簿權限才能正常執行。"
+   },
+   "close": {
+      "message": "關閉"
+   },
+   "collapse": {
+      "message": "收合"
+   },
+   "colorPicker": {
+      "message": "調色盤"
+   },
+   "colorPickerDescription": {
+      "message": "選擇顏色並建立調色盤"
+   },
+   "colorPickerTitle": {
+      "message": "顏色選擇器和調色盤製作器"
+   },
+   "colorSchemes": {
+      "message": "配色色調"
+   },
+   "communication": {
+      "message": "通訊"
+   },
+   "confirmDelete": {
+      "message": "確認刪除"
+   },
+   "confirmDeleteMessage": {
+      "message": "確定要刪除此剪貼簿項目嗎？"
+   },
+   "congratulations": {
+      "message": "恭喜！"
+   },
+   "conversionLoaded": {
+      "message": "已從歷史記錄載入轉換"
+   },
+   "convert": {
+      "message": "轉換"
+   },
+   "copied": {
+      "message": "已複製！"
+   },
+   "copiedToClipboard": {
+      "message": "已複製到剪貼簿！"
+   },
+   "copiedToClipboardValue": {
+      "message": "已將 {0} 複製到剪貼簿！"
+   },
+   "copyBase64": {
+      "message": "複製 Base64"
+   },
+   "copyDataOnly": {
+      "message": "僅複製資料"
+   },
+   "copyHex": {
+      "message": "複製 HEX"
+   },
+   "copyHsl": {
+      "message": "複製 HSL"
+   },
+   "copyRgb": {
+      "message": "複製 RGB"
+   },
+   "copyToClipboard": {
+      "message": "複製到剪貼簿"
+   },
+   "copyToClipboardAction": {
+      "message": "複製到剪貼簿"
+   },
+   "cup": {
+      "message": "杯"
+   },
+   "currenciesFound": {
+      "message": "查獲的貨幣"
+   },
+   "currentPalette": {
+      "message": "目前調色盤"
+   },
+   "currentTime": {
+      "message": "目前時間"
+   },
+   "custom": {
+      "message": "自訂安裝："
+   },
+   "customize": {
+      "message": "自訂"
+   },
+   "customizeDescription": {
+      "message": "打造專屬瀏覽器 — 發揮個人風格，自訂側邊面版。"
+   },
+   "day": {
+      "message": "日"
+   },
+   "daysAgo": {
+      "message": "{0} 天前"
+   },
+   "deals": {
+      "message": "優惠"
+   },
+   "dealsDescription": {
+      "message": "搶購本日精選優惠，樂享超殺折扣，每天為您找出最新優惠。"
+   },
+   "delete": {
+      "message": "刪除"
+   },
+   "deleteItem": {
+      "message": "刪除項目"
+   },
+   "deleteNote": {
+      "message": "刪除筆記"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "偵測超過 50 種貨幣和符號"
+   },
+   "disabled": {
+      "message": "已停用"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "連按兩下：自動將卡牌移至牌堆"
+   },
+   "dragInstruction": {
+      "message": "拖曳：在牌堆之間移動卡牌"
+   },
+   "dstActive": {
+      "message": "DST 作用中"
+   },
+   "edit": {
+      "message": "編輯"
+   },
+   "enabled": {
+      "message": "已啟用"
+   },
+   "energy": {
+      "message": "能源"
+   },
+   "enterClickInstruction": {
+      "message": "Enter 鍵/按一下：發射球"
+   },
+   "entertainment": {
+      "message": "娛樂"
+   },
+   "error": {
+      "message": "錯誤"
+   },
+   "errorLoadingNews": {
+      "message": "載入新聞時發生錯誤"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "吐氣："
+   },
+   "extShortDesc": {
+      "message": "瀏覽器的側面板擴充功能"
+   },
+   "extTitle": {
+      "message": "側面板擴充功能"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "華氏"
+   },
+   "failedToCopy": {
+      "message": "無法複製到剪貼簿"
+   },
+   "failedToLoadNews": {
+      "message": "無法載入新聞"
+   },
+   "failedToLoadSettings": {
+      "message": "設定載入失敗"
+   },
+   "failedToReadClipboard": {
+      "message": "剪貼簿讀取失敗。請檢查權限。"
+   },
+   "failedToResetStats": {
+      "message": "統計資料重設失敗"
+   },
+   "failedToSaveSettings": {
+      "message": "設定儲存失敗"
+   },
+   "failedToUpdateConverter": {
+      "message": "轉換器狀態更新失敗"
+   },
+   "fast": {
+      "message": "快"
+   },
+   "featured": {
+      "message": "精選"
+   },
+   "features": {
+      "message": "功能"
+   },
+   "feetPerSecond": {
+      "message": "英尺/秒"
+   },
+   "fileName": {
+      "message": "檔案名稱："
+   },
+   "fileSize": {
+      "message": "檔案大小："
+   },
+   "fileSizeBase64": {
+      "message": "檔案大小與 Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "將文字和圖像轉換為 base64 並計算檔案大小"
+   },
+   "fileType": {
+      "message": "檔案類型："
+   },
+   "finalScore": {
+      "message": "最終分數"
+   },
+   "finance": {
+      "message": "金融"
+   },
+   "flappyBirdDescription": {
+      "message": "引導小鳥穿過狹窄的管道縫隙"
+   },
+   "fluidOunce": {
+      "message": "液量盎司"
+   },
+   "focusTimer": {
+      "message": "專注力計時器"
+   },
+   "focusTimerDescription": {
+      "message": "Pomodoro 計時器、呼吸和倒數計時工具，有助於集中心志、提高生產力"
+   },
+   "foot": {
+      "message": "英尺"
+   },
+   "freeShippingAmazon": {
+      "message": "另享 Amazon 免費送貨服務"
+   },
+   "from": {
+      "message": "從"
+   },
+   "gallon": {
+      "message": "加侖 (美國)"
+   },
+   "gameControls": {
+      "message": "遊戲控制鍵"
+   },
+   "gameOver": {
+      "message": "遊戲結束"
+   },
+   "gameOverExclamation": {
+      "message": "遊戲結束！"
+   },
+   "gameOverExclamationMark": {
+      "message": "遊戲結束"
+   },
+   "gameOverMessage": {
+      "message": "遊戲結束"
+   },
+   "gameOverStatus": {
+      "message": "遊戲結束"
+   },
+   "gameOverWordWas": {
+      "message": "遊戲結束！謎底是 "
+   },
+   "gamePaused": {
+      "message": "遊戲已暫停"
+   },
+   "gameReset": {
+      "message": "遊戲重設"
+   },
+   "gameStats": {
+      "message": "遊戲統計資料"
+   },
+   "games": {
+      "message": "遊戲"
+   },
+   "gamesDescription": {
+      "message": "需要休息一下？試試我們的小遊戲，放鬆一下。"
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "公克"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "健康"
+   },
+   "hectare": {
+      "message": "公頃"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "高分"
+   },
+   "highScoreLabel": {
+      "message": "高分： "
+   },
+   "history": {
+      "message": "歷程記錄"
+   },
+   "historyCleared": {
+      "message": "歷史記錄已清除"
+   },
+   "hold": {
+      "message": "屏氣："
+   },
+   "home": {
+      "message": "首頁"
+   },
+   "homeDescription": {
+      "message": "側面板提供了智慧搜尋功能 — 有助於快速比對搜尋結果、輕鬆探索網頁內容。"
+   },
+   "hour": {
+      "message": "小時"
+   },
+   "hoursAgo": {
+      "message": "{0} 小時前"
+   },
+   "howToUse": {
+      "message": "如何使用"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "英吋"
+   },
+   "info": {
+      "message": "資訊"
+   },
+   "inhale": {
+      "message": "吸氣："
+   },
+   "itemAddedToClipboard": {
+      "message": "項目已新增至剪貼簿歷史紀錄"
+   },
+   "itemAlreadyExists": {
+      "message": "該項目已儲存於剪貼簿"
+   },
+   "itemDeleted": {
+      "message": "項目已刪除"
+   },
+   "itemPinUpdated": {
+      "message": "專案釘選狀態已更新"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} 個項目"
+   },
+   "justNow": {
+      "message": "剛剛"
+   },
+   "kelvin": {
+      "message": "開氏"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "公斤"
+   },
+   "kilometer": {
+      "message": "公里"
+   },
+   "kilometersPerHour": {
+      "message": "公里/小時"
+   },
+   "knot": {
+      "message": "節"
+   },
+   "lap": {
+      "message": "單圈"
+   },
+   "lapNumber": {
+      "message": "第 {0} 次"
+   },
+   "lastActivity": {
+      "message": "上次活動"
+   },
+   "lastModified": {
+      "message": "上次修改時間："
+   },
+   "leftRightArrowsInstruction": {
+      "message": "左/右箭號：移動板子"
+   },
+   "length": {
+      "message": "長度"
+   },
+   "level": {
+      "message": "層級"
+   },
+   "levelComplete": {
+      "message": "完成！"
+   },
+   "levelCompleteStatus": {
+      "message": "成功破關！"
+   },
+   "levelReady": {
+      "message": "就緒！"
+   },
+   "lifestyle": {
+      "message": "生活風格"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "輕便快捷"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "公升"
+   },
+   "lives": {
+      "message": "命"
+   },
+   "loading": {
+      "message": "正在載入……"
+   },
+   "loadingNews": {
+      "message": "正在載入新聞……"
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "迴圈計時器 (專心 → 休息)"
+   },
+   "loopTimer": {
+      "message": "迴圈計時器 (專心 → 休息)"
+   },
+   "mainMenu": {
+      "message": "主選單"
+   },
+   "maxFileSize": {
+      "message": "檔案大小上限：10MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "公尺"
+   },
+   "metersPerSecond": {
+      "message": "公尺/秒"
+   },
+   "mile": {
+      "message": "英里"
+   },
+   "milesPerHour": {
+      "message": "英里/小時"
+   },
+   "milliliter": {
+      "message": "毫升"
+   },
+   "millimeter": {
+      "message": "公釐"
+   },
+   "minesweeperDescription": {
+      "message": "避開隱藏地雷的經典益智遊戲"
+   },
+   "minute": {
+      "message": "分鐘"
+   },
+   "minutes": {
+      "message": "分鐘"
+   },
+   "minutesAgo": {
+      "message": "{0} 分鐘前"
+   },
+   "month": {
+      "message": "月"
+   },
+   "moreDeals": {
+      "message": "更多優惠"
+   },
+   "moreNews": {
+      "message": "更多新聞"
+   },
+   "moves": {
+      "message": "移動次數"
+   },
+   "music": {
+      "message": "音樂"
+   },
+   "myWebsites": {
+      "message": "我的網站"
+   },
+   "never": {
+      "message": "永遠不要"
+   },
+   "newBestTime": {
+      "message": "最新紀錄！"
+   },
+   "newNote": {
+      "message": "新筆記"
+   },
+   "news": {
+      "message": "新聞"
+   },
+   "newsDescription": {
+      "message": "盡覽全球各地的最新消息和熱門故事。"
+   },
+   "nextLevel": {
+      "message": "下一關"
+   },
+   "noClipboardItems": {
+      "message": "查無剪貼簿項目。"
+   },
+   "noMoveToUndo": {
+      "message": "沒有動作可供復原。"
+   },
+   "noNotesFound": {
+      "message": "找不到相符的筆記"
+   },
+   "noNotesYet": {
+      "message": "尚無筆記"
+   },
+   "noTimezonesFound": {
+      "message": "找不到時區的項目："
+   },
+   "normal": {
+      "message": "普通"
+   },
+   "notEnoughLetters": {
+      "message": "還差幾個字母"
+   },
+   "notes": {
+      "message": "記事"
+   },
+   "notesDescription": {
+      "message": "即時把握所有乍現的靈光！輕鬆建立清單，立即記下所有創意想法。"
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "左邊"
+   },
+   "onTheRight": {
+      "message": "右邊"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "盎司"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P：暫停/繼續遊戲"
+   },
+   "paletteName": {
+      "message": "調色盤名稱"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 從剪貼簿貼上"
+   },
+   "pause": {
+      "message": "暫停"
+   },
+   "paused": {
+      "message": "已暫停"
+   },
+   "pausedStatus": {
+      "message": "已暫停"
+   },
+   "pinItem": {
+      "message": "釘選項目"
+   },
+   "pint": {
+      "message": "品脫"
+   },
+   "playAgain": {
+      "message": "再試一次"
+   },
+   "playing": {
+      "message": "正在播放"
+   },
+   "pound": {
+      "message": "鎊"
+   },
+   "powerUps": {
+      "message": "增加威力"
+   },
+   "precision": {
+      "message": "準確度"
+   },
+   "pressSpaceToResume": {
+      "message": "按空格鍵或按一下「開始」以繼續"
+   },
+   "pressure": {
+      "message": "氣壓"
+   },
+   "preview": {
+      "message": "預覽"
+   },
+   "published": {
+      "message": "已發佈"
+   },
+   "quart": {
+      "message": "夸脫"
+   },
+   "ready": {
+      "message": "準備就緒可供播放"
+   },
+   "realtimeConversion": {
+      "message": "在游標暫停時即時轉換"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "移除"
+   },
+   "removeTimezone": {
+      "message": "移除"
+   },
+   "reset": {
+      "message": "重設"
+   },
+   "resetGame": {
+      "message": "重設遊戲"
+   },
+   "resetStatistics": {
+      "message": "重設統計資料"
+   },
+   "restart": {
+      "message": "重新啟動"
+   },
+   "restartInstruction": {
+      "message": "重新啟動：開始新遊戲"
+   },
+   "resume": {
+      "message": "繼續"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "儲存調色盤"
+   },
+   "savedPalettes": {
+      "message": "已儲存的調色盤"
+   },
+   "score": {
+      "message": "分數"
+   },
+   "search": {
+      "message": "搜尋"
+   },
+   "searchClipboardItems": {
+      "message": "搜尋剪貼簿項目……"
+   },
+   "searchForCity": {
+      "message": "搜尋城市"
+   },
+   "searchForNote": {
+      "message": "搜尋"
+   },
+   "searchTimezone": {
+      "message": "搜尋時區……"
+   },
+   "second": {
+      "message": "秒"
+   },
+   "send": {
+      "message": "傳送"
+   },
+   "settings": {
+      "message": "設定"
+   },
+   "showTooltips": {
+      "message": "顯示轉換工具提示"
+   },
+   "sidePanelPosition": {
+      "message": "側面板位置"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "慢"
+   },
+   "smartConverterDescription": {
+      "message": "自動偵測網頁上的貨幣值，並在游標懸停於數值時顯示換算值。適用於任何有提供價格資訊的網站。"
+   },
+   "smartConverterDisabled": {
+      "message": "智慧單位換算已停用"
+   },
+   "smartConverterEnabled": {
+      "message": "智慧單位換算已啟用"
+   },
+   "smartUnitConverter": {
+      "message": "💱 智慧單位換算"
+   },
+   "snakeDescription": {
+      "message": "具備現代功能的經典貪食蛇遊戲"
+   },
+   "social": {
+      "message": "社交"
+   },
+   "solitaireDescription": {
+      "message": "經典 Klondike 接龍遊戲"
+   },
+   "soundCues": {
+      "message": "聲音提示"
+   },
+   "soundNotifications": {
+      "message": "音效通知"
+   },
+   "spaceInstruction": {
+      "message": "空格鍵：暫停/繼續遊戲"
+   },
+   "speed": {
+      "message": "速度"
+   },
+   "speedCategory": {
+      "message": "速度"
+   },
+   "sponsored": {
+      "message": "贊助"
+   },
+   "sports": {
+      "message": "運動"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "平方公分"
+   },
+   "squareFoot": {
+      "message": "平方英尺"
+   },
+   "squareInch": {
+      "message": "平方英寸"
+   },
+   "squareKilometer": {
+      "message": "平方公里"
+   },
+   "squareMeter": {
+      "message": "平方公尺"
+   },
+   "standardTime": {
+      "message": "標準時間"
+   },
+   "start": {
+      "message": "啟動"
+   },
+   "statistics": {
+      "message": "統計資料"
+   },
+   "statisticsReset": {
+      "message": "統計資料重設"
+   },
+   "step1": {
+      "message": "1.使用上方的切換按鈕以啟用智慧單位轉換器"
+   },
+   "step2": {
+      "message": "2.造訪任何包含貨幣的網站 (例如，購物網站、新聞文章)"
+   },
+   "step3": {
+      "message": "3.將滑鼠懸停在偵測到的貨幣值上，即可檢視與基準貨幣的換算值"
+   },
+   "step4": {
+      "message": "4.如偵測到貨幣值，將以虛線邊框醒目顯示"
+   },
+   "stone": {
+      "message": "英石"
+   },
+   "stopwatchMode": {
+      "message": "碼表"
+   },
+   "supportsFormats": {
+      "message": "支援多種數字格式"
+   },
+   "swap": {
+      "message": "交換"
+   },
+   "switchUnits": {
+      "message": "切換單位"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "溫度"
+   },
+   "testConversionTriggered": {
+      "message": "測試轉換已觸發 - 請檢查任何包含貨幣數值的網頁！"
+   },
+   "testConverter": {
+      "message": "測試轉換器"
+   },
+   "tetrisDescription": {
+      "message": "經典積木堆疊益智遊戲"
+   },
+   "time": {
+      "message": "時間"
+   },
+   "timeDuration": {
+      "message": "時間"
+   },
+   "timerRootNotFound": {
+      "message": "找不到計時器的 root 元素。請確保 timer.html 存在 ID 為「root」的元素。"
+   },
+   "to": {
+      "message": "至"
+   },
+   "toggleMode": {
+      "message": "切換深色/淺色模式"
+   },
+   "ton": {
+      "message": "噸"
+   },
+   "tooltipsDisabled": {
+      "message": "工具提示已停用"
+   },
+   "tooltipsEnabled": {
+      "message": "工具提示已啟用"
+   },
+   "topNews": {
+      "message": "熱門新聞"
+   },
+   "totalConversions": {
+      "message": "轉換總數"
+   },
+   "travel": {
+      "message": "旅遊"
+   },
+   "typeMessage": {
+      "message": "請輸入訊息……"
+   },
+   "undo": {
+      "message": "復原"
+   },
+   "undoDisabled": {
+      "message": "已停用復原。"
+   },
+   "undoInstruction": {
+      "message": "復原：復原上一個動作"
+   },
+   "unitConverter": {
+      "message": "單位換算"
+   },
+   "unitConverterDescription": {
+      "message": "全方位的單位換算器，可以最佳化為簡潔垂直版面配置並離線使用"
+   },
+   "unitConverterRootNotFound": {
+      "message": "找不到單位換算器的 root 元素。請確保 unit-converter.html 存在 ID 為「root」的元素。"
+   },
+   "unknown": {
+      "message": "未知"
+   },
+   "unpinItem": {
+      "message": "取消釘選項目"
+   },
+   "unpinnedItemsCleared": {
+      "message": "取消釘選的項目已清除"
+   },
+   "useAsPalette": {
+      "message": "設為調色盤"
+   },
+   "useClipboardPaste": {
+      "message": "使用「從剪貼簿貼上」將項目新增至您的歷史記錄。"
+   },
+   "utcOffset": {
+      "message": "UTC 位移"
+   },
+   "utilities": {
+      "message": "公用程式"
+   },
+   "utilitiesDescription": {
+      "message": "快速存取實用工具，以協助您事半功倍、生產力激增。"
+   },
+   "utility": {
+      "message": "公用程式"
+   },
+   "video": {
+      "message": "影片"
+   },
+   "volume": {
+      "message": "音量"
+   },
+   "wallCollision": {
+      "message": "撞牆"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD 鍵：次要方向控制鍵"
+   },
+   "weather": {
+      "message": "天氣"
+   },
+   "week": {
+      "message": "週"
+   },
+   "weight": {
+      "message": "權重"
+   },
+   "welcomeToChat": {
+      "message": "很高興能與您對談！"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "在 6 次機會內猜出由 5 個字母組成的單字"
+   },
+   "worksOnAllSites": {
+      "message": "適用於所有網站"
+   },
+   "worldClock": {
+      "message": "世界時鐘"
+   },
+   "worldClockDescription": {
+      "message": "檢視不同時區的時間"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo 奇摩電子信箱"
+   },
+   "yard": {
+      "message": "碼"
+   },
+   "year": {
+      "message": "年"
+   },
+   "youWin": {
+      "message": "贏了！"
+   },
+   "youWon": {
+      "message": "贏了！"
+   },
+   "youWonHeart": {
+      "message": "贏了！✔"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube 音樂"
+   }
+}

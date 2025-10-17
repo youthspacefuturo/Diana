@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "Videók letöltése offline megtekintéshez"
+   },
+   "appName": {
+      "message": "Videóletöltő"
+   },
+   "cancelDownloadText": {
+      "message": "Letöltés megszakítása"
+   },
+   "cancellingText": {
+      "message": "Megszakítás…"
+   },
+   "closeText": {
+      "message": "Bezárás"
+   },
+   "continue": {
+      "message": "Folytatás"
+   },
+   "copyright": {
+      "message": "© 2025 Gen Digital Inc. Minden jog fenntartva."
+   },
+   "download": {
+      "message": "Letöltés"
+   },
+   "downloadAudioOnly": {
+      "message": "Csak a hang letöltése:"
+   },
+   "downloadComplete": {
+      "message": "A letöltés befejeződött!"
+   },
+   "downloadFailed": {
+      "message": "Sikertelen letöltés"
+   },
+   "downloadVideo": {
+      "message": "Videó letöltése:"
+   },
+   "eulaConfirmation": {
+      "message": "Értem és elfogadom a Végfelhasználói licencszerződést"
+   },
+   "eulaDescription": {
+      "message": "Azáltal, hogy elfogadja \u003Cdiv>\u003Ca target='blank' href='$link$'>Végfelhasználói licencszerződésünket\u003C/a>\u003C/div>, Ön egyetért azzal, hogy Ön felelős a Videóletöltő vonatkozó szerzői jogi jogszabályoknak és a webhelyek használati feltételeinek megfelelő használatáért.",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "Az első videó letöltése előtt tekintse át és fogadja el a feltételeket"
+   },
+   "extnInfoDescription": {
+      "message": "Könnyedén letöltheti kedvenc videóit HD-minőségben és kiváló minőségű hanggal"
+   },
+   "learnMore": {
+      "message": "További információ"
+   },
+   "moreInformation": {
+      "message": "További információk"
+   },
+   "noVideosFound": {
+      "message": "Nincs letölthető videó"
+   },
+   "noVideosFoundDesc": {
+      "message": "Ennek az lehet az oka, hogy nincs videó az oldalon, vagy a videók felbontása vagy formátuma nem támogatott."
+   },
+   "queued": {
+      "message": "Várakozik"
+   },
+   "showInFinder": {
+      "message": "Megjelenítés a keresőben"
+   },
+   "showInFolder": {
+      "message": "Megjelenítés a mappában"
+   },
+   "tryAgain": {
+      "message": "Újra"
+   },
+   "ver": {
+      "message": "verzió"
+   }
+}

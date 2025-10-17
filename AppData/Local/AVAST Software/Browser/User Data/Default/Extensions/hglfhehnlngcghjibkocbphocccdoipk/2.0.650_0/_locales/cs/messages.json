@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Slučování dlaždic s cílem dosáhnout dlaždice s hodnotou 2 048"
+   },
+   "acre": {
+      "message": "Akr"
+   },
+   "addNewNote": {
+      "message": "Přidat novou poznámku"
+   },
+   "addTimezone": {
+      "message": "Přidat časové pásmo"
+   },
+   "addToPalette": {
+      "message": "Přidat na paletu"
+   },
+   "addWebsiteLink": {
+      "message": "Přidat odkaz na web"
+   },
+   "allItemsCleared": {
+      "message": "Všechny položky byly vymazány"
+   },
+   "alreadyAdded": {
+      "message": "Už bylo přidáno"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Plocha"
+   },
+   "arrowKeysInstruction": {
+      "message": "Klávesy se šipkami: Ovládání směru hada"
+   },
+   "autos": {
+      "message": "Auta"
+   },
+   "back": {
+      "message": "Zpět"
+   },
+   "base64DataPlaceholder": {
+      "message": "Tady se budou zobrazovat data s kódováním Base64..."
+   },
+   "base64EncodedData": {
+      "message": "Data s kódováním Base64:"
+   },
+   "baseCurrency": {
+      "message": "Základní měna"
+   },
+   "baseCurrencyChanged": {
+      "message": "Základní měna byla změněna na {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Klasická arkádová hra na rozbíjení cihel"
+   },
+   "breathingMode": {
+      "message": "Dýchání"
+   },
+   "browser2048": {
+      "message": "2048 pro prohlížeč"
+   },
+   "browserBrickBreaker": {
+      "message": "Brick Breaker v prohlížeči"
+   },
+   "browserFlappyBird": {
+      "message": "Flappy Bird pro prohlížeč"
+   },
+   "browserMinesweeper": {
+      "message": "Minesweeper pro prohlížeč"
+   },
+   "browserSnake": {
+      "message": "Snake v prohlížeči"
+   },
+   "browserSolitaire": {
+      "message": "Solitaire v prohlížeči"
+   },
+   "browserTetris": {
+      "message": "Tetris pro prohlížeč"
+   },
+   "browserWordle": {
+      "message": "Wordle pro prohlížeč"
+   },
+   "by": {
+      "message": "Autor:"
+   },
+   "bytes": {
+      "message": "Bajty"
+   },
+   "calculator": {
+      "message": "Kalkulačka"
+   },
+   "calculatorDescription": {
+      "message": "Jednoduchá kalkulačka se základními aritmetickými operacemi a paměťovými funkcemi"
+   },
+   "calculatorRootNotFound": {
+      "message": "Nepodařilo se najít prvek „root“ pro kalkulačku. Zkontrolujte, zda je v souboru calculator.html prvek s ID „root“."
+   },
+   "cancel": {
+      "message": "Zrušit"
+   },
+   "celsius": {
+      "message": "Stupně Celsia"
+   },
+   "centimeter": {
+      "message": "Centimetr"
+   },
+   "chat": {
+      "message": "Chat"
+   },
+   "clear": {
+      "message": "Vymazat"
+   },
+   "clearAllItems": {
+      "message": "Vymazat všechny položky"
+   },
+   "clearHistory": {
+      "message": "Vymazat historii"
+   },
+   "clearUnpinnedItems": {
+      "message": "Vymazat nepřipnuté položky"
+   },
+   "clickInstruction": {
+      "message": "Kliknutí: Vybrat a přesunout karty"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Křídly mávejte kliknutím nebo mezerníkem"
+   },
+   "clickStartToPlay": {
+      "message": "Hru spustíte kliknutím na SPUSTIT"
+   },
+   "clickToSelectFile": {
+      "message": "Kliknutím vyberte soubor"
+   },
+   "clipboardManager": {
+      "message": "Správce schránky"
+   },
+   "clipboardManagerDescription": {
+      "message": "Nástroj pro offline schránku, který místně ukládá naposledy zkopírované části textu"
+   },
+   "clipboardNote": {
+      "message": "Poznámka:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Správné fungování tohoto správce schránky vyžaduje oprávnění pro přístup do schránky."
+   },
+   "close": {
+      "message": "Zavřít"
+   },
+   "collapse": {
+      "message": "Sbalit"
+   },
+   "colorPicker": {
+      "message": "Výběr barev"
+   },
+   "colorPickerDescription": {
+      "message": "Výběr barev a vytváření palet"
+   },
+   "colorPickerTitle": {
+      "message": "Výběr barev a tvůrce palety"
+   },
+   "colorSchemes": {
+      "message": "Schémata barev"
+   },
+   "communication": {
+      "message": "Komunikace"
+   },
+   "confirmDelete": {
+      "message": "Potvrdit smazání"
+   },
+   "confirmDeleteMessage": {
+      "message": "Opravdu chcete položku schránky smazat?"
+   },
+   "congratulations": {
+      "message": "Gratulujeme!"
+   },
+   "conversionLoaded": {
+      "message": "Převod byl načten z historie"
+   },
+   "convert": {
+      "message": "Převést"
+   },
+   "copied": {
+      "message": "Zkopírováno!"
+   },
+   "copiedToClipboard": {
+      "message": "Zkopírováno do schránky!"
+   },
+   "copiedToClipboardValue": {
+      "message": "Položka {0} zkopírována do schránky!"
+   },
+   "copyBase64": {
+      "message": "Kopírovat Base64"
+   },
+   "copyDataOnly": {
+      "message": "Jen kopírovat data"
+   },
+   "copyHex": {
+      "message": "Kopírovat HEX"
+   },
+   "copyHsl": {
+      "message": "Kopírovat HSL"
+   },
+   "copyRgb": {
+      "message": "Kopírovat RGB"
+   },
+   "copyToClipboard": {
+      "message": "Kopírovat do schránky"
+   },
+   "copyToClipboardAction": {
+      "message": "Kopírovat do schránky"
+   },
+   "cup": {
+      "message": "Hrnek"
+   },
+   "currenciesFound": {
+      "message": "Nalezené měny"
+   },
+   "currentPalette": {
+      "message": "Aktuální paleta"
+   },
+   "currentTime": {
+      "message": "Aktuální čas"
+   },
+   "custom": {
+      "message": "Individuální:"
+   },
+   "customize": {
+      "message": "Přizpůsobit"
+   },
+   "customizeDescription": {
+      "message": "Přizpůsobte si prohlížeč – upravte si boční panel podle svých představ."
+   },
+   "day": {
+      "message": "Den"
+   },
+   "daysAgo": {
+      "message": "Před {0} d"
+   },
+   "deals": {
+      "message": "Nabídky"
+   },
+   "dealsDescription": {
+      "message": "Využijte dnešních nejlepších nabídek a ušetřete – nové nabídky zde najdete každý den."
+   },
+   "delete": {
+      "message": "Smazat"
+   },
+   "deleteItem": {
+      "message": "Smazat položku"
+   },
+   "deleteNote": {
+      "message": "Smazat poznámku"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Zjišťuje více než 50 měn a symbolů"
+   },
+   "disabled": {
+      "message": "Zakázáno"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Dvojité kliknutí: Přesunout kartu do základny"
+   },
+   "dragInstruction": {
+      "message": "Přetažení: Přesunout karty mezi sloupci"
+   },
+   "dstActive": {
+      "message": "Letní čas je zapnutý"
+   },
+   "edit": {
+      "message": "Upravit"
+   },
+   "enabled": {
+      "message": "Povoleno"
+   },
+   "energy": {
+      "message": "Energie"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/kliknutí: Spustit kouli"
+   },
+   "entertainment": {
+      "message": "Zábava"
+   },
+   "error": {
+      "message": "Chyba"
+   },
+   "errorLoadingNews": {
+      "message": "Chyba při načítání zpráv"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Výdech:"
+   },
+   "extShortDesc": {
+      "message": "Rozšíření bočního panelu prohlížeče"
+   },
+   "extTitle": {
+      "message": "Rozšíření bočního panelu"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Stupně Fahrenheita"
+   },
+   "failedToCopy": {
+      "message": "Nepodařilo se zkopírovat do schránky"
+   },
+   "failedToLoadNews": {
+      "message": "Zprávy se nepodařilo načíst"
+   },
+   "failedToLoadSettings": {
+      "message": "Nastavení se nepodařilo načíst"
+   },
+   "failedToReadClipboard": {
+      "message": "Schránku se nepodařilo přečíst. Zkontrolujte oprávnění."
+   },
+   "failedToResetStats": {
+      "message": "Statistiky se nepodařilo resetovat"
+   },
+   "failedToSaveSettings": {
+      "message": "Nastavení se nepodařilo uložit"
+   },
+   "failedToUpdateConverter": {
+      "message": "Nepodařilo se aktualizovat stav převodníku"
+   },
+   "fast": {
+      "message": "Rychlá"
+   },
+   "featured": {
+      "message": "Doporučené"
+   },
+   "features": {
+      "message": "Funkce"
+   },
+   "feetPerSecond": {
+      "message": "Stopy za sekundu"
+   },
+   "fileName": {
+      "message": "Název souboru:"
+   },
+   "fileSize": {
+      "message": "Velikost souboru:"
+   },
+   "fileSizeBase64": {
+      "message": "Velikost souboru a Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Převod textu a obrázků do formátu base64 a výpočet velikosti souborů"
+   },
+   "fileType": {
+      "message": "Typ souboru:"
+   },
+   "finalScore": {
+      "message": "Konečné skóre"
+   },
+   "finance": {
+      "message": "Finance"
+   },
+   "flappyBirdDescription": {
+      "message": "Navádění ptáčka úzkými mezerami mezi potrubím"
+   },
+   "fluidOunce": {
+      "message": "Tekutá unce"
+   },
+   "focusTimer": {
+      "message": "Časovač soustředění"
+   },
+   "focusTimerDescription": {
+      "message": "Časovač pomodoro, průvodce dýcháním a stopky na podporu produktivity a soustředění"
+   },
+   "foot": {
+      "message": "Stopa"
+   },
+   "freeShippingAmazon": {
+      "message": "+ doprava zdarma na Amazonu"
+   },
+   "from": {
+      "message": "Od"
+   },
+   "gallon": {
+      "message": "Galon (USA)"
+   },
+   "gameControls": {
+      "message": "Ovládání hry"
+   },
+   "gameOver": {
+      "message": "Hra skončila"
+   },
+   "gameOverExclamation": {
+      "message": "Hra skončila"
+   },
+   "gameOverExclamationMark": {
+      "message": "HRA SKONČILA"
+   },
+   "gameOverMessage": {
+      "message": "Hra skončila"
+   },
+   "gameOverStatus": {
+      "message": "Hra skončila"
+   },
+   "gameOverWordWas": {
+      "message": "Hra skončila Bylo to slovo "
+   },
+   "gamePaused": {
+      "message": "Hra pozastavena"
+   },
+   "gameReset": {
+      "message": "Hra resetována"
+   },
+   "gameStats": {
+      "message": "Statistika hry"
+   },
+   "games": {
+      "message": "Hry"
+   },
+   "gamesDescription": {
+      "message": "Potřebujete si odpočinout? Vyzkoušejte naše minihry, při kterých se na chvilku zrelaxujete."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gram"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Zdraví"
+   },
+   "hectare": {
+      "message": "Hektar"
+   },
+   "hex": {
+      "message": "HEXADECIMÁLNÍ"
+   },
+   "highScore": {
+      "message": "Vysoké skóre"
+   },
+   "highScoreLabel": {
+      "message": "Vysoké skóre: "
+   },
+   "history": {
+      "message": "Historie"
+   },
+   "historyCleared": {
+      "message": "Historie byla vymazána"
+   },
+   "hold": {
+      "message": "Podržet:"
+   },
+   "home": {
+      "message": "Domů"
+   },
+   "homeDescription": {
+      "message": "Chytřejší vyhledávání z bočního panelu – porovnávejte rychle výsledky hledání a prozkoumávejte snadno web."
+   },
+   "hour": {
+      "message": "Hodina"
+   },
+   "hoursAgo": {
+      "message": "Před {0} h"
+   },
+   "howToUse": {
+      "message": "Způsob použití"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Palec"
+   },
+   "info": {
+      "message": "Informace"
+   },
+   "inhale": {
+      "message": "Nádech:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Položka byla přidána do historie schránky"
+   },
+   "itemAlreadyExists": {
+      "message": "Položka už ve schránce je"
+   },
+   "itemDeleted": {
+      "message": "Položka byla smazána"
+   },
+   "itemPinUpdated": {
+      "message": "Stav připnutí položky byl aktualizován"
+   },
+   "itemsCount": {
+      "message": "Počet položek: {0}/{1}"
+   },
+   "justNow": {
+      "message": "Právě teď"
+   },
+   "kelvin": {
+      "message": "Stupně Kelvina"
+   },
+   "kilobytes": {
+      "message": "kB"
+   },
+   "kilogram": {
+      "message": "Kilogram"
+   },
+   "kilometer": {
+      "message": "Kilometr"
+   },
+   "kilometersPerHour": {
+      "message": "Kilometry za hodinu"
+   },
+   "knot": {
+      "message": "Uzel"
+   },
+   "lap": {
+      "message": "Kolo"
+   },
+   "lapNumber": {
+      "message": "Kolo {0}"
+   },
+   "lastActivity": {
+      "message": "Poslední aktivita"
+   },
+   "lastModified": {
+      "message": "Poslední změna:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Šipky vlevo/vpravo: Posunout pálku"
+   },
+   "length": {
+      "message": "Délka"
+   },
+   "level": {
+      "message": "Úroveň"
+   },
+   "levelComplete": {
+      "message": "Hotovo!"
+   },
+   "levelCompleteStatus": {
+      "message": "Úroveň dokončena!"
+   },
+   "levelReady": {
+      "message": "Připraveno!"
+   },
+   "lifestyle": {
+      "message": "Životní styl"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Nízké nároky a rychlost"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Litr"
+   },
+   "lives": {
+      "message": "Životy"
+   },
+   "loading": {
+      "message": "Načítání..."
+   },
+   "loadingNews": {
+      "message": "Načítání zpráv..."
+   },
+   "locationSeparator": {
+      "message": " – "
+   },
+   "loop": {
+      "message": "Časovač smyčky (soustředění → přestávka)"
+   },
+   "loopTimer": {
+      "message": "Časovač smyčky (soustředění → přestávka)"
+   },
+   "mainMenu": {
+      "message": "Hlavní nabídka"
+   },
+   "maxFileSize": {
+      "message": "Maximální velikost souboru: 10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Metr"
+   },
+   "metersPerSecond": {
+      "message": "Metry za sekundu"
+   },
+   "mile": {
+      "message": "Míle"
+   },
+   "milesPerHour": {
+      "message": "Míle za hodinu"
+   },
+   "milliliter": {
+      "message": "Mililitr"
+   },
+   "millimeter": {
+      "message": "Milimetr"
+   },
+   "minesweeperDescription": {
+      "message": "Klasická logická hra, ve které se vyhýbáte skrytým minám"
+   },
+   "minute": {
+      "message": "Minuta"
+   },
+   "minutes": {
+      "message": "min."
+   },
+   "minutesAgo": {
+      "message": "Před {0} m"
+   },
+   "month": {
+      "message": "Měsíc"
+   },
+   "moreDeals": {
+      "message": "Další nabídky"
+   },
+   "moreNews": {
+      "message": "Další zprávy"
+   },
+   "moves": {
+      "message": "Přesuny"
+   },
+   "music": {
+      "message": "Hudba"
+   },
+   "myWebsites": {
+      "message": "MOJE WEBY"
+   },
+   "never": {
+      "message": "Nikdy"
+   },
+   "newBestTime": {
+      "message": "NOVÝ NEJLEPŠÍ ČAS!"
+   },
+   "newNote": {
+      "message": "Nová poznámka"
+   },
+   "news": {
+      "message": "Zprávy"
+   },
+   "newsDescription": {
+      "message": "Mějte k dispozici nejnovější zprávy a trendy z celého světa."
+   },
+   "nextLevel": {
+      "message": "Další úroveň"
+   },
+   "noClipboardItems": {
+      "message": "Nebyly nalezeny žádné položky schránky."
+   },
+   "noMoveToUndo": {
+      "message": "Žádný tah k vrácení."
+   },
+   "noNotesFound": {
+      "message": "Žádné odpovídající poznámky"
+   },
+   "noNotesYet": {
+      "message": "Zatím žádné poznámky"
+   },
+   "noTimezonesFound": {
+      "message": "Nebyla nalezena žádná časová pásma pro"
+   },
+   "normal": {
+      "message": "Normální"
+   },
+   "notEnoughLetters": {
+      "message": "Málo písmen"
+   },
+   "notes": {
+      "message": "Poznámky"
+   },
+   "notesDescription": {
+      "message": "Zachyťte své myšlenky hned, když vás napadnou! Snadné zapisování nápadů a vytváření seznamů."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Vlevo"
+   },
+   "onTheRight": {
+      "message": "Vpravo"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Unce"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: Pozastavit/obnovit hru"
+   },
+   "paletteName": {
+      "message": "Název palety"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Vložit ze schránky"
+   },
+   "pause": {
+      "message": "Pozastavit"
+   },
+   "paused": {
+      "message": "POZASTAVENO"
+   },
+   "pausedStatus": {
+      "message": "POZASTAVENO"
+   },
+   "pinItem": {
+      "message": "Připnout položku"
+   },
+   "pint": {
+      "message": "Pinta"
+   },
+   "playAgain": {
+      "message": "Hrát znovu"
+   },
+   "playing": {
+      "message": "Hra běží"
+   },
+   "pound": {
+      "message": "Libra"
+   },
+   "powerUps": {
+      "message": "Power-upy"
+   },
+   "precision": {
+      "message": "Přesnost"
+   },
+   "pressSpaceToResume": {
+      "message": "Pokud chcete pokračovat, stiskněte mezerník nebo klikněte na Pokračovat"
+   },
+   "pressure": {
+      "message": "Tlak"
+   },
+   "preview": {
+      "message": "Náhled"
+   },
+   "published": {
+      "message": "Zveřejněno"
+   },
+   "quart": {
+      "message": "Kvart"
+   },
+   "ready": {
+      "message": "Můžete začít hrát"
+   },
+   "realtimeConversion": {
+      "message": "Převod v reálném čase při najetí myší"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Odebrat"
+   },
+   "removeTimezone": {
+      "message": "Odebrat"
+   },
+   "reset": {
+      "message": "Resetovat"
+   },
+   "resetGame": {
+      "message": "Resetovat hru"
+   },
+   "resetStatistics": {
+      "message": "Resetovat statistiky"
+   },
+   "restart": {
+      "message": "Restartovat"
+   },
+   "restartInstruction": {
+      "message": "Restartovat: Začít novou hru"
+   },
+   "resume": {
+      "message": "Pokračovat"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Uložit paletu"
+   },
+   "savedPalettes": {
+      "message": "Uložené palety"
+   },
+   "score": {
+      "message": "Skóre"
+   },
+   "search": {
+      "message": "Hledat"
+   },
+   "searchClipboardItems": {
+      "message": "Hledání položek schránky..."
+   },
+   "searchForCity": {
+      "message": "Najít město"
+   },
+   "searchForNote": {
+      "message": "Hledat"
+   },
+   "searchTimezone": {
+      "message": "Vyhledávání časového pásma..."
+   },
+   "second": {
+      "message": "Sekunda"
+   },
+   "send": {
+      "message": "Odeslat"
+   },
+   "settings": {
+      "message": "Nastavení"
+   },
+   "showTooltips": {
+      "message": "Zobrazit nápovědu k převodům"
+   },
+   "sidePanelPosition": {
+      "message": "POZICE BOČNÍHO PANELU"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Pomalá"
+   },
+   "smartConverterDescription": {
+      "message": "Automaticky zjišťuje hodnoty měn na webových stránkách a při najetí myší zobrazuje převody. Funguje na všech webech s informacemi o cenách."
+   },
+   "smartConverterDisabled": {
+      "message": "Chytrý převodník jednotek je zakázán"
+   },
+   "smartConverterEnabled": {
+      "message": "Chytrý převodník jednotek je povolen"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Chytrý převodník jednotek"
+   },
+   "snakeDescription": {
+      "message": "Klasická hra Snake s moderními prvky"
+   },
+   "social": {
+      "message": "Sociální sítě"
+   },
+   "solitaireDescription": {
+      "message": "Karetní hra Classic Klondike"
+   },
+   "soundCues": {
+      "message": "Zvukové signály"
+   },
+   "soundNotifications": {
+      "message": "Zvuková oznámení"
+   },
+   "spaceInstruction": {
+      "message": "Mezerník: Pozastavit/obnovit hru"
+   },
+   "speed": {
+      "message": "Rychlost"
+   },
+   "speedCategory": {
+      "message": "Rychlost"
+   },
+   "sponsored": {
+      "message": "Sponzorováno"
+   },
+   "sports": {
+      "message": "Sport"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Čtvereční centimetr"
+   },
+   "squareFoot": {
+      "message": "Čtvereční stopa"
+   },
+   "squareInch": {
+      "message": "Čtvereční palec"
+   },
+   "squareKilometer": {
+      "message": "Čtvereční kilometr"
+   },
+   "squareMeter": {
+      "message": "Čtvereční metr"
+   },
+   "standardTime": {
+      "message": "Standardní čas"
+   },
+   "start": {
+      "message": "Spustit"
+   },
+   "statistics": {
+      "message": "Statistiky"
+   },
+   "statisticsReset": {
+      "message": "Statistiky byly resetovány"
+   },
+   "step1": {
+      "message": "1. Chytrý převodník jednotek povolte přepínačem výše."
+   },
+   "step2": {
+      "message": "2. Navštivte libovolný web s hodnotami v měnách (např. nákupní stránky, zpravodajské články)."
+   },
+   "step3": {
+      "message": "3. Když najedete myší na zjištěné hodnoty měn, zobrazí se převod na základní měnu."
+   },
+   "step4": {
+      "message": "4. Hodnoty v měnách budou při zjištění zvýrazněny rámečkem s přerušovanou čarou."
+   },
+   "stone": {
+      "message": "Kámen"
+   },
+   "stopwatchMode": {
+      "message": "Stopky"
+   },
+   "supportsFormats": {
+      "message": "Podporuje více formátů čísel"
+   },
+   "swap": {
+      "message": "Zaměnit"
+   },
+   "switchUnits": {
+      "message": "Přepnout jednotky"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Teplota"
+   },
+   "testConversionTriggered": {
+      "message": "Testovací převod je spuštěn – otevřete libovolnou webovou stránku s hodnotami v měnách."
+   },
+   "testConverter": {
+      "message": "Test převodníku"
+   },
+   "tetrisDescription": {
+      "message": "Klasická logická hra se skládáním bloků"
+   },
+   "time": {
+      "message": "Čas"
+   },
+   "timeDuration": {
+      "message": "Čas"
+   },
+   "timerRootNotFound": {
+      "message": "Nepodařilo se najít prvek „root“ pro časovač. Zkontrolujte, zda je v souboru timer.html prvek s ID „root“."
+   },
+   "to": {
+      "message": "Do"
+   },
+   "toggleMode": {
+      "message": "Přepnout tmavý/světlý režim"
+   },
+   "ton": {
+      "message": "Tuna"
+   },
+   "tooltipsDisabled": {
+      "message": "Nápověda je zakázána"
+   },
+   "tooltipsEnabled": {
+      "message": "Nápověda je povolena"
+   },
+   "topNews": {
+      "message": "Hlavní zprávy"
+   },
+   "totalConversions": {
+      "message": "Celkový počet převodů"
+   },
+   "travel": {
+      "message": "Cestování"
+   },
+   "typeMessage": {
+      "message": "Napište zprávu..."
+   },
+   "undo": {
+      "message": "Zpět"
+   },
+   "undoDisabled": {
+      "message": "Funkce Zpět je zakázaná."
+   },
+   "undoInstruction": {
+      "message": "Zpět: Vrátit poslední tah"
+   },
+   "unitConverter": {
+      "message": "Převodník jednotek"
+   },
+   "unitConverterDescription": {
+      "message": "Univerzální převodník jednotek optimalizovaný pro kompaktní svislé uspořádání a použití offline"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Nepodařilo se najít prvek „root“ pro převodník jednotek. Zkontrolujte, zda je v souboru unit-converter.html prvek s ID „root“."
+   },
+   "unknown": {
+      "message": "Neznámý"
+   },
+   "unpinItem": {
+      "message": "Odepnout položku"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Nepřipnuté položky byly vymazány"
+   },
+   "useAsPalette": {
+      "message": "Použít jako paletu"
+   },
+   "useClipboardPaste": {
+      "message": "Pomocí možnosti „Vložit ze schránky“ přidáte položky do historie."
+   },
+   "utcOffset": {
+      "message": "Posun pásma UTC"
+   },
+   "utilities": {
+      "message": "Optimalizační nástroje"
+   },
+   "utilitiesDescription": {
+      "message": "Získejte rychlý přístup k praktickým nástrojům, které vám zjednoduší úkoly a zvýší produktivitu."
+   },
+   "utility": {
+      "message": "Nástroj"
+   },
+   "video": {
+      "message": "Video"
+   },
+   "volume": {
+      "message": "Hlasitost"
+   },
+   "wallCollision": {
+      "message": "Náraz do zdi"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Alternativní ovládací prvky"
+   },
+   "weather": {
+      "message": "Počasí"
+   },
+   "week": {
+      "message": "Týden"
+   },
+   "weight": {
+      "message": "Hmotnost"
+   },
+   "welcomeToChat": {
+      "message": "Vítejte na chatu!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Uhodněte na 6 pokusů slovo na 5 písmen"
+   },
+   "worksOnAllSites": {
+      "message": "Funguje na všech webech"
+   },
+   "worldClock": {
+      "message": "Světové hodiny"
+   },
+   "worldClockDescription": {
+      "message": "Zobrazení časů v různých časových pásmech"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Yard"
+   },
+   "year": {
+      "message": "Rok"
+   },
+   "youWin": {
+      "message": "VYHRÁLI JSTE!"
+   },
+   "youWon": {
+      "message": "Vyhráli jste!"
+   },
+   "youWonHeart": {
+      "message": "Vyhráli jste! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "ادمج المربعات للوصول إلى المربع 2048"
+   },
+   "acre": {
+      "message": "فدان"
+   },
+   "addNewNote": {
+      "message": "إضافة ملاحظة جديدة"
+   },
+   "addTimezone": {
+      "message": "إضافة منطقة زمنية"
+   },
+   "addToPalette": {
+      "message": "إضافة إلى اللوحة"
+   },
+   "addWebsiteLink": {
+      "message": "إضافة رابط لموقع ويب"
+   },
+   "allItemsCleared": {
+      "message": "جميع العناصر الممسوحة"
+   },
+   "alreadyAdded": {
+      "message": "تمت الإضافة بالفعل"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "المنطقة"
+   },
+   "arrowKeysInstruction": {
+      "message": "مفاتيح السهم: التحكُّم في اتجاه الثعبان"
+   },
+   "autos": {
+      "message": "تلقائي"
+   },
+   "back": {
+      "message": "عودة"
+   },
+   "base64DataPlaceholder": {
+      "message": "ستظهر البيانات المشفرة بتنسيق Base64 هنا..."
+   },
+   "base64EncodedData": {
+      "message": "بيانات مشفرة بتنسيق Base64:"
+   },
+   "baseCurrency": {
+      "message": "العملة الأساسية"
+   },
+   "baseCurrencyChanged": {
+      "message": "تم تغيير العملة الأساسية إلى {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "لعبة آركيد كلاسيكية لكسر الطوب"
+   },
+   "breathingMode": {
+      "message": "التنفس"
+   },
+   "browser2048": {
+      "message": "لعبة 2048 في المتصفح"
+   },
+   "browserBrickBreaker": {
+      "message": "لعبة كاسر الطوب في المتصفح"
+   },
+   "browserFlappyBird": {
+      "message": "لعبة فلابي بيرد في المتصفح"
+   },
+   "browserMinesweeper": {
+      "message": "لعبة كاسحة الألغام في المتصفح"
+   },
+   "browserSnake": {
+      "message": "لعبة الثعبان في المتصفح"
+   },
+   "browserSolitaire": {
+      "message": "لعبة سوليتير في المتصفح"
+   },
+   "browserTetris": {
+      "message": "لعبة تتيريس في المتصفح"
+   },
+   "browserWordle": {
+      "message": "لعبة ووردل في المتصفح"
+   },
+   "by": {
+      "message": "بواسطة"
+   },
+   "bytes": {
+      "message": "بايت"
+   },
+   "calculator": {
+      "message": "آلة حاسبة"
+   },
+   "calculatorDescription": {
+      "message": "آلة حاسبة بسيطة تحتوي على العمليات الحسابية الأساسية ووظائف الذاكرة."
+   },
+   "calculatorRootNotFound": {
+      "message": "فشل في العثور على العنصر الجذر للآلة الحاسبة. تأكد من وجود عنصر يحمل المعرِّف'جذر' في ملف calculator.html."
+   },
+   "cancel": {
+      "message": "إلغاء"
+   },
+   "celsius": {
+      "message": "مئوية"
+   },
+   "centimeter": {
+      "message": "سنتيمتر"
+   },
+   "chat": {
+      "message": "محادثة"
+   },
+   "clear": {
+      "message": "مسح"
+   },
+   "clearAllItems": {
+      "message": "مسح جميع العناصر"
+   },
+   "clearHistory": {
+      "message": "مسح السجل"
+   },
+   "clearUnpinnedItems": {
+      "message": "مسح العناصر غير المثبّتة"
+   },
+   "clickInstruction": {
+      "message": "النقر: تحديد البطاقات وتحريكها"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "انقر أو اضغط على مفتاح المسافة للتنقُّل بسرعة"
+   },
+   "clickStartToPlay": {
+      "message": "انقر على بدء للعب"
+   },
+   "clickToSelectFile": {
+      "message": "انقر لتحديد ملف"
+   },
+   "clipboardManager": {
+      "message": "مدير الحافظة"
+   },
+   "clipboardManagerDescription": {
+      "message": "أداة حافظة غير متصلة بالإنترنت تخزِّن مقتطفات النصوص المنسوخة مؤخرًا على الجهاز"
+   },
+   "clipboardNote": {
+      "message": "ملاحظة:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "يتطلب مدير الحافظة هذا أذونات الوصول إلى الحافظة ليعمل بشكل صحيح."
+   },
+   "close": {
+      "message": "إغلاق"
+   },
+   "collapse": {
+      "message": "طي"
+   },
+   "colorPicker": {
+      "message": "منتقي الألوان"
+   },
+   "colorPickerDescription": {
+      "message": "يتيح اختيار الألوان وإنشاء لوحات الألوان"
+   },
+   "colorPickerTitle": {
+      "message": "منتقي الألوان ومنشئ لوحات الألوان"
+   },
+   "colorSchemes": {
+      "message": "مخططات الألوان"
+   },
+   "communication": {
+      "message": "التواصل"
+   },
+   "confirmDelete": {
+      "message": "تأكيد الحذف"
+   },
+   "confirmDeleteMessage": {
+      "message": "هل أنت متأكد أنك تريد حذف عنصر الحافظة هذا؟"
+   },
+   "congratulations": {
+      "message": "تهانينا!"
+   },
+   "conversionLoaded": {
+      "message": "تم تحميل التحويل من السجل"
+   },
+   "convert": {
+      "message": "تحويل"
+   },
+   "copied": {
+      "message": "‏تم النسخ!"
+   },
+   "copiedToClipboard": {
+      "message": "تم النسخ إلى الحافظة!"
+   },
+   "copiedToClipboardValue": {
+      "message": "تم نسخ {0} إلى الحافظة!"
+   },
+   "copyBase64": {
+      "message": "نسخ Base64"
+   },
+   "copyDataOnly": {
+      "message": "نسخ البيانات فقط"
+   },
+   "copyHex": {
+      "message": "نسخ HEX"
+   },
+   "copyHsl": {
+      "message": "نسخ HSL"
+   },
+   "copyRgb": {
+      "message": "نسخ RGB"
+   },
+   "copyToClipboard": {
+      "message": "نسخ إلى الحافظة"
+   },
+   "copyToClipboardAction": {
+      "message": "نسخ إلى الحافظة"
+   },
+   "cup": {
+      "message": "كوب"
+   },
+   "currenciesFound": {
+      "message": "العملات الموجودة"
+   },
+   "currentPalette": {
+      "message": "اللوحة الحالية"
+   },
+   "currentTime": {
+      "message": "الوقت الحالي"
+   },
+   "custom": {
+      "message": "مخصَّص:"
+   },
+   "customize": {
+      "message": "تخصيص"
+   },
+   "customizeDescription": {
+      "message": "اجعل متصفحة يعبر عنك — خصِّص اللوحة الجانبية بما يتناسب مع أسلوبك."
+   },
+   "day": {
+      "message": "يوم"
+   },
+   "daysAgo": {
+      "message": "منذ {0} يوم"
+   },
+   "deals": {
+      "message": "العروض"
+   },
+   "dealsDescription": {
+      "message": "اغتنم أفضل عروض اليوم ووفِّر الكثير — اكتشف عروضًا جديدة كل يوم."
+   },
+   "delete": {
+      "message": "حذف"
+   },
+   "deleteItem": {
+      "message": "حذف عنصر"
+   },
+   "deleteNote": {
+      "message": "حذف ملاحظة"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "يكتشف أكثر من 50 عملة ورمزًا"
+   },
+   "disabled": {
+      "message": "تعطيل"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "النقر المزدوج: تحريك البطاقة تلقائيًا إلى اللوحة الأساسية"
+   },
+   "dragInstruction": {
+      "message": "السحب: تحريك البطاقات بين الأعمدة"
+   },
+   "dstActive": {
+      "message": "التوقيت الصيفي نشط"
+   },
+   "edit": {
+      "message": "تحرير"
+   },
+   "enabled": {
+      "message": "ممكنة"
+   },
+   "energy": {
+      "message": "الطاقة"
+   },
+   "enterClickInstruction": {
+      "message": "الإدخال/النقر: إطلاق الكرة"
+   },
+   "entertainment": {
+      "message": "الترفية"
+   },
+   "error": {
+      "message": "خطأ"
+   },
+   "errorLoadingNews": {
+      "message": "خطأ في تحميل الأخبار"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "الزفير:"
+   },
+   "extShortDesc": {
+      "message": "ملحق اللوحة الجانبية للمتصفح"
+   },
+   "extTitle": {
+      "message": "ملحق اللوحة الجانبية"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "فهرنهايت"
+   },
+   "failedToCopy": {
+      "message": "فشل النسخ إلى الحافظة"
+   },
+   "failedToLoadNews": {
+      "message": "فشل تحميل الأخبار"
+   },
+   "failedToLoadSettings": {
+      "message": "فشل تحميل الإعدادات"
+   },
+   "failedToReadClipboard": {
+      "message": "فشل في قراءة الحافظة. يُرجى التحقق من الأذونات."
+   },
+   "failedToResetStats": {
+      "message": "فشل إعادة تعيين الإحصائيات"
+   },
+   "failedToSaveSettings": {
+      "message": "فشل حفظ الإعدادات"
+   },
+   "failedToUpdateConverter": {
+      "message": "فشل تحديث حالة المحوِّل"
+   },
+   "fast": {
+      "message": "سريع"
+   },
+   "featured": {
+      "message": "مميز"
+   },
+   "features": {
+      "message": "الميزات"
+   },
+   "feetPerSecond": {
+      "message": "قدم/ثانية"
+   },
+   "fileName": {
+      "message": "اسم الملف:"
+   },
+   "fileSize": {
+      "message": "حجم الملف:"
+   },
+   "fileSizeBase64": {
+      "message": "حجم الملف وBase64"
+   },
+   "fileSizeBase64Description": {
+      "message": "يتيح تحويل النصوص والصور إلى base64 وحساب أحجام الملفات"
+   },
+   "fileType": {
+      "message": "نوع الملف:"
+   },
+   "finalScore": {
+      "message": "الدرجة النهائية"
+   },
+   "finance": {
+      "message": "التمويل"
+   },
+   "flappyBirdDescription": {
+      "message": "وجّه الطائر عبر فتحات ضيّقة بين الأنابيب"
+   },
+   "fluidOunce": {
+      "message": "أونصة سائلة"
+   },
+   "focusTimer": {
+      "message": "مؤقّت التركيز"
+   },
+   "focusTimerDescription": {
+      "message": "مؤقّت بومودورو، ودليل تمارين التنفس، وأدوات ساعة التوقيف لتعزيز الإنتاجية واليقظة الذهنية"
+   },
+   "foot": {
+      "message": "قدم"
+   },
+   "freeShippingAmazon": {
+      "message": "+ شحن مجاني على Amazon"
+   },
+   "from": {
+      "message": "من"
+   },
+   "gallon": {
+      "message": "جالون (أمريكي)"
+   },
+   "gameControls": {
+      "message": "عناصر التحكم في اللعبة"
+   },
+   "gameOver": {
+      "message": "انتهت اللعبة"
+   },
+   "gameOverExclamation": {
+      "message": "انتهت اللعبة!"
+   },
+   "gameOverExclamationMark": {
+      "message": "انتهت اللعبة"
+   },
+   "gameOverMessage": {
+      "message": "انتهت اللعبة"
+   },
+   "gameOverStatus": {
+      "message": "انتهت اللعبة"
+   },
+   "gameOverWordWas": {
+      "message": "انتهت اللعبة! كانت الكلمة "
+   },
+   "gamePaused": {
+      "message": "تم إيقاف اللعبة مؤقتًا"
+   },
+   "gameReset": {
+      "message": "إعادة ضبط اللعبة"
+   },
+   "gameStats": {
+      "message": "إحصائيات اللعبة"
+   },
+   "games": {
+      "message": "الألعاب"
+   },
+   "gamesDescription": {
+      "message": "هل تحتاج إلى استراحة؟ جرِّب ألعابنا المصغَّرة للاستمتاع بقسط من الاسترخاء السريع."
+   },
+   "gigabytes": {
+      "message": "غيغابايت"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "جرام"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "الصحة"
+   },
+   "hectare": {
+      "message": "هكتار"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "درجة عالية"
+   },
+   "highScoreLabel": {
+      "message": "درجة عالية: "
+   },
+   "history": {
+      "message": "تاريخ التصفح"
+   },
+   "historyCleared": {
+      "message": "تم مسح السجل"
+   },
+   "hold": {
+      "message": "الإمساك:"
+   },
+   "home": {
+      "message": "المنزل"
+   },
+   "homeDescription": {
+      "message": "ابحث بذكاء من اللوحة الجانبية — قارن نتائج البحث بسرعة وتصفّح الويب بسهولة."
+   },
+   "hour": {
+      "message": "ساعة"
+   },
+   "hoursAgo": {
+      "message": "منذ {0} ساعة"
+   },
+   "howToUse": {
+      "message": "طريقة الاستخدام"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "بوصة"
+   },
+   "info": {
+      "message": "معلومات"
+   },
+   "inhale": {
+      "message": "استنشاق:"
+   },
+   "itemAddedToClipboard": {
+      "message": "تمت إضافة العنصر إلى سجل الحافظة"
+   },
+   "itemAlreadyExists": {
+      "message": "العنصر موجود بالفعل في الحافظة"
+   },
+   "itemDeleted": {
+      "message": "تم حذف العنصر"
+   },
+   "itemPinUpdated": {
+      "message": "تم تحديث حالة تثبيت العنصر"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} عناصر"
+   },
+   "justNow": {
+      "message": "الآن"
+   },
+   "kelvin": {
+      "message": "كلفن"
+   },
+   "kilobytes": {
+      "message": "كيلوبايت"
+   },
+   "kilogram": {
+      "message": "كيلوجرام"
+   },
+   "kilometer": {
+      "message": "كيلومتر"
+   },
+   "kilometersPerHour": {
+      "message": "كيلومتر/ساعة"
+   },
+   "knot": {
+      "message": "عقدة"
+   },
+   "lap": {
+      "message": "لفة"
+   },
+   "lapNumber": {
+      "message": "لفة {0}"
+   },
+   "lastActivity": {
+      "message": "آخر نشاط"
+   },
+   "lastModified": {
+      "message": "تاريخ آخر تعديل:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "السهمان الأيسر/الأيمن: تحريك المضرب"
+   },
+   "length": {
+      "message": "الطول"
+   },
+   "level": {
+      "message": "المستوى"
+   },
+   "levelComplete": {
+      "message": "مكتمل!"
+   },
+   "levelCompleteStatus": {
+      "message": "تم إكمال المستوى!"
+   },
+   "levelReady": {
+      "message": "جاهز!"
+   },
+   "lifestyle": {
+      "message": "أسلوب الحياة"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "خفيف الوزن وسريع"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "لتر"
+   },
+   "lives": {
+      "message": "المحاولات"
+   },
+   "loading": {
+      "message": "جارِ التحميل..."
+   },
+   "loadingNews": {
+      "message": "جارِ تحميل الأخبار..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "ؤقّت التكرار (تركيز → استراحة)"
+   },
+   "loopTimer": {
+      "message": "ؤقّت التكرار (تركيز → استراحة)"
+   },
+   "mainMenu": {
+      "message": "القائمة الرئيسية"
+   },
+   "maxFileSize": {
+      "message": "الحد الأقصى لحجم الملف: 10 ميجابايت"
+   },
+   "megabytes": {
+      "message": "ميجابايت"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "متر"
+   },
+   "metersPerSecond": {
+      "message": "متر/ثانية"
+   },
+   "mile": {
+      "message": "ميل"
+   },
+   "milesPerHour": {
+      "message": "ميل/ساعة"
+   },
+   "milliliter": {
+      "message": "ملليلتر"
+   },
+   "millimeter": {
+      "message": "مليمتر"
+   },
+   "minesweeperDescription": {
+      "message": "لعبة الألغاز الكلاسيكية التي تتجنب فيها الألغام المخفية"
+   },
+   "minute": {
+      "message": "دقيقة"
+   },
+   "minutes": {
+      "message": "دقائق"
+   },
+   "minutesAgo": {
+      "message": "منذ {0} دقيقة"
+   },
+   "month": {
+      "message": "شهر"
+   },
+   "moreDeals": {
+      "message": "المزيد من العروض"
+   },
+   "moreNews": {
+      "message": "المزيد من الأخبار"
+   },
+   "moves": {
+      "message": "الحركات"
+   },
+   "music": {
+      "message": "الموسيقى"
+   },
+   "myWebsites": {
+      "message": "مواقع الويب الخاصة بي"
+   },
+   "never": {
+      "message": "أبداً"
+   },
+   "newBestTime": {
+      "message": "أفضل وقت جديد!"
+   },
+   "newNote": {
+      "message": "ملاحظة جديدة"
+   },
+   "news": {
+      "message": "الأخبار"
+   },
+   "newsDescription": {
+      "message": "احصل على آخر الأخبار والقصص الرائجة من جميع أنحاء العالم."
+   },
+   "nextLevel": {
+      "message": "المستوى التالي"
+   },
+   "noClipboardItems": {
+      "message": "لم يتم العثور على أي عناصر في الحافظة."
+   },
+   "noMoveToUndo": {
+      "message": "لا حركة للتراجع."
+   },
+   "noNotesFound": {
+      "message": "لم يتم العثور على ملاحظات مطابقة"
+   },
+   "noNotesYet": {
+      "message": "لا ملاحظات بعد"
+   },
+   "noTimezonesFound": {
+      "message": "لم يتم العثور على مناطق زمنية لـ"
+   },
+   "normal": {
+      "message": "طبيعية"
+   },
+   "notEnoughLetters": {
+      "message": "لا يوجد عدد كاف من الحروف"
+   },
+   "notes": {
+      "message": "ملاحظات"
+   },
+   "notesDescription": {
+      "message": "سجّل أفكارك فورًا! دوِّن أفكارك وأنشئ القوائم بكل سهولة."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "يسارًا"
+   },
+   "onTheRight": {
+      "message": "يمينًا"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "أونصة"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: إيقاف/استئناف اللعبة"
+   },
+   "paletteName": {
+      "message": "اسم اللوحة"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 لصق من الحافظة"
+   },
+   "pause": {
+      "message": "إيقاف مؤقت"
+   },
+   "paused": {
+      "message": "تم الإيقاف مؤقتًا"
+   },
+   "pausedStatus": {
+      "message": "تم الإيقاف مؤقتًا"
+   },
+   "pinItem": {
+      "message": "تثبيت عنصر"
+   },
+   "pint": {
+      "message": "باينت"
+   },
+   "playAgain": {
+      "message": "اللعب مرة أخرى"
+   },
+   "playing": {
+      "message": "اللعب"
+   },
+   "pound": {
+      "message": "باوند"
+   },
+   "powerUps": {
+      "message": "التعزيزات"
+   },
+   "precision": {
+      "message": "الدقة"
+   },
+   "pressSpaceToResume": {
+      "message": "اضغط على مفتاح المسافة أو انقر على الاستئناف للاستئناف"
+   },
+   "pressure": {
+      "message": "الضغط"
+   },
+   "preview": {
+      "message": "معاينة"
+   },
+   "published": {
+      "message": "تم النشر"
+   },
+   "quart": {
+      "message": "كوارت"
+   },
+   "ready": {
+      "message": "جاهز للعب"
+   },
+   "realtimeConversion": {
+      "message": "التحويل في الوقت الحقيقي عند التمرير"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "إزالة"
+   },
+   "removeTimezone": {
+      "message": "إزالة"
+   },
+   "reset": {
+      "message": "إعادة تعيين"
+   },
+   "resetGame": {
+      "message": "إعادة تعيين اللعبة"
+   },
+   "resetStatistics": {
+      "message": "إعادة تعيين الإحصائيات"
+   },
+   "restart": {
+      "message": "إعادة التشغيل"
+   },
+   "restartInstruction": {
+      "message": "إعادة التشغيل: بدء لعبة جديدة"
+   },
+   "resume": {
+      "message": "استئناف"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "حفظ اللوحة"
+   },
+   "savedPalettes": {
+      "message": "الألواح المحفوظة"
+   },
+   "score": {
+      "message": "الدرجة"
+   },
+   "search": {
+      "message": "بحث"
+   },
+   "searchClipboardItems": {
+      "message": "ابحث في عناصر الحافظة..."
+   },
+   "searchForCity": {
+      "message": "البحث عن مدينة"
+   },
+   "searchForNote": {
+      "message": "بحث"
+   },
+   "searchTimezone": {
+      "message": "البحث عن منطقة زمنية..."
+   },
+   "second": {
+      "message": "ثانية"
+   },
+   "send": {
+      "message": "إرسال"
+   },
+   "settings": {
+      "message": "الإعدادات"
+   },
+   "showTooltips": {
+      "message": "إظهار تلميحات التحويل"
+   },
+   "sidePanelPosition": {
+      "message": "موضع اللوحة الجانبية"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "بطيء"
+   },
+   "smartConverterDescription": {
+      "message": "يكتشف تلقائيًا قيم العملات على صفحات الويب ويعرض التحويلات عند التمرير فوقها. يعمل على أي موقع ويب يحتوي على معلومات الأسعار."
+   },
+   "smartConverterDisabled": {
+      "message": "تم تعطيل محوِّل الوحدات الذكي"
+   },
+   "smartConverterEnabled": {
+      "message": "تم تمكين محوِّل الوحدات الذكي"
+   },
+   "smartUnitConverter": {
+      "message": "💱 محوِّل الوحدات الذكي"
+   },
+   "snakeDescription": {
+      "message": "لعبة الثعبان الكلاسيكية مع ميزات عصرية"
+   },
+   "social": {
+      "message": "اجتماعي"
+   },
+   "solitaireDescription": {
+      "message": "لعبة الورق كلاسيك كلونديك"
+   },
+   "soundCues": {
+      "message": "الإشارات الصوتية"
+   },
+   "soundNotifications": {
+      "message": "الإشعارات الصوتية"
+   },
+   "spaceInstruction": {
+      "message": "المسافة: إيقاف/استئناف اللعبة"
+   },
+   "speed": {
+      "message": "السرعة"
+   },
+   "speedCategory": {
+      "message": "السرعة"
+   },
+   "sponsored": {
+      "message": "مدعوم"
+   },
+   "sports": {
+      "message": "الألعاب الرياضية"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "سنتيمتر مربع"
+   },
+   "squareFoot": {
+      "message": "قدم مربع"
+   },
+   "squareInch": {
+      "message": "بوصة مربعة"
+   },
+   "squareKilometer": {
+      "message": "كيلومتر مربع"
+   },
+   "squareMeter": {
+      "message": "متر مربع"
+   },
+   "standardTime": {
+      "message": "الوقت القياسي"
+   },
+   "start": {
+      "message": "بدء"
+   },
+   "statistics": {
+      "message": "إحصائيات"
+   },
+   "statisticsReset": {
+      "message": "إعادة تعيين الإحصائيات"
+   },
+   "step1": {
+      "message": "1. مكِّن محوِّل الوحدات الذكي باستخدام التبديل أعلاه"
+   },
+   "step2": {
+      "message": "2. قم بزيارة أي موقع ويب يحتوي على قيم العملات (على سبيل المثال، مواقع التسوق والمقالات الإخبارية)"
+   },
+   "step3": {
+      "message": "3. مرِّر مؤشر الماوس فوق قيم العملات المكتشفة لرؤية التحويلات إلى العملة الأساسية لديك"
+   },
+   "step4": {
+      "message": "4. سيتم إبراز قيم العملة بحدود متقطعة عند اكتشافها"
+   },
+   "stone": {
+      "message": "ستون"
+   },
+   "stopwatchMode": {
+      "message": "ساعة توقيت"
+   },
+   "supportsFormats": {
+      "message": "يدعم تنسيقات الأرقام المتعددة"
+   },
+   "swap": {
+      "message": "تبديل"
+   },
+   "switchUnits": {
+      "message": "تبديل الوحدات"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "درجة الحرارة"
+   },
+   "testConversionTriggered": {
+      "message": "تم تشغيل اختبار التحويل - تحقَّق من أي صفحة ويب تحتوي على قيم العملة!"
+   },
+   "testConverter": {
+      "message": "محوِّل الاختبار"
+   },
+   "tetrisDescription": {
+      "message": "لعبة الألغاز الكلاسيكية لتكديس الكتل"
+   },
+   "time": {
+      "message": "الوقت"
+   },
+   "timeDuration": {
+      "message": "الوقت"
+   },
+   "timerRootNotFound": {
+      "message": "فشل في العثور على العنصر الجذر للمؤقت. تأكد من وجود عنصر يحمل المعرِّف 'جذر' في ملف timer.html."
+   },
+   "to": {
+      "message": "إلى"
+   },
+   "toggleMode": {
+      "message": "تبديل الوضع الداكن/الفاتح"
+   },
+   "ton": {
+      "message": "طن"
+   },
+   "tooltipsDisabled": {
+      "message": "تم تعطيل تلميحات الأدوات"
+   },
+   "tooltipsEnabled": {
+      "message": "تم تمكين تلميحات الأدوات"
+   },
+   "topNews": {
+      "message": "أهم الأخبار"
+   },
+   "totalConversions": {
+      "message": "إجمالي التحويلات"
+   },
+   "travel": {
+      "message": "السفر"
+   },
+   "typeMessage": {
+      "message": "كتابة رسالة..."
+   },
+   "undo": {
+      "message": "تراجع"
+   },
+   "undoDisabled": {
+      "message": "تم تعطيل التراجع."
+   },
+   "undoInstruction": {
+      "message": "التراجع: التراجع عن الحركة الأخيرة"
+   },
+   "unitConverter": {
+      "message": "محوِّل الوحدات"
+   },
+   "unitConverterDescription": {
+      "message": "محوِّل وحدات شامل مصمَّم لتنسيق عمودي مدمج ومناسب للاستخدام دون اتصال بالإنترنت"
+   },
+   "unitConverterRootNotFound": {
+      "message": "فشل في العثور على العنصر الجذر لمحوِّل الوحدات. تأكد من وجود عنصر يحمل المعرِّف 'جذر' في unit-converter.html."
+   },
+   "unknown": {
+      "message": "غير معروف"
+   },
+   "unpinItem": {
+      "message": "إلغاء تثبيت عنصر"
+   },
+   "unpinnedItemsCleared": {
+      "message": "تم مسح العناصر غير المثبّتة"
+   },
+   "useAsPalette": {
+      "message": "استخدام كلوحة ألوان"
+   },
+   "useClipboardPaste": {
+      "message": "استخدم \"لصق من الحافظة\" لإضافة عناصر إلى سجلك."
+   },
+   "utcOffset": {
+      "message": "فرق التوقيت عن التوقيت العالمي المنسق (UTC)"
+   },
+   "utilities": {
+      "message": "الأدوات المساعدة"
+   },
+   "utilitiesDescription": {
+      "message": "احصل على وصول سريع إلى أدوات عملية تُبسّط مهامك وتعزِّز إنتاجيتك."
+   },
+   "utility": {
+      "message": "أداة مساعدة"
+   },
+   "video": {
+      "message": "فيديو"
+   },
+   "volume": {
+      "message": "الحجم"
+   },
+   "wallCollision": {
+      "message": "الاصطدام بالجدار"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: عناصر التحكم البديلة"
+   },
+   "weather": {
+      "message": "حالة الطقس"
+   },
+   "week": {
+      "message": "أسبوع"
+   },
+   "weight": {
+      "message": "الوزن"
+   },
+   "welcomeToChat": {
+      "message": "مرحباً بك في المحادثة!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "يمكنك تخمين كلمة مكونة من 5 أحرف في 6 محاولات"
+   },
+   "worksOnAllSites": {
+      "message": "يعمل على جميع مواقع الويب"
+   },
+   "worldClock": {
+      "message": "ساعة عالمية"
+   },
+   "worldClockDescription": {
+      "message": "تعرض التوقيتات في مناطق زمنية مختلفة"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "ياردة"
+   },
+   "year": {
+      "message": "سنة"
+   },
+   "youWin": {
+      "message": "فزت!"
+   },
+   "youWon": {
+      "message": "فزت!"
+   },
+   "youWonHeart": {
+      "message": "فزت! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

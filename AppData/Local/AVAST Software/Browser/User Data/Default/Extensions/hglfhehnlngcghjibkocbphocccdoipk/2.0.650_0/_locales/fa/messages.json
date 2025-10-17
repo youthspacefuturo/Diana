@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "برای رسیدن به کاشی 2048، کاشی‌ها را ادغام کنید"
+   },
+   "acre": {
+      "message": "جریب"
+   },
+   "addNewNote": {
+      "message": "افزودن یادداشت جدید"
+   },
+   "addTimezone": {
+      "message": "افزودن منطقه زمانی"
+   },
+   "addToPalette": {
+      "message": "افزودن به پالت"
+   },
+   "addWebsiteLink": {
+      "message": "افزودن پیوند وبگاه"
+   },
+   "allItemsCleared": {
+      "message": "همه موارد پاک شد"
+   },
+   "alreadyAdded": {
+      "message": "قبلا افزوده شده"
+   },
+   "amazonMusic": {
+      "message": "موسیقی Amazon"
+   },
+   "appleMusic": {
+      "message": "موسیقی Apple"
+   },
+   "area": {
+      "message": "مساحت"
+   },
+   "arrowKeysInstruction": {
+      "message": "کلیدهای پیکان: جهت مار را کنترل کنید"
+   },
+   "autos": {
+      "message": "خودروها"
+   },
+   "back": {
+      "message": "برگشت"
+   },
+   "base64DataPlaceholder": {
+      "message": "داده‌های کدگذاری شده با Base64 در اینجا ظاهر می‌شوند..."
+   },
+   "base64EncodedData": {
+      "message": "داده‌های کدگذاری با Base64"
+   },
+   "baseCurrency": {
+      "message": "ارز پایه"
+   },
+   "baseCurrencyChanged": {
+      "message": "ارز پایه به {0} تغییر کرد"
+   },
+   "blue": {
+      "message": "بایت"
+   },
+   "breakoutDescription": {
+      "message": "بازی کلاسیک طاق‌های آجرشکن"
+   },
+   "breathingMode": {
+      "message": "نفس کشیدن"
+   },
+   "browser2048": {
+      "message": "مرورگر 2048"
+   },
+   "browserBrickBreaker": {
+      "message": "مرورگر Brick Breaker"
+   },
+   "browserFlappyBird": {
+      "message": "مرورگر Flappy Bird"
+   },
+   "browserMinesweeper": {
+      "message": "مرورگر Minesweeper"
+   },
+   "browserSnake": {
+      "message": "مرورگر Snake"
+   },
+   "browserSolitaire": {
+      "message": "مرورگر Solitaire"
+   },
+   "browserTetris": {
+      "message": "مرورگر Tetris"
+   },
+   "browserWordle": {
+      "message": "مرورگر Wordle"
+   },
+   "by": {
+      "message": "تهیه‌ کننده"
+   },
+   "bytes": {
+      "message": "بایت"
+   },
+   "calculator": {
+      "message": "ماشین حساب (Calculator)"
+   },
+   "calculatorDescription": {
+      "message": "یک ماشین‌ حساب ساده با عملیات محاسبه پایه و توابع حافظه"
+   },
+   "calculatorRootNotFound": {
+      "message": "عامل ریشه برای ماشین حساب پیدا نشد. مطمئن شوید که یک عامل با شناسه 'root' در calculator.html وجود دارد."
+   },
+   "cancel": {
+      "message": "لغو"
+   },
+   "celsius": {
+      "message": "سلسیوس"
+   },
+   "centimeter": {
+      "message": "سانتیمتر"
+   },
+   "chat": {
+      "message": "چت"
+   },
+   "clear": {
+      "message": "پاک کردن"
+   },
+   "clearAllItems": {
+      "message": "همه را پاک کنید"
+   },
+   "clearHistory": {
+      "message": "پاک‌کردن سابقه"
+   },
+   "clearUnpinnedItems": {
+      "message": "موارد پین نشده را پاک کنید"
+   },
+   "clickInstruction": {
+      "message": "کلیک: کارت‌ها را انتخاب و جابه‌جا کنید"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "برای فلپ کردن روی کلیک یا فاصله بزنید"
+   },
+   "clickStartToPlay": {
+      "message": "برای بازی کردن،‌ «شروع» را کلیک کنید"
+   },
+   "clickToSelectFile": {
+      "message": "برای انتخاب یک فایل کلیک کنید"
+   },
+   "clipboardManager": {
+      "message": "مدیر کلیپ‌بورد"
+   },
+   "clipboardManagerDescription": {
+      "message": "یک ابزار کلیپ‌بورد آفلاین که قطعات متن را که اخیرا کپی شده‌اند، به صورت محلی ذخیره می‌کند"
+   },
+   "clipboardNote": {
+      "message": "توجه:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "این مدیر کلیپ‌بورد برای عملکرد درست، به مجوزهای کلیپ‌بورد نیاز دارد."
+   },
+   "close": {
+      "message": "بستن"
+   },
+   "collapse": {
+      "message": "بستن پنجره"
+   },
+   "colorPicker": {
+      "message": "انتخابگر رنگ"
+   },
+   "colorPickerDescription": {
+      "message": "رنگ‌ها را انتخاب کنید و پالت ایجاد کنید"
+   },
+   "colorPickerTitle": {
+      "message": "انتخابگر رنگ و سازنده پالت"
+   },
+   "colorSchemes": {
+      "message": "طرح‌های رنگ"
+   },
+   "communication": {
+      "message": "ارتباطی"
+   },
+   "confirmDelete": {
+      "message": "حذف را تایید کنید"
+   },
+   "confirmDeleteMessage": {
+      "message": "مطمئنید که می‌خواهید این مورد کلیپ‌بورد را حذف کنید؟"
+   },
+   "congratulations": {
+      "message": "تبریک می گوییم!"
+   },
+   "conversionLoaded": {
+      "message": "تبدیل بارگذاری شده از تاریخچه"
+   },
+   "convert": {
+      "message": "تبدیل"
+   },
+   "copied": {
+      "message": "کپی شد!"
+   },
+   "copiedToClipboard": {
+      "message": "در کلیپ‌بورد کپی شد!"
+   },
+   "copiedToClipboardValue": {
+      "message": "{0} به کلیپ‌بورد کپی شد"
+   },
+   "copyBase64": {
+      "message": "کپی کردن Base64"
+   },
+   "copyDataOnly": {
+      "message": "فقط داده‌ها را کپی کنید"
+   },
+   "copyHex": {
+      "message": "کپی HEX"
+   },
+   "copyHsl": {
+      "message": "کپی HSL"
+   },
+   "copyRgb": {
+      "message": "کپی RGB"
+   },
+   "copyToClipboard": {
+      "message": "کپی به کلیپ‌بورد"
+   },
+   "copyToClipboardAction": {
+      "message": "کپی به کلیپ‌بورد"
+   },
+   "cup": {
+      "message": "فنجان"
+   },
+   "currenciesFound": {
+      "message": "ارزهای یافت شده"
+   },
+   "currentPalette": {
+      "message": "پالت فعلی"
+   },
+   "currentTime": {
+      "message": "ساعت جاری"
+   },
+   "custom": {
+      "message": "سفارشی:"
+   },
+   "customize": {
+      "message": "شخصی‌سازی"
+   },
+   "customizeDescription": {
+      "message": "مرورگرتان را مال خود کنید - پانل جانبی را متناسب با سبک خودتان سفارشی کنید."
+   },
+   "day": {
+      "message": "روز"
+   },
+   "daysAgo": {
+      "message": "{0} روز پیش"
+   },
+   "deals": {
+      "message": "معامله‌ها"
+   },
+   "dealsDescription": {
+      "message": "بهترین معامله‌های امروز را بگیرید و مقدار زیادی پس انداز کنید - هر روز پیشنهادات جدید را بررسی کنید."
+   },
+   "delete": {
+      "message": "حذف"
+   },
+   "deleteItem": {
+      "message": "مورد را حذف کنید"
+   },
+   "deleteNote": {
+      "message": "حذف یادداشت"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "بیش از 50 ارز و علامت را تشخیص می‌دهد"
+   },
+   "disabled": {
+      "message": "غیرفعال شده"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "دابل کلیک: انتقال خودکار کارت به پایه"
+   },
+   "dragInstruction": {
+      "message": "کشیدن: جابه‌‌جایی کارت‌ها بین ستون‌ها"
+   },
+   "dstActive": {
+      "message": "DST فعال"
+   },
+   "edit": {
+      "message": "ویرایش"
+   },
+   "enabled": {
+      "message": "فعال"
+   },
+   "energy": {
+      "message": "انرژی"
+   },
+   "enterClickInstruction": {
+      "message": "اینتر/ کلیک: پرتاب توپ"
+   },
+   "entertainment": {
+      "message": "سرگرمی"
+   },
+   "error": {
+      "message": "خطا"
+   },
+   "errorLoadingNews": {
+      "message": "خطا در بارگذاری اخبار"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "بازدم:"
+   },
+   "extShortDesc": {
+      "message": "باز کردن پانل جانبی مرورگر"
+   },
+   "extTitle": {
+      "message": "باز کردن پانل جانبی"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "فارنهایت"
+   },
+   "failedToCopy": {
+      "message": "در کلیپ بورد کپی نشد"
+   },
+   "failedToLoadNews": {
+      "message": "اخبار بارگذاری نشد"
+   },
+   "failedToLoadSettings": {
+      "message": "تنظیمات بارگذاری نشد"
+   },
+   "failedToReadClipboard": {
+      "message": "کلیپ بورد خوانده نشد. لطفا مجوزها را بررسی کنید."
+   },
+   "failedToResetStats": {
+      "message": "آمار بازنشانی نشد"
+   },
+   "failedToSaveSettings": {
+      "message": "تنظیمات ذخیره نشد"
+   },
+   "failedToUpdateConverter": {
+      "message": "وضعیت مبدل به‌روز نشد"
+   },
+   "fast": {
+      "message": "تند"
+   },
+   "featured": {
+      "message": "ویژه"
+   },
+   "features": {
+      "message": "قابلیت‌ها"
+   },
+   "feetPerSecond": {
+      "message": "فوت در ثانیه"
+   },
+   "fileName": {
+      "message": "نام فايل:"
+   },
+   "fileSize": {
+      "message": "اندازه فایل:"
+   },
+   "fileSizeBase64": {
+      "message": "اندازه فایل و Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "تبدیل متن و تصاویر به base64 و محاسبه اندازه‌ فایل‌ها"
+   },
+   "fileType": {
+      "message": "نوع فایل:"
+   },
+   "finalScore": {
+      "message": "امتیاز نهایی"
+   },
+   "finance": {
+      "message": "مالی"
+   },
+   "flappyBirdDescription": {
+      "message": "یک پرنده را از طریق شکاف‌های باریک لوله هدایت کنید"
+   },
+   "fluidOunce": {
+      "message": "اونس مایع"
+   },
+   "focusTimer": {
+      "message": "تایمر تمرکز"
+   },
+   "focusTimerDescription": {
+      "message": "تایمر Pomodoro، راهنمای تنفس و ابزارهای کرونومتر برای بهره‌وری و ذهن‌آگاهی"
+   },
+   "foot": {
+      "message": "فوت"
+   },
+   "freeShippingAmazon": {
+      "message": "+ ارسال رایگان در Amazon"
+   },
+   "from": {
+      "message": "از"
+   },
+   "gallon": {
+      "message": "گالن (ایالات متحده)"
+   },
+   "gameControls": {
+      "message": "کنترل‌های بازی"
+   },
+   "gameOver": {
+      "message": "پایان بازی"
+   },
+   "gameOverExclamation": {
+      "message": "پایان بازی!"
+   },
+   "gameOverExclamationMark": {
+      "message": "پایان بازی"
+   },
+   "gameOverMessage": {
+      "message": "پایان بازی"
+   },
+   "gameOverStatus": {
+      "message": "پایان بازی"
+   },
+   "gameOverWordWas": {
+      "message": "پایان بازی! کلمه بود "
+   },
+   "gamePaused": {
+      "message": "بازی متوقف شد"
+   },
+   "gameReset": {
+      "message": "بازنشانی بازی"
+   },
+   "gameStats": {
+      "message": "آمار بازی"
+   },
+   "games": {
+      "message": "بازی‌ها"
+   },
+   "gamesDescription": {
+      "message": "احتیاج به استراحت دارید؟ برای فرار سریع و آرامش بخش، بازی‌های کوچک ما را امتحان کنید."
+   },
+   "gigabytes": {
+      "message": "گیگابایت"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "گرم"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "سلامت"
+   },
+   "hectare": {
+      "message": "هکتار"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "امتیاز بالا"
+   },
+   "highScoreLabel": {
+      "message": "امتیاز بالا: "
+   },
+   "history": {
+      "message": "تاریخچه"
+   },
+   "historyCleared": {
+      "message": "تاریخچه پاک شد"
+   },
+   "hold": {
+      "message": "نگه داشتن:"
+   },
+   "home": {
+      "message": "خانه"
+   },
+   "homeDescription": {
+      "message": "از پنل جانبی، به صورت هوشمندتر جستجو کنید - به سرعت نتایج جستجو را مقایسه کنید و وب را به آسانی کشف کنید."
+   },
+   "hour": {
+      "message": "ساعت"
+   },
+   "hoursAgo": {
+      "message": "{0} ساعت پیش"
+   },
+   "howToUse": {
+      "message": "نحوه استفاده"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "اینچ"
+   },
+   "info": {
+      "message": "اطلاعات"
+   },
+   "inhale": {
+      "message": "استنشاق:"
+   },
+   "itemAddedToClipboard": {
+      "message": "مورد اضافه شده به تاریخچه کلیپ بورد"
+   },
+   "itemAlreadyExists": {
+      "message": "مورد از قبل در کلیپ بورد موجود است"
+   },
+   "itemDeleted": {
+      "message": "مورد حذف شد"
+   },
+   "itemPinUpdated": {
+      "message": "وضعیت پین مورد به‌روز شد"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} مورد"
+   },
+   "justNow": {
+      "message": "فقط هم اکنون"
+   },
+   "kelvin": {
+      "message": "کلوین"
+   },
+   "kilobytes": {
+      "message": "کیلوبایت"
+   },
+   "kilogram": {
+      "message": "کیلوگرم"
+   },
+   "kilometer": {
+      "message": "کیلومتر"
+   },
+   "kilometersPerHour": {
+      "message": "کیلومتر در ساعت"
+   },
+   "knot": {
+      "message": "گره"
+   },
+   "lap": {
+      "message": "دور"
+   },
+   "lapNumber": {
+      "message": "دور {0}"
+   },
+   "lastActivity": {
+      "message": "آخرین فعالیت"
+   },
+   "lastModified": {
+      "message": "آخرین اصلاح:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "پیکان‌های چپ/راست: پارو را حرکت دهید"
+   },
+   "length": {
+      "message": "فاصله"
+   },
+   "level": {
+      "message": "سطح"
+   },
+   "levelComplete": {
+      "message": "تمام!"
+   },
+   "levelCompleteStatus": {
+      "message": "سطح کامل شد!"
+   },
+   "levelReady": {
+      "message": "آماده!"
+   },
+   "lifestyle": {
+      "message": "طول عمر"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "سبُک و سریع"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "لیتر"
+   },
+   "lives": {
+      "message": "جان‌ها"
+   },
+   "loading": {
+      "message": "سرگرم بارگذاری..."
+   },
+   "loadingNews": {
+      "message": "بارگذاری اخبار..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "تایمر حلقه (تمرکز ← استراحت)"
+   },
+   "loopTimer": {
+      "message": "تایمر حلقه (تمرکز ← استراحت)"
+   },
+   "mainMenu": {
+      "message": "منوی اصلی"
+   },
+   "maxFileSize": {
+      "message": "سقف اندازه فایل: 10 مگابایت"
+   },
+   "megabytes": {
+      "message": "مگابایت"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "متر"
+   },
+   "metersPerSecond": {
+      "message": "متر در ثانیه"
+   },
+   "mile": {
+      "message": "مایل"
+   },
+   "milesPerHour": {
+      "message": "مایل در ساعت"
+   },
+   "milliliter": {
+      "message": "میلی‌لیتر"
+   },
+   "millimeter": {
+      "message": "میلیمتر"
+   },
+   "minesweeperDescription": {
+      "message": "بازی پازل کلاسیک که در آن از معادن پنهان دوری می‌کنید"
+   },
+   "minute": {
+      "message": "دقیقه"
+   },
+   "minutes": {
+      "message": "دقیقه"
+   },
+   "minutesAgo": {
+      "message": "{0} دقیقه پیش"
+   },
+   "month": {
+      "message": "ماه"
+   },
+   "moreDeals": {
+      "message": "معامله‌های بیشتر"
+   },
+   "moreNews": {
+      "message": "اخبار بیشتر"
+   },
+   "moves": {
+      "message": "حرکت‌ها"
+   },
+   "music": {
+      "message": "موسیقی"
+   },
+   "myWebsites": {
+      "message": "وبسایت‌‌های من"
+   },
+   "never": {
+      "message": "هرگز"
+   },
+   "newBestTime": {
+      "message": "بهترین زمان جدید!"
+   },
+   "newNote": {
+      "message": "یادداشت جدید"
+   },
+   "news": {
+      "message": "اخبار"
+   },
+   "newsDescription": {
+      "message": "آخرین اخبار و گزارش‌های پرطرفدار را از سراسر جهان دریافت کنید."
+   },
+   "nextLevel": {
+      "message": "سطح بعدی"
+   },
+   "noClipboardItems": {
+      "message": "هیچ موردی در کلیپ‌بورد یافت نشد."
+   },
+   "noMoveToUndo": {
+      "message": "حرکتی برای لغو کردن موجود نیست."
+   },
+   "noNotesFound": {
+      "message": "هیچ یادداشت سازگار یافت نشد"
+   },
+   "noNotesYet": {
+      "message": "هنوز یادداشتی وجود ندارد"
+   },
+   "noTimezonesFound": {
+      "message": "هیچ منطقه زمانی برای"
+   },
+   "normal": {
+      "message": "عادی"
+   },
+   "notEnoughLetters": {
+      "message": "حروف کافی نیست"
+   },
+   "notes": {
+      "message": "یادداشت"
+   },
+   "notesDescription": {
+      "message": "افکارتان را فورا ضبط کنید! ایده‌ها را یادداشت کنید و لیست‌ها را به آسانی ایجاد کنید."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "در سمت چپ"
+   },
+   "onTheRight": {
+      "message": "در سمت راست"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "اونس"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: توقف/ازسرگیری بازی:"
+   },
+   "paletteName": {
+      "message": "نام پالت"
+   },
+   "pasteFromClipboard": {
+      "message": "DENT_ {8J+Tiw==} چسباندن از کلیپ‌بورد"
+   },
+   "pause": {
+      "message": "مکث"
+   },
+   "paused": {
+      "message": "متوقف شد"
+   },
+   "pausedStatus": {
+      "message": "متوقف شد"
+   },
+   "pinItem": {
+      "message": "مورد را پین کنید"
+   },
+   "pint": {
+      "message": "پینت"
+   },
+   "playAgain": {
+      "message": "دوباره بازی کنید"
+   },
+   "playing": {
+      "message": "بازی کردن"
+   },
+   "pound": {
+      "message": "پوند"
+   },
+   "powerUps": {
+      "message": "پاورآپ‌ها"
+   },
+   "precision": {
+      "message": "دقت"
+   },
+   "pressSpaceToResume": {
+      "message": "فاصله را فشار دهید یا روی ازسرگرفتن کلیک کنید تا از سر بگیرید"
+   },
+   "pressure": {
+      "message": "فشار (Pressure)"
+   },
+   "preview": {
+      "message": "پیش نمایش"
+   },
+   "published": {
+      "message": "منتشر شده"
+   },
+   "quart": {
+      "message": "کوارت"
+   },
+   "ready": {
+      "message": "آماده برای بازی"
+   },
+   "realtimeConversion": {
+      "message": "تبدیل فوری در حال حرکت"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "حذف"
+   },
+   "removeTimezone": {
+      "message": "حذف"
+   },
+   "reset": {
+      "message": "بازنشانی"
+   },
+   "resetGame": {
+      "message": "بازنشانی بازی"
+   },
+   "resetStatistics": {
+      "message": "بازنشانی آمار"
+   },
+   "restart": {
+      "message": "راه‌اندازی مجدد"
+   },
+   "restartInstruction": {
+      "message": "راه‌اندازی مجدد: شروع بازی جدید"
+   },
+   "resume": {
+      "message": "ازسرگرفتن"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "ذخیره کردن پالت"
+   },
+   "savedPalettes": {
+      "message": "پالت‌های ذخیره شده"
+   },
+   "score": {
+      "message": "امتیاز"
+   },
+   "search": {
+      "message": "جستجو"
+   },
+   "searchClipboardItems": {
+      "message": "جستجوی موارد کلیپ‌بورد..."
+   },
+   "searchForCity": {
+      "message": "جستجوی یک شهر"
+   },
+   "searchForNote": {
+      "message": "جستجو"
+   },
+   "searchTimezone": {
+      "message": "منطقه زمانی جست‌وجو..."
+   },
+   "second": {
+      "message": "ثانیه"
+   },
+   "send": {
+      "message": "ارسال کردن"
+   },
+   "settings": {
+      "message": "تنظیمات"
+   },
+   "showTooltips": {
+      "message": "نمایش توصیه‌های ابزار درباره تبدیل"
+   },
+   "sidePanelPosition": {
+      "message": "موقعیت پانل جانبی"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "کند"
+   },
+   "smartConverterDescription": {
+      "message": "مقادیر ارز را در صفحات وب به صورت خودکار تشخیص می دهد و تبدیل‌ها را در حال حرکت نمایش می‌دهد. در هر وبسایت دارای اطلاعات قیمت کار می‌کند."
+   },
+   "smartConverterDisabled": {
+      "message": "مبدل هوشمند واحد غیرفعال شد"
+   },
+   "smartConverterEnabled": {
+      "message": "مبدل هوشمند واحد فعال شد"
+   },
+   "smartUnitConverter": {
+      "message": "DENT_ {8J+SSQ ==} مبدل هوشمند واحد"
+   },
+   "snakeDescription": {
+      "message": "بازی مار کلاسیک با ویژگی‌های مدرن"
+   },
+   "social": {
+      "message": "اجتماعی"
+   },
+   "solitaireDescription": {
+      "message": "بازی کارت کلاسیک Klondike"
+   },
+   "soundCues": {
+      "message": "نشانه های صوتی"
+   },
+   "soundNotifications": {
+      "message": "اعلان های صوتی"
+   },
+   "spaceInstruction": {
+      "message": "فاصله: مکث/از سرگیری بازی"
+   },
+   "speed": {
+      "message": "Speed"
+   },
+   "speedCategory": {
+      "message": "Speed"
+   },
+   "sponsored": {
+      "message": "تحت حمایت مالی"
+   },
+   "sports": {
+      "message": "ورزش"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "سانتیمتر مربع"
+   },
+   "squareFoot": {
+      "message": "فوت مربع"
+   },
+   "squareInch": {
+      "message": "اینچ مربع"
+   },
+   "squareKilometer": {
+      "message": "کیلومتر مربع"
+   },
+   "squareMeter": {
+      "message": "متر مربع"
+   },
+   "standardTime": {
+      "message": "زمان استاندارد"
+   },
+   "start": {
+      "message": "شروع"
+   },
+   "statistics": {
+      "message": "آمار"
+   },
+   "statisticsReset": {
+      "message": "بازنشانی آمار"
+   },
+   "step1": {
+      "message": "1. مبدل هوشمند واحد را با استفاده از کلید بالا فعال کنید"
+   },
+   "step2": {
+      "message": "2. به هر وبسایت دارای قیمت ارز بروید (مثلا سایت‌های خرید، مقالات خبری)"
+   },
+   "step3": {
+      "message": "3. برای دیدن تبدیل‌ها به ارز پایه خودتان، روی مقادیر ارز شناسایی شده بروید"
+   },
+   "step4": {
+      "message": "4. مقادیر ارز در صورت تشخیص داده شدن، با یک خط منقطع مشخص می‌شوند"
+   },
+   "stone": {
+      "message": "سنگ"
+   },
+   "stopwatchMode": {
+      "message": "کرونومتر"
+   },
+   "supportsFormats": {
+      "message": "پشتیبانی از فرمت‌های متعدد اعداد"
+   },
+   "swap": {
+      "message": "مبادله"
+   },
+   "switchUnits": {
+      "message": "تغییر واحدها"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "درجه حرارت"
+   },
+   "testConversionTriggered": {
+      "message": "تبدیل آزمایشی فعال شد - هر صفحه وب دارای مقادیر ارز را علامت بزنید!"
+   },
+   "testConverter": {
+      "message": "مبدل آزمایشی"
+   },
+   "tetrisDescription": {
+      "message": "بازی پازل کلاسیک روی هم گذاشتن بلوک‌ها"
+   },
+   "time": {
+      "message": "زمان"
+   },
+   "timeDuration": {
+      "message": "زمان"
+   },
+   "timerRootNotFound": {
+      "message": "عامل ریشه برای تایمر پیدا نشد. مطمئن شوید که یک عامل با شناسه 'root' در timer.html وجود دارد."
+   },
+   "to": {
+      "message": "به"
+   },
+   "toggleMode": {
+      "message": "تغییر حالت تاریک و روشن"
+   },
+   "ton": {
+      "message": "تُن"
+   },
+   "tooltipsDisabled": {
+      "message": "توصیه‌های ابزار غیرفعال شد"
+   },
+   "tooltipsEnabled": {
+      "message": "نکات ابزار فعال شد"
+   },
+   "topNews": {
+      "message": "اخبار برتر"
+   },
+   "totalConversions": {
+      "message": "مجموع تبدیل‌ها"
+   },
+   "travel": {
+      "message": "سفر"
+   },
+   "typeMessage": {
+      "message": "یک پیام را تایپ کنید..."
+   },
+   "undo": {
+      "message": "برگشت تغییرات"
+   },
+   "undoDisabled": {
+      "message": "لغو غیرفعال است."
+   },
+   "undoInstruction": {
+      "message": "برگشت تغییرات: لغو آخرین حرکت"
+   },
+   "unitConverter": {
+      "message": "مبدل واحد"
+   },
+   "unitConverterDescription": {
+      "message": "مبدل واحد همه منظوره، بهینه شده برای طرح عمودی فشرده و استفاده آفلاین"
+   },
+   "unitConverterRootNotFound": {
+      "message": "عامل ریشه برای مبدل واحد پیدا نشد. مطمئن شوید که یک عامل با شناسه 'root' در unit-converter.html وجود دارد."
+   },
+   "unknown": {
+      "message": "ناشناخته"
+   },
+   "unpinItem": {
+      "message": "مورد را بردارید"
+   },
+   "unpinnedItemsCleared": {
+      "message": "موارد پین نشده پاک شد"
+   },
+   "useAsPalette": {
+      "message": "به عنوان پالت استفاده کنید"
+   },
+   "useClipboardPaste": {
+      "message": "برای افزودن موارد به تاریخچه‌تان، از «چسباندن از کلیپ‌بورد» استفاده کنید."
+   },
+   "utcOffset": {
+      "message": "آفست UTC"
+   },
+   "utilities": {
+      "message": "تاسیسات"
+   },
+   "utilitiesDescription": {
+      "message": "به ابزارهای عملی که کارهایتان را ساده می کنند و بهره‌وری را افزایش می دهند، دسترسی پیدا کنید."
+   },
+   "utility": {
+      "message": "سودمندی"
+   },
+   "video": {
+      "message": "ویدیو"
+   },
+   "volume": {
+      "message": "میزان صدا"
+   },
+   "wallCollision": {
+      "message": "دیوار برخورد"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: کنترل‌های جایگزین"
+   },
+   "weather": {
+      "message": "آب‌وهوا"
+   },
+   "week": {
+      "message": "هفته"
+   },
+   "weight": {
+      "message": "وزن"
+   },
+   "welcomeToChat": {
+      "message": "به چت خوش آمدید!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "یک کلمه 5 حرفی را در 6 تلاش حدس بزنید"
+   },
+   "worksOnAllSites": {
+      "message": "در همه وبسایت ها کار می‌کند"
+   },
+   "worldClock": {
+      "message": "ساعت جهانی"
+   },
+   "worldClockDescription": {
+      "message": "دیدن ساعت در مناطق زمانی مختلف"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "یارد"
+   },
+   "year": {
+      "message": "سال"
+   },
+   "youWin": {
+      "message": "برنده می‌شوی!"
+   },
+   "youWon": {
+      "message": "برنده شدی!"
+   },
+   "youWonHeart": {
+      "message": "تو بُردی! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

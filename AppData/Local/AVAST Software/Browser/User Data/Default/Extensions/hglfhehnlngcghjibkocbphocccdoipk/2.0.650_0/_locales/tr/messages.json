@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Karoları birleştirerek 2048 karoya ulaşın"
+   },
+   "acre": {
+      "message": "Dönüm"
+   },
+   "addNewNote": {
+      "message": "Yeni not ekle"
+   },
+   "addTimezone": {
+      "message": "Saat Dilimi Ekle"
+   },
+   "addToPalette": {
+      "message": "Palete Ekle"
+   },
+   "addWebsiteLink": {
+      "message": "Web sitesi bağlantısı ekle"
+   },
+   "allItemsCleared": {
+      "message": "Tüm ögeler temizlendi"
+   },
+   "alreadyAdded": {
+      "message": "Zaten eklenmiş"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Alan"
+   },
+   "arrowKeysInstruction": {
+      "message": "Ok Tuşları: Yılanın yönünü kontrol eder"
+   },
+   "autos": {
+      "message": "Otomobiller"
+   },
+   "back": {
+      "message": "Geri"
+   },
+   "base64DataPlaceholder": {
+      "message": "Base64 kodlu veriler burada görünecek..."
+   },
+   "base64EncodedData": {
+      "message": "Base64 Kodlu Veriler:"
+   },
+   "baseCurrency": {
+      "message": "Temel Para Birimi"
+   },
+   "baseCurrencyChanged": {
+      "message": "Temel para birimi {0} olarak değiştirildi"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Klasik tuğla kırma arcade oyunu"
+   },
+   "breathingMode": {
+      "message": "Nefes"
+   },
+   "browser2048": {
+      "message": "Tarayıcı 2048"
+   },
+   "browserBrickBreaker": {
+      "message": "Tarayıcı Brick Breaker"
+   },
+   "browserFlappyBird": {
+      "message": "Tarayıcı Flappy Bird"
+   },
+   "browserMinesweeper": {
+      "message": "Tarayıcı Minesweeper"
+   },
+   "browserSnake": {
+      "message": "Tarayıcı Snake"
+   },
+   "browserSolitaire": {
+      "message": "Tarayıcı Solitaire"
+   },
+   "browserTetris": {
+      "message": "Tarayıcı Tetris"
+   },
+   "browserWordle": {
+      "message": "Tarayıcı Wordle"
+   },
+   "by": {
+      "message": "Tarafından"
+   },
+   "bytes": {
+      "message": "Bayt"
+   },
+   "calculator": {
+      "message": "Hesap makinesi"
+   },
+   "calculatorDescription": {
+      "message": "Temel aritmetik işlemleri yapabilen hafıza işlevlerine sahip basit bir hesap makinesi"
+   },
+   "calculatorRootNotFound": {
+      "message": "Hesap Makinesi için kök öge bulunamadı. calculator.html dosyasında 'root' kimliğine sahip bir öge bulunduğundan emin olun."
+   },
+   "cancel": {
+      "message": "İptal"
+   },
+   "celsius": {
+      "message": "Santigrat"
+   },
+   "centimeter": {
+      "message": "Santimetre"
+   },
+   "chat": {
+      "message": "Sohbet"
+   },
+   "clear": {
+      "message": "Temizle"
+   },
+   "clearAllItems": {
+      "message": "Tüm Ögeleri Temizle"
+   },
+   "clearHistory": {
+      "message": "Geçmişi Temizle"
+   },
+   "clearUnpinnedItems": {
+      "message": "Sabitlemesi Kaldırılan Ögeleri Temizle"
+   },
+   "clickInstruction": {
+      "message": "Tıklama: Kartları seçer ve taşır"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Kanat Çırpmak için Tıkla veya Boşluk Tuşuna Bas"
+   },
+   "clickStartToPlay": {
+      "message": "Oynamak için BAŞLAT'a tıklayın"
+   },
+   "clickToSelectFile": {
+      "message": "Bir dosya seçmek için tıklayın"
+   },
+   "clipboardManager": {
+      "message": "Pano Yöneticisi"
+   },
+   "clipboardManagerDescription": {
+      "message": "Son kopyalanan metin kırpıntılarını yerel olarak saklayan çevrimdışı bir pano aracı"
+   },
+   "clipboardNote": {
+      "message": "Not:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Bu pano yöneticisinin düzgün çalışması için pano izinleri gerekir."
+   },
+   "close": {
+      "message": "Kapat"
+   },
+   "collapse": {
+      "message": "Daralt"
+   },
+   "colorPicker": {
+      "message": "Renk Seçici"
+   },
+   "colorPickerDescription": {
+      "message": "Renkleri seçer ve paletler oluşturur"
+   },
+   "colorPickerTitle": {
+      "message": "Renk Seçici & Palet Oluşturucusu"
+   },
+   "colorSchemes": {
+      "message": "Renk Düzenleri"
+   },
+   "communication": {
+      "message": "İletişim"
+   },
+   "confirmDelete": {
+      "message": "Silmeyi Onayla"
+   },
+   "confirmDeleteMessage": {
+      "message": "Bu pano ögesini silmek istediğinizden emin misiniz?"
+   },
+   "congratulations": {
+      "message": "Tebrikler!"
+   },
+   "conversionLoaded": {
+      "message": "Dönüştürme geçmişten yüklendi"
+   },
+   "convert": {
+      "message": "Dönüştür"
+   },
+   "copied": {
+      "message": "Kopyalandı!"
+   },
+   "copiedToClipboard": {
+      "message": "Panoya kopyalandı!"
+   },
+   "copiedToClipboardValue": {
+      "message": "Panoya {0} kopyalandı!"
+   },
+   "copyBase64": {
+      "message": "Base64 Kopyala"
+   },
+   "copyDataOnly": {
+      "message": "Yalnızca Verileri Kopyala"
+   },
+   "copyHex": {
+      "message": "HEX Kopyala"
+   },
+   "copyHsl": {
+      "message": "HSL Kopyala"
+   },
+   "copyRgb": {
+      "message": "RGB Kopyala"
+   },
+   "copyToClipboard": {
+      "message": "Panoya kopyala"
+   },
+   "copyToClipboardAction": {
+      "message": "Panoya kopyala"
+   },
+   "cup": {
+      "message": "Cup"
+   },
+   "currenciesFound": {
+      "message": "Para Birimleri Bulundu"
+   },
+   "currentPalette": {
+      "message": "Mevcut Palet"
+   },
+   "currentTime": {
+      "message": "Güncel Saat"
+   },
+   "custom": {
+      "message": "Özel:"
+   },
+   "customize": {
+      "message": "Özelleştir"
+   },
+   "customizeDescription": {
+      "message": "Tarayıcınızı kendinize ait hale getirin; Yan Paneli kendi tarzınıza uyacak şekilde özelleştirin."
+   },
+   "day": {
+      "message": "Gün"
+   },
+   "daysAgo": {
+      "message": "{0} gün önce"
+   },
+   "deals": {
+      "message": "Fırsatlar"
+   },
+   "dealsDescription": {
+      "message": "Günün en iyi fırsatlarını yakalayın ve büyük tasarruf edin; yeni tekliflere her gün göz atın."
+   },
+   "delete": {
+      "message": "Sil"
+   },
+   "deleteItem": {
+      "message": "Ögeyi sil"
+   },
+   "deleteNote": {
+      "message": "Notu sil"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "50'den fazla para birimini ve sembolü algılar"
+   },
+   "disabled": {
+      "message": "Devre dışı bırakıldı"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Çift Tıklama: Kartı tabana doğru otomatik taşır"
+   },
+   "dragInstruction": {
+      "message": "Sürükleme: Kartları sütunlar arasında taşır"
+   },
+   "dstActive": {
+      "message": "DST Aktif"
+   },
+   "edit": {
+      "message": "Düzenle"
+   },
+   "enabled": {
+      "message": "Devrede"
+   },
+   "energy": {
+      "message": "Enerji"
+   },
+   "enterClickInstruction": {
+      "message": "Giriş Tuşu/Tıklama: Topu fırlatır"
+   },
+   "entertainment": {
+      "message": "Eğlence"
+   },
+   "error": {
+      "message": "Hata"
+   },
+   "errorLoadingNews": {
+      "message": "Haber yükleme hatası"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Nefes Ver:"
+   },
+   "extShortDesc": {
+      "message": "Tarayıcının Yan Panel uzantısı"
+   },
+   "extTitle": {
+      "message": "Yan Panel uzantısı"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Fahrenhayt"
+   },
+   "failedToCopy": {
+      "message": "Panoya kopyalanamadı"
+   },
+   "failedToLoadNews": {
+      "message": "Haber yükleme başarısız"
+   },
+   "failedToLoadSettings": {
+      "message": "Ayarlar yüklenemedi"
+   },
+   "failedToReadClipboard": {
+      "message": "Pano okunamadı. Lütfen izinleri kontrol edin."
+   },
+   "failedToResetStats": {
+      "message": "İstatistikler sıfırlanamadı"
+   },
+   "failedToSaveSettings": {
+      "message": "Ayarlar kaydedilemedi"
+   },
+   "failedToUpdateConverter": {
+      "message": "Dönüştürücü durumu güncellenemedi"
+   },
+   "fast": {
+      "message": "Hızlı"
+   },
+   "featured": {
+      "message": "Öne Çıkanlar"
+   },
+   "features": {
+      "message": "Özellikler"
+   },
+   "feetPerSecond": {
+      "message": "Ayak/Saniye"
+   },
+   "fileName": {
+      "message": "Dosya Adı:"
+   },
+   "fileSize": {
+      "message": "Dosya Boyutu:"
+   },
+   "fileSizeBase64": {
+      "message": "Dosya Boyutu & Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Metin ve resimleri base64'e dönüştürür ve dosya boyutlarını hesaplar"
+   },
+   "fileType": {
+      "message": "Dosya Türü:"
+   },
+   "finalScore": {
+      "message": "Son Puan"
+   },
+   "finance": {
+      "message": "Finans"
+   },
+   "flappyBirdDescription": {
+      "message": "Bir kuşu dar boru aralıklarından geçirin"
+   },
+   "fluidOunce": {
+      "message": "Sıvı Ons"
+   },
+   "focusTimer": {
+      "message": "Focus Timer"
+   },
+   "focusTimerDescription": {
+      "message": "Verimlilik ve farkındalık için Pomodoro zamanlayıcı, nefes kılavuzu ve kronometre araçları"
+   },
+   "foot": {
+      "message": "Ayak"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Amazon'da ücretsiz nakliye"
+   },
+   "from": {
+      "message": "Bundan:"
+   },
+   "gallon": {
+      "message": "Galon (ABD)"
+   },
+   "gameControls": {
+      "message": "Oyun Kontrolleri"
+   },
+   "gameOver": {
+      "message": "Oyun Bitti"
+   },
+   "gameOverExclamation": {
+      "message": "Oyun Bitti!"
+   },
+   "gameOverExclamationMark": {
+      "message": "OYUN BİTTİ"
+   },
+   "gameOverMessage": {
+      "message": "Oyun Bitti"
+   },
+   "gameOverStatus": {
+      "message": "Oyun Bitti"
+   },
+   "gameOverWordWas": {
+      "message": "Oyun Bitti! Kelime şuydu: "
+   },
+   "gamePaused": {
+      "message": "Oyun Duraklatıldı"
+   },
+   "gameReset": {
+      "message": "Oyun Sıfırlandı"
+   },
+   "gameStats": {
+      "message": "Oyun İstatistikleri"
+   },
+   "games": {
+      "message": "Oyunlar"
+   },
+   "gamesDescription": {
+      "message": "Kısa bir ara vermek ister misiniz? Hızlı ve rahatlatıcı bir kaçış için mini oyunlarımızı deneyin."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gram"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Sağlık"
+   },
+   "hectare": {
+      "message": "Hektar"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Yüksek Puan"
+   },
+   "highScoreLabel": {
+      "message": "Yüksek Puan: "
+   },
+   "history": {
+      "message": "Geçmiş"
+   },
+   "historyCleared": {
+      "message": "Geçmiş temizlendi"
+   },
+   "hold": {
+      "message": "Nefesini Tut:"
+   },
+   "home": {
+      "message": "GİRİŞ SAYFASI"
+   },
+   "homeDescription": {
+      "message": "Yan Panelden smarter araması yapın, arama sonuçlarını hızlıca karşılaştırın ve kolay bir web keşfi yapın."
+   },
+   "hour": {
+      "message": "Saat"
+   },
+   "hoursAgo": {
+      "message": "{0} saat önce"
+   },
+   "howToUse": {
+      "message": "Nasıl Kullanılır?"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "İnç"
+   },
+   "info": {
+      "message": "Bilgi"
+   },
+   "inhale": {
+      "message": "Nefes Al:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Öge pano geçmişine eklendi"
+   },
+   "itemAlreadyExists": {
+      "message": "Öge panoda zaten mevcut"
+   },
+   "itemDeleted": {
+      "message": "Öge silindi"
+   },
+   "itemPinUpdated": {
+      "message": "Öge sabitleme durumu güncellendi"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} öge"
+   },
+   "justNow": {
+      "message": "Az önce"
+   },
+   "kelvin": {
+      "message": "Kelvin"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilogram"
+   },
+   "kilometer": {
+      "message": "Kilometre"
+   },
+   "kilometersPerHour": {
+      "message": "Kilometre/Saat"
+   },
+   "knot": {
+      "message": "Knot"
+   },
+   "lap": {
+      "message": "Tur"
+   },
+   "lapNumber": {
+      "message": "Tur {0}"
+   },
+   "lastActivity": {
+      "message": "Son Etkinlik"
+   },
+   "lastModified": {
+      "message": "Son Değişiklik:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Sol/Sağ Ok Tuşları: Tahtayı hareket ettirir"
+   },
+   "length": {
+      "message": "Uzunluk"
+   },
+   "level": {
+      "message": "Seviye"
+   },
+   "levelComplete": {
+      "message": "Tamamlandı!"
+   },
+   "levelCompleteStatus": {
+      "message": "Seviye Tamamlandı!"
+   },
+   "levelReady": {
+      "message": "Hazır!"
+   },
+   "lifestyle": {
+      "message": "Yaşam"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Hafif ve hızlı"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Litre"
+   },
+   "lives": {
+      "message": "Can"
+   },
+   "loading": {
+      "message": "Yükleniyor..."
+   },
+   "loadingNews": {
+      "message": "Haberler yükleniyor..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Loop Timer (Odaklan → Ara Ver)"
+   },
+   "loopTimer": {
+      "message": "Loop Timer (Odaklan → Ara Ver)"
+   },
+   "mainMenu": {
+      "message": "Ana Menü"
+   },
+   "maxFileSize": {
+      "message": "Maksimum dosya boyutu: 10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Metre"
+   },
+   "metersPerSecond": {
+      "message": "Metre/Saniye"
+   },
+   "mile": {
+      "message": "Mil"
+   },
+   "milesPerHour": {
+      "message": "Mil/Saat"
+   },
+   "milliliter": {
+      "message": "Mililitre"
+   },
+   "millimeter": {
+      "message": "Milimetre"
+   },
+   "minesweeperDescription": {
+      "message": "Gizli mayınlardan kaçtığınız klasik bulmaca oyunu"
+   },
+   "minute": {
+      "message": "Dakika"
+   },
+   "minutes": {
+      "message": "dakika"
+   },
+   "minutesAgo": {
+      "message": "{0} ay önce"
+   },
+   "month": {
+      "message": "Ay"
+   },
+   "moreDeals": {
+      "message": "Diğer fırsatlar"
+   },
+   "moreNews": {
+      "message": "Diğer haberler"
+   },
+   "moves": {
+      "message": "Hamleler"
+   },
+   "music": {
+      "message": "Müzik"
+   },
+   "myWebsites": {
+      "message": "WEB SİTELERİM"
+   },
+   "never": {
+      "message": "Asla"
+   },
+   "newBestTime": {
+      "message": "YENİ SÜRE REKORU!"
+   },
+   "newNote": {
+      "message": "Yeni not"
+   },
+   "news": {
+      "message": "Haberler"
+   },
+   "newsDescription": {
+      "message": "Dünyanın dört bir yanından en son haberleri ve en çok konuşulan hikayeleri öğrenin."
+   },
+   "nextLevel": {
+      "message": "Sonraki Seviye"
+   },
+   "noClipboardItems": {
+      "message": "Pano ögeleri bulunamadı."
+   },
+   "noMoveToUndo": {
+      "message": "Geri alınacak bir hamle yok."
+   },
+   "noNotesFound": {
+      "message": "Eşleşen not bulunamadı"
+   },
+   "noNotesYet": {
+      "message": "Henüz not yok"
+   },
+   "noTimezonesFound": {
+      "message": "Şunun için saat dilimi bulunamadı:"
+   },
+   "normal": {
+      "message": "Normal"
+   },
+   "notEnoughLetters": {
+      "message": "Yeterli harf yok"
+   },
+   "notes": {
+      "message": "Notlar"
+   },
+   "notesDescription": {
+      "message": "Düşüncelerinizi anında kaydedin! Fikirlerinizi not alın ve kolaylıkla listeler oluşturun."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Solda"
+   },
+   "onTheRight": {
+      "message": "Sağda"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Ons"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: Oyunu duraklatır/devam ettirir"
+   },
+   "paletteName": {
+      "message": "Palet adı"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Panodan Yapıştır"
+   },
+   "pause": {
+      "message": "Duraklat"
+   },
+   "paused": {
+      "message": "DURAKLATILDI"
+   },
+   "pausedStatus": {
+      "message": "DURAKLATILDI"
+   },
+   "pinItem": {
+      "message": "Ögeyi sabitle"
+   },
+   "pint": {
+      "message": "Pint"
+   },
+   "playAgain": {
+      "message": "Tekrar Oyna"
+   },
+   "playing": {
+      "message": "Çalıyor"
+   },
+   "pound": {
+      "message": "Pound"
+   },
+   "powerUps": {
+      "message": "Güçlendiriciler"
+   },
+   "precision": {
+      "message": "Hassasiyet"
+   },
+   "pressSpaceToResume": {
+      "message": "Devam etmek için Boşluk Tuşuna veya Sürdür'a basın"
+   },
+   "pressure": {
+      "message": "Basınç"
+   },
+   "preview": {
+      "message": "Önizleme"
+   },
+   "published": {
+      "message": "Yayınlandı"
+   },
+   "quart": {
+      "message": "Kuart"
+   },
+   "ready": {
+      "message": "Çalmaya hazır"
+   },
+   "realtimeConversion": {
+      "message": "Üzerine gelindiğinde gerçek zamanlı dönüşüm"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Kaldır"
+   },
+   "removeTimezone": {
+      "message": "Kaldır"
+   },
+   "reset": {
+      "message": "Sıfırla"
+   },
+   "resetGame": {
+      "message": "Oyunu Sıfırla"
+   },
+   "resetStatistics": {
+      "message": "İstatistikleri Sıfırla"
+   },
+   "restart": {
+      "message": "Yeniden başlat"
+   },
+   "restartInstruction": {
+      "message": "Yeniden Başlat: Yeni oyun başlatır"
+   },
+   "resume": {
+      "message": "Sürdür"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Paleti Kaydet"
+   },
+   "savedPalettes": {
+      "message": "Kayıtlı Paletler"
+   },
+   "score": {
+      "message": "Puan"
+   },
+   "search": {
+      "message": "Ara"
+   },
+   "searchClipboardItems": {
+      "message": "Pano ögelerini ara..."
+   },
+   "searchForCity": {
+      "message": "Bir şehir ara"
+   },
+   "searchForNote": {
+      "message": "Ara"
+   },
+   "searchTimezone": {
+      "message": "Saat dilimi ara..."
+   },
+   "second": {
+      "message": "Saniye"
+   },
+   "send": {
+      "message": "Gönder"
+   },
+   "settings": {
+      "message": "Ayarlar"
+   },
+   "showTooltips": {
+      "message": "Dönüştürme Araç İpuçlarını Göster"
+   },
+   "sidePanelPosition": {
+      "message": "YAN PANEL KONUMU"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Yavaş"
+   },
+   "smartConverterDescription": {
+      "message": "Web sayfalarındaki para birimi değerlerini otomatik olarak algılar ve üzerine gelindiğinde dönüşümleri gösterir. Fiyat bilgisi içeren web sitelerinde çalışır."
+   },
+   "smartConverterDisabled": {
+      "message": "Akıllı Birim Dönüştürücü devre dışı bırakıldı"
+   },
+   "smartConverterEnabled": {
+      "message": "Akıllı Birim Dönüştürücü etkinleştirildi"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Akıllı Birim Dönüştürücü"
+   },
+   "snakeDescription": {
+      "message": "Modern özelliklerle klasik yılan oyunu"
+   },
+   "social": {
+      "message": "Sosyal"
+   },
+   "solitaireDescription": {
+      "message": "Klasik Klondike kart oyunu"
+   },
+   "soundCues": {
+      "message": "Ses İşaretleri"
+   },
+   "soundNotifications": {
+      "message": "Ses Bildirimleri"
+   },
+   "spaceInstruction": {
+      "message": "Boşluk Tuşu: Oyunu duraklatır/devam ettirir"
+   },
+   "speed": {
+      "message": "Speed"
+   },
+   "speedCategory": {
+      "message": "Speed"
+   },
+   "sponsored": {
+      "message": "Sponsorlu"
+   },
+   "sports": {
+      "message": "Spor"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Santimetrekare"
+   },
+   "squareFoot": {
+      "message": "Ayak Kare"
+   },
+   "squareInch": {
+      "message": "İnç Kare"
+   },
+   "squareKilometer": {
+      "message": "Kilometrekare"
+   },
+   "squareMeter": {
+      "message": "Metrekare"
+   },
+   "standardTime": {
+      "message": "Standart Saat"
+   },
+   "start": {
+      "message": "Başlat"
+   },
+   "statistics": {
+      "message": "İstatistikler"
+   },
+   "statisticsReset": {
+      "message": "İstatistikler sıfırlandı"
+   },
+   "step1": {
+      "message": "1. Yukarıdaki düğmeyi kullanarak Akıllı Birim Dönüştürücü aracını etkinleştirin"
+   },
+   "step2": {
+      "message": "2. Parasal değer içeren herhangi bir web sitesini ziyaret edin (ör. alışveriş siteleri, haber makaleleri)"
+   },
+   "step3": {
+      "message": "3. Temel para biriminize dönüşümleri görmek için belirlenmiş parasal değerlerin üzerine gelin"
+   },
+   "step4": {
+      "message": "4. Algılanan parasal değerler kesik çizgili bir kenarlıkla vurgulanır"
+   },
+   "stone": {
+      "message": "Stone"
+   },
+   "stopwatchMode": {
+      "message": "Kronometre"
+   },
+   "supportsFormats": {
+      "message": "Çoklu sayı biçimlerini destekler"
+   },
+   "swap": {
+      "message": "Değiştir"
+   },
+   "switchUnits": {
+      "message": "Birimleri ters çevir"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Sıcaklık"
+   },
+   "testConversionTriggered": {
+      "message": "Test dönüştürme tetiklendi; parasal değer içeren web sayfalarını kontrol edin!"
+   },
+   "testConverter": {
+      "message": "Test Dönüştürücü"
+   },
+   "tetrisDescription": {
+      "message": "Klasik blok istifleme bulmaca oyunu"
+   },
+   "time": {
+      "message": "Zaman"
+   },
+   "timeDuration": {
+      "message": "Zaman"
+   },
+   "timerRootNotFound": {
+      "message": "Zamanlayıcı için kök öge bulunamadı. timer.html dosyasında 'root' kimliğine sahip bir öge bulunduğundan emin olun."
+   },
+   "to": {
+      "message": "Buna:"
+   },
+   "toggleMode": {
+      "message": "Karanlık/aydınlık mod değişimi"
+   },
+   "ton": {
+      "message": "Ton"
+   },
+   "tooltipsDisabled": {
+      "message": "Araç ipuçları devre dışı bırakıldı"
+   },
+   "tooltipsEnabled": {
+      "message": "Araç ipuçları etkinleştirildi"
+   },
+   "topNews": {
+      "message": "En Popüler Haberler"
+   },
+   "totalConversions": {
+      "message": "Toplam Dönüştürme"
+   },
+   "travel": {
+      "message": "Seyahat"
+   },
+   "typeMessage": {
+      "message": "Bir mesaj yaz..."
+   },
+   "undo": {
+      "message": "Geri al"
+   },
+   "undoDisabled": {
+      "message": "Geri alma devre dışı bırakıldı."
+   },
+   "undoInstruction": {
+      "message": "Geri Al: Hamleyi geri alır"
+   },
+   "unitConverter": {
+      "message": "Birim Dönüştürücü"
+   },
+   "unitConverterDescription": {
+      "message": "Kompakt dikey düzen ve çevrimdışı kullanım için optimize edilmiş çok amaçlı bir birim dönüştürme aracı"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Birim Dönüştürücü için kök öge bulunamadı. unit-converter.html dosyasında 'root' kimliğine sahip bir öge bulunduğundan emin olun."
+   },
+   "unknown": {
+      "message": "Bilinmiyor"
+   },
+   "unpinItem": {
+      "message": "Ögenin sabitlemesini kaldır"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Sabitlemesi kaldırılan ögeler temizlendi"
+   },
+   "useAsPalette": {
+      "message": "Palet Olarak Kullan"
+   },
+   "useClipboardPaste": {
+      "message": "Ögeleri geçmişinize eklemek için \"Panodan Yapıştır\" işlevini kullanın."
+   },
+   "utcOffset": {
+      "message": "UTC Offset"
+   },
+   "utilities": {
+      "message": "Araçlar"
+   },
+   "utilitiesDescription": {
+      "message": "Görevlerinizi basitleştiren ve verimliliği artıran pratik araçlara hızlı erişim sağlayın."
+   },
+   "utility": {
+      "message": "Araç"
+   },
+   "video": {
+      "message": "Video"
+   },
+   "volume": {
+      "message": "Hacim"
+   },
+   "wallCollision": {
+      "message": "Duvara Çarpma"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Alternatif kontroller"
+   },
+   "weather": {
+      "message": "Hava Durumu"
+   },
+   "week": {
+      "message": "Hafta"
+   },
+   "weight": {
+      "message": "Ağırlık"
+   },
+   "welcomeToChat": {
+      "message": "Sohbet uygulamasına hoş geldiniz!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "5 harfli bir kelimeyi 6 denemede tahmin edin"
+   },
+   "worksOnAllSites": {
+      "message": "Tüm web sitelerinde çalışır"
+   },
+   "worldClock": {
+      "message": "Dünya Saati"
+   },
+   "worldClockDescription": {
+      "message": "Farklı saat dilimlerindeki saatleri görüntüle"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Yarda"
+   },
+   "year": {
+      "message": "Yıl"
+   },
+   "youWin": {
+      "message": "KAZANDIN!"
+   },
+   "youWon": {
+      "message": "Kazandın!"
+   },
+   "youWonHeart": {
+      "message": "Kazandın! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

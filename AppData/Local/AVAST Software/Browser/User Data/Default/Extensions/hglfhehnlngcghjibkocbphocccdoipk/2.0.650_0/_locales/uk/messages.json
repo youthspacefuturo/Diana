@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Об’єднуйте плитки, щоб досягти плитки із числом 2048"
+   },
+   "acre": {
+      "message": "Акри"
+   },
+   "addNewNote": {
+      "message": "Додати нову нотатку"
+   },
+   "addTimezone": {
+      "message": "Додати часовий пояс"
+   },
+   "addToPalette": {
+      "message": "Додати в палітру"
+   },
+   "addWebsiteLink": {
+      "message": "Додати посилання на сайт"
+   },
+   "allItemsCleared": {
+      "message": "Усі елементи видалено"
+   },
+   "alreadyAdded": {
+      "message": "Уже додано"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Площа"
+   },
+   "arrowKeysInstruction": {
+      "message": "Клавіші зі стрілками: керування напрямком змійки"
+   },
+   "autos": {
+      "message": "Автомобілі"
+   },
+   "back": {
+      "message": "Назад"
+   },
+   "base64DataPlaceholder": {
+      "message": "Дані в кодуванні Base64 з’являться тут..."
+   },
+   "base64EncodedData": {
+      "message": "Дані в кодуванні Base64:"
+   },
+   "baseCurrency": {
+      "message": "Базова валюта"
+   },
+   "baseCurrencyChanged": {
+      "message": "Базову валюту змінено на {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Класична аркадна гра з руйнуванням цеглинок"
+   },
+   "breathingMode": {
+      "message": "Дихання"
+   },
+   "browser2048": {
+      "message": "Браузерна гра «2048»"
+   },
+   "browserBrickBreaker": {
+      "message": "Браузерна гра «Розбивання цеглинок»"
+   },
+   "browserFlappyBird": {
+      "message": "Браузерна гра Flappy Bird"
+   },
+   "browserMinesweeper": {
+      "message": "Браузерна гра «Сапер»"
+   },
+   "browserSnake": {
+      "message": "Браузерна гра «Змійка»"
+   },
+   "browserSolitaire": {
+      "message": "Браузерний пасьянс"
+   },
+   "browserTetris": {
+      "message": "Браузерна гра «Тетріс»"
+   },
+   "browserWordle": {
+      "message": "Браузерна гра Wordle"
+   },
+   "by": {
+      "message": "Автор"
+   },
+   "bytes": {
+      "message": "Б"
+   },
+   "calculator": {
+      "message": "Калькулятор"
+   },
+   "calculatorDescription": {
+      "message": "Простий калькулятор із базовими арифметичними операціями та функціями пам’яті."
+   },
+   "calculatorRootNotFound": {
+      "message": "Не вдалося знайти кореневий елемент для калькулятора. Переконайтеся, що у файлі calculator.html є елемент з ідентифікатором «root»."
+   },
+   "cancel": {
+      "message": "Скасувати"
+   },
+   "celsius": {
+      "message": "Градуси Цельсія"
+   },
+   "centimeter": {
+      "message": "Сантиметри"
+   },
+   "chat": {
+      "message": "Чат"
+   },
+   "clear": {
+      "message": "Очистити"
+   },
+   "clearAllItems": {
+      "message": "Видалити всі елементи"
+   },
+   "clearHistory": {
+      "message": "Очистити історію"
+   },
+   "clearUnpinnedItems": {
+      "message": "Видалити незакріплені елементи"
+   },
+   "clickInstruction": {
+      "message": "Натискання: вибір і переміщення карт"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Клацніть або натисніть пробіл, щоб змахнути крилами"
+   },
+   "clickStartToPlay": {
+      "message": "Натисніть «ПОЧАТИ», щоб грати"
+   },
+   "clickToSelectFile": {
+      "message": "Натисніть, щоб вибрати файл"
+   },
+   "clipboardManager": {
+      "message": "Менеджер буфера обміну"
+   },
+   "clipboardManagerDescription": {
+      "message": "Автономний інструмент, що зберігає нещодавно скопійовані текстові фрагменти локально."
+   },
+   "clipboardNote": {
+      "message": "Примітка."
+   },
+   "clipboardPermissionsNote": {
+      "message": "Для належної роботи цей менеджер буфера обміну потребує дозволу на доступ до буфера обміну."
+   },
+   "close": {
+      "message": "Закрити"
+   },
+   "collapse": {
+      "message": "Згорнути"
+   },
+   "colorPicker": {
+      "message": "Вибір кольору"
+   },
+   "colorPickerDescription": {
+      "message": "Вибір кольорів і створення палітр."
+   },
+   "colorPickerTitle": {
+      "message": "Вибір кольору та створення палітри"
+   },
+   "colorSchemes": {
+      "message": "Колірні схеми"
+   },
+   "communication": {
+      "message": "Зв'язок"
+   },
+   "confirmDelete": {
+      "message": "Підтвердити видалення"
+   },
+   "confirmDeleteMessage": {
+      "message": "Ви справді бажаєте видалити цей елемент із буфера обміну?"
+   },
+   "congratulations": {
+      "message": "Вітаємо!"
+   },
+   "conversionLoaded": {
+      "message": "Конвертацію завантажено з історії"
+   },
+   "convert": {
+      "message": "Конвертувати"
+   },
+   "copied": {
+      "message": "Скопійовано!"
+   },
+   "copiedToClipboard": {
+      "message": "Скопійовано в буфер обміну!"
+   },
+   "copiedToClipboardValue": {
+      "message": "{0} скопійовано в буфер обміну!"
+   },
+   "copyBase64": {
+      "message": "Копіювати Base64"
+   },
+   "copyDataOnly": {
+      "message": "Копіювати лише дані"
+   },
+   "copyHex": {
+      "message": "Скопіювати HEX"
+   },
+   "copyHsl": {
+      "message": "Скопіювати HSL"
+   },
+   "copyRgb": {
+      "message": "Скопіювати RGB"
+   },
+   "copyToClipboard": {
+      "message": "Копіювати в буфер"
+   },
+   "copyToClipboardAction": {
+      "message": "Копіювати в буфер"
+   },
+   "cup": {
+      "message": "Чашки"
+   },
+   "currenciesFound": {
+      "message": "Виявлені валюти"
+   },
+   "currentPalette": {
+      "message": "Поточна палітра"
+   },
+   "currentTime": {
+      "message": "Поточний час"
+   },
+   "custom": {
+      "message": "Власні налаштування:"
+   },
+   "customize": {
+      "message": "Налаштування"
+   },
+   "customizeDescription": {
+      "message": "Персоналізуйте браузер, налаштувавши бічну панель відповідно до своїх потреб."
+   },
+   "day": {
+      "message": "Дні"
+   },
+   "daysAgo": {
+      "message": "{0} д. тому"
+   },
+   "deals": {
+      "message": "Пропозиції"
+   },
+   "dealsDescription": {
+      "message": "Скористайтеся найкращими сьогоднішніми знижками — щодня нові вигідні пропозиції!"
+   },
+   "delete": {
+      "message": "Видалити"
+   },
+   "deleteItem": {
+      "message": "Видалити елемент"
+   },
+   "deleteNote": {
+      "message": "Видалити нотатку"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Визначає понад 50 валют і символів"
+   },
+   "disabled": {
+      "message": "Вимкнуто"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Подвійне натискання: автоматичне переміщення карти на базу"
+   },
+   "dragInstruction": {
+      "message": "Перетягування: переміщення карт між стовпцями"
+   },
+   "dstActive": {
+      "message": "Перехід на літній час увімкнено"
+   },
+   "edit": {
+      "message": "Редагувати"
+   },
+   "enabled": {
+      "message": "Увімкнуто"
+   },
+   "energy": {
+      "message": "Енергія"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/натискання: запустити м’яч"
+   },
+   "entertainment": {
+      "message": "Розваги"
+   },
+   "error": {
+      "message": "Помилка"
+   },
+   "errorLoadingNews": {
+      "message": "Помилка під час завантаження новин"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Видих:"
+   },
+   "extShortDesc": {
+      "message": "Розширення бічної панелі браузера"
+   },
+   "extTitle": {
+      "message": "Розширення бічної панелі"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Градуси Фаренгейта"
+   },
+   "failedToCopy": {
+      "message": "Не вдалося скопіювати в буфер обміну"
+   },
+   "failedToLoadNews": {
+      "message": "Не вдалося завантажити новини"
+   },
+   "failedToLoadSettings": {
+      "message": "Не вдалося завантажити налаштування"
+   },
+   "failedToReadClipboard": {
+      "message": "Не вдалося зчитати буфер обміну. Перевірте дозволи."
+   },
+   "failedToResetStats": {
+      "message": "Не вдалося скинути статистику"
+   },
+   "failedToSaveSettings": {
+      "message": "Не вдалося зберегти налаштування"
+   },
+   "failedToUpdateConverter": {
+      "message": "Не вдалось оновити стан конвертера"
+   },
+   "fast": {
+      "message": "Швидко"
+   },
+   "featured": {
+      "message": "Рекомендовано"
+   },
+   "features": {
+      "message": "Функції"
+   },
+   "feetPerSecond": {
+      "message": "Фути на секунду"
+   },
+   "fileName": {
+      "message": "Ім’я файлу:"
+   },
+   "fileSize": {
+      "message": "Розмір файлу:"
+   },
+   "fileSizeBase64": {
+      "message": "Розмір файлу та Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Конвертація тексту й зображень у base64 та розрахунок розміру файлів."
+   },
+   "fileType": {
+      "message": "Тип файлу:"
+   },
+   "finalScore": {
+      "message": "Підсумковий рахунок"
+   },
+   "finance": {
+      "message": "Фінанси"
+   },
+   "flappyBirdDescription": {
+      "message": "Керування пташкою, що має пролітати крізь вузькі проміжки між трубами"
+   },
+   "fluidOunce": {
+      "message": "Рідкі унції"
+   },
+   "focusTimer": {
+      "message": "Таймер фокусування"
+   },
+   "focusTimerDescription": {
+      "message": "Таймер Pomodoro, вправи на дихання та секундомір — усе для зосередженості й продуктивності."
+   },
+   "foot": {
+      "message": "Фути"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Безкоштовна доставка на Amazon"
+   },
+   "from": {
+      "message": "З"
+   },
+   "gallon": {
+      "message": "Галони (США)"
+   },
+   "gameControls": {
+      "message": "Засоби керування грою"
+   },
+   "gameOver": {
+      "message": "Гру завершено"
+   },
+   "gameOverExclamation": {
+      "message": "Гру завершено!"
+   },
+   "gameOverExclamationMark": {
+      "message": "ГРУ ЗАВЕРШЕНО"
+   },
+   "gameOverMessage": {
+      "message": "Гру завершено"
+   },
+   "gameOverStatus": {
+      "message": "Гру завершено"
+   },
+   "gameOverWordWas": {
+      "message": "Гру завершено! Слово було "
+   },
+   "gamePaused": {
+      "message": "Гру призупинено"
+   },
+   "gameReset": {
+      "message": "Гру скинуто"
+   },
+   "gameStats": {
+      "message": "Статистика гри"
+   },
+   "games": {
+      "message": "Ігри"
+   },
+   "gamesDescription": {
+      "message": "Потрібна перерва? Спробуйте наші мініігри — швидкий спосіб розслабитися та перезавантажитися."
+   },
+   "gigabytes": {
+      "message": "ГБ"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Грами"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Здоров’я"
+   },
+   "hectare": {
+      "message": "Гектари"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Найкращий результат"
+   },
+   "highScoreLabel": {
+      "message": "Найкращий результат: "
+   },
+   "history": {
+      "message": "Історія"
+   },
+   "historyCleared": {
+      "message": "Історію очищено"
+   },
+   "hold": {
+      "message": "Затримка:"
+   },
+   "home": {
+      "message": "Головна"
+   },
+   "homeDescription": {
+      "message": "Розумний пошук із бічної панелі — швидко порівнюйте результати пошуку та зручно переглядайте вебсторінки."
+   },
+   "hour": {
+      "message": "Години"
+   },
+   "hoursAgo": {
+      "message": "{0} год тому"
+   },
+   "howToUse": {
+      "message": "Як користуватися"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Дюйми"
+   },
+   "info": {
+      "message": "Інформація"
+   },
+   "inhale": {
+      "message": "Вдих:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Елемент додано в історію буфера обміну"
+   },
+   "itemAlreadyExists": {
+      "message": "Елемент уже є в буфері обміну"
+   },
+   "itemDeleted": {
+      "message": "Елемент видалено"
+   },
+   "itemPinUpdated": {
+      "message": "Статус закріплення елемента оновлено"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} ел."
+   },
+   "justNow": {
+      "message": "Щойно"
+   },
+   "kelvin": {
+      "message": "Кельвіни"
+   },
+   "kilobytes": {
+      "message": "КБ"
+   },
+   "kilogram": {
+      "message": "Кілограми"
+   },
+   "kilometer": {
+      "message": "Кілометри"
+   },
+   "kilometersPerHour": {
+      "message": "Кілометри на годину"
+   },
+   "knot": {
+      "message": "Вузли"
+   },
+   "lap": {
+      "message": "Коло"
+   },
+   "lapNumber": {
+      "message": "Коло {0}"
+   },
+   "lastActivity": {
+      "message": "Остання активність"
+   },
+   "lastModified": {
+      "message": "Востаннє змінено:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Стрілки вліво/вправо: перемістити платформу"
+   },
+   "length": {
+      "message": "Довжина"
+   },
+   "level": {
+      "message": "Рівень"
+   },
+   "levelComplete": {
+      "message": "Завершено!"
+   },
+   "levelCompleteStatus": {
+      "message": "Рівень пройдено!"
+   },
+   "levelReady": {
+      "message": "Готово!"
+   },
+   "lifestyle": {
+      "message": "Спосіб життя"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Низьке споживання ресурсів і швидка робота"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Літри"
+   },
+   "lives": {
+      "message": "Життя"
+   },
+   "loading": {
+      "message": "Завантаження..."
+   },
+   "loadingNews": {
+      "message": "Завантаження новин..."
+   },
+   "locationSeparator": {
+      "message": " – "
+   },
+   "loop": {
+      "message": "Циклічний таймер (фокус → перерва)"
+   },
+   "loopTimer": {
+      "message": "Циклічний таймер (фокус → перерва)"
+   },
+   "mainMenu": {
+      "message": "Головне меню"
+   },
+   "maxFileSize": {
+      "message": "Максимальний розмір файлу: 10 МБ"
+   },
+   "megabytes": {
+      "message": "МБ"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Метри"
+   },
+   "metersPerSecond": {
+      "message": "Метри на секунду"
+   },
+   "mile": {
+      "message": "Милі"
+   },
+   "milesPerHour": {
+      "message": "Милі на годину"
+   },
+   "milliliter": {
+      "message": "Мілілітри"
+   },
+   "millimeter": {
+      "message": "Міліметри"
+   },
+   "minesweeperDescription": {
+      "message": "Класична головоломка, де потрібно уникати прихованих мін"
+   },
+   "minute": {
+      "message": "Хвилини"
+   },
+   "minutes": {
+      "message": "хв"
+   },
+   "minutesAgo": {
+      "message": "{0} хв тому"
+   },
+   "month": {
+      "message": "Місяці"
+   },
+   "moreDeals": {
+      "message": "Більше пропозицій"
+   },
+   "moreNews": {
+      "message": "Більше новин"
+   },
+   "moves": {
+      "message": "Ходи"
+   },
+   "music": {
+      "message": "Музика"
+   },
+   "myWebsites": {
+      "message": "МОЇ САЙТИ"
+   },
+   "never": {
+      "message": "Ніколи"
+   },
+   "newBestTime": {
+      "message": "НОВИЙ НАЙКРАЩИЙ ЧАС!"
+   },
+   "newNote": {
+      "message": "Нова нотатка"
+   },
+   "news": {
+      "message": "Новини"
+   },
+   "newsDescription": {
+      "message": "Отримуйте останні новини та популярні історії з усього світу."
+   },
+   "nextLevel": {
+      "message": "Наступний рівень"
+   },
+   "noClipboardItems": {
+      "message": "Даних буфера обміну не виявлено."
+   },
+   "noMoveToUndo": {
+      "message": "Немає ходу для скасування."
+   },
+   "noNotesFound": {
+      "message": "Не знайдено нотаток, що відповідають запиту"
+   },
+   "noNotesYet": {
+      "message": "Нотаток поки що немає"
+   },
+   "noTimezonesFound": {
+      "message": "Не знайдено часових поясів для"
+   },
+   "normal": {
+      "message": "Нормально"
+   },
+   "notEnoughLetters": {
+      "message": "Недостатньо літер"
+   },
+   "notes": {
+      "message": "Примітки"
+   },
+   "notesDescription": {
+      "message": "Швидко фіксуйте свої думки! Записуйте ідеї та створюйте списки з легкістю."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Ліворуч"
+   },
+   "onTheRight": {
+      "message": "Праворуч"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Унції"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: пауза / продовження гри"
+   },
+   "paletteName": {
+      "message": "Назва палітри"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Вставити з буфера обміну"
+   },
+   "pause": {
+      "message": "Пауза"
+   },
+   "paused": {
+      "message": "ПАУЗА"
+   },
+   "pausedStatus": {
+      "message": "ПАУЗА"
+   },
+   "pinItem": {
+      "message": "Закріпити елемент"
+   },
+   "pint": {
+      "message": "Пінти"
+   },
+   "playAgain": {
+      "message": "Грати ще раз"
+   },
+   "playing": {
+      "message": "Гра триває"
+   },
+   "pound": {
+      "message": "Фунти"
+   },
+   "powerUps": {
+      "message": "Підсилення"
+   },
+   "precision": {
+      "message": "Точність"
+   },
+   "pressSpaceToResume": {
+      "message": "Натисніть пробіл або «Відновити», щоб продовжити."
+   },
+   "pressure": {
+      "message": "Тиск"
+   },
+   "preview": {
+      "message": "Попередній перегляд"
+   },
+   "published": {
+      "message": "Опубліковано"
+   },
+   "quart": {
+      "message": "Кварти"
+   },
+   "ready": {
+      "message": "Можна грати"
+   },
+   "realtimeConversion": {
+      "message": "Конвертація в реальному часі за наведення"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Видалити"
+   },
+   "removeTimezone": {
+      "message": "Видалити"
+   },
+   "reset": {
+      "message": "Скинути"
+   },
+   "resetGame": {
+      "message": "Скинути гру"
+   },
+   "resetStatistics": {
+      "message": "Скинути статистику"
+   },
+   "restart": {
+      "message": "Перезапустити"
+   },
+   "restartInstruction": {
+      "message": "Перезапустити: почати нову гру"
+   },
+   "resume": {
+      "message": "Відновити"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Зберегти палітру"
+   },
+   "savedPalettes": {
+      "message": "Збережені палітри"
+   },
+   "score": {
+      "message": "Рахунок"
+   },
+   "search": {
+      "message": "Введіть пошуковий запит"
+   },
+   "searchClipboardItems": {
+      "message": "Пошук даних буфера обміну..."
+   },
+   "searchForCity": {
+      "message": "Пошук міста"
+   },
+   "searchForNote": {
+      "message": "Введіть пошуковий запит"
+   },
+   "searchTimezone": {
+      "message": "Пошук часового поясу..."
+   },
+   "second": {
+      "message": "Секунди"
+   },
+   "send": {
+      "message": "Надіслати"
+   },
+   "settings": {
+      "message": "Налаштування"
+   },
+   "showTooltips": {
+      "message": "Показувати підказки з конвертацією"
+   },
+   "sidePanelPosition": {
+      "message": "РОЗТАШУВАННЯ БІЧНОЇ ПАНЕЛІ"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Повільно"
+   },
+   "smartConverterDescription": {
+      "message": "Автоматично визначає позначення валют на вебсторінках і показує конвертовані суми в разі наведення. Працює на будь-якому сайті з інформацією про ціни."
+   },
+   "smartConverterDisabled": {
+      "message": "Інтелектуальний конвертер одиниць вимкнено"
+   },
+   "smartConverterEnabled": {
+      "message": "Інтелектуальний конвертер одиниць увімкнено"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Інтелектуальний конвертер одиниць"
+   },
+   "snakeDescription": {
+      "message": "Класична гра «Змійка» із сучасними можливостями"
+   },
+   "social": {
+      "message": "Соціальні мережі"
+   },
+   "solitaireDescription": {
+      "message": "Класичний пасьянс «Косинка»"
+   },
+   "soundCues": {
+      "message": "Звукові сигнали"
+   },
+   "soundNotifications": {
+      "message": "Звукові сповіщення"
+   },
+   "spaceInstruction": {
+      "message": "Пробіл: пауза / продовження гри"
+   },
+   "speed": {
+      "message": "Швидкість"
+   },
+   "speedCategory": {
+      "message": "Швидкість"
+   },
+   "sponsored": {
+      "message": "Спонсорський вміст"
+   },
+   "sports": {
+      "message": "Спорт"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Квадратні сантиметри"
+   },
+   "squareFoot": {
+      "message": "Квадратні фути"
+   },
+   "squareInch": {
+      "message": "Квадратні дюйми"
+   },
+   "squareKilometer": {
+      "message": "Квадратні кілометри"
+   },
+   "squareMeter": {
+      "message": "Квадратні метри"
+   },
+   "standardTime": {
+      "message": "Стандартний час"
+   },
+   "start": {
+      "message": "Почати"
+   },
+   "statistics": {
+      "message": "Статистика"
+   },
+   "statisticsReset": {
+      "message": "Статистику скинуто"
+   },
+   "step1": {
+      "message": "1. Увімкніть інтелектуальний конвертер одиниць за допомогою перемикача вгорі."
+   },
+   "step2": {
+      "message": "2. Перейдіть на будь-який сайт із сумами у валютах (як-от магазини, новини)."
+   },
+   "step3": {
+      "message": "3. Наведіть вказівник миші на виявлені суми у валюті, щоб побачити конвертацію у вашу базову валюту."
+   },
+   "step4": {
+      "message": "4. Після виявлення сум у валюті їх буде виділено пунктирною рамкою."
+   },
+   "stone": {
+      "message": "Стоуни"
+   },
+   "stopwatchMode": {
+      "message": "Секундомір"
+   },
+   "supportsFormats": {
+      "message": "Підтримка кількох форматів чисел"
+   },
+   "swap": {
+      "message": "Поміняти місцями"
+   },
+   "switchUnits": {
+      "message": "Змінити одиниці"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Температура"
+   },
+   "testConversionTriggered": {
+      "message": "Тест конвертації активовано — перевірте будь-яку вебсторінку із сумами у валюті!"
+   },
+   "testConverter": {
+      "message": "Тест конвертера"
+   },
+   "tetrisDescription": {
+      "message": "Класична гра-головоломка зі складанням блоків"
+   },
+   "time": {
+      "message": "Час"
+   },
+   "timeDuration": {
+      "message": "Час"
+   },
+   "timerRootNotFound": {
+      "message": "Не вдалося знайти кореневий елемент для таймера. Переконайтеся, що у файлі timer.html є елемент з ідентифікатором «root»."
+   },
+   "to": {
+      "message": "У"
+   },
+   "toggleMode": {
+      "message": "Перемкнути темний/світлий режим"
+   },
+   "ton": {
+      "message": "Тонни"
+   },
+   "tooltipsDisabled": {
+      "message": "Підказки вимкнено"
+   },
+   "tooltipsEnabled": {
+      "message": "Підказки ввімкнено"
+   },
+   "topNews": {
+      "message": "Головні новини"
+   },
+   "totalConversions": {
+      "message": "Усього конвертацій"
+   },
+   "travel": {
+      "message": "Подорожі"
+   },
+   "typeMessage": {
+      "message": "Введіть повідомлення..."
+   },
+   "undo": {
+      "message": "Скасувати"
+   },
+   "undoDisabled": {
+      "message": "Функцію скасування вимкнено."
+   },
+   "undoInstruction": {
+      "message": "Скасувати: скасувати останній хід"
+   },
+   "unitConverter": {
+      "message": "Конвертер одиниць вимірювання"
+   },
+   "unitConverterDescription": {
+      "message": "Універсальний конвертер одиниць вимірювання, оптимізований для компактного вертикального інтерфейсу та роботи в автономному режимі."
+   },
+   "unitConverterRootNotFound": {
+      "message": "Не вдалося знайти кореневий елемент для конвертера одиниць. Переконайтеся, що у файлі unit-converter.html є елемент з ідентифікатором «root»."
+   },
+   "unknown": {
+      "message": "Невідомо"
+   },
+   "unpinItem": {
+      "message": "Відкріпити елемент"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Незакріплені елементи видалено"
+   },
+   "useAsPalette": {
+      "message": "Використати як палітру"
+   },
+   "useClipboardPaste": {
+      "message": "Скористайтеся кнопкою «Вставити з буфера обміну», щоб додати елементи в історію."
+   },
+   "utcOffset": {
+      "message": "Різниця із всесвітнім координованим часом (UTC)"
+   },
+   "utilities": {
+      "message": "Інструменти"
+   },
+   "utilitiesDescription": {
+      "message": "Швидкий доступ до практичних інструментів, які спрощують виконання завдань і підвищують продуктивність."
+   },
+   "utility": {
+      "message": "Інструмент"
+   },
+   "video": {
+      "message": "Відео"
+   },
+   "volume": {
+      "message": "Об’єм"
+   },
+   "wallCollision": {
+      "message": "Зіткнення зі стіною"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: альтернативні засоби керування"
+   },
+   "weather": {
+      "message": "Погода"
+   },
+   "week": {
+      "message": "Тижні"
+   },
+   "weight": {
+      "message": "Вага"
+   },
+   "welcomeToChat": {
+      "message": "Ласкаво просимо до чату!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Відгадування слова з 5 літер за 6 спроб"
+   },
+   "worksOnAllSites": {
+      "message": "Працює на всіх сайтах"
+   },
+   "worldClock": {
+      "message": "Світовий годинник"
+   },
+   "worldClockDescription": {
+      "message": "Перегляд часу в різних часових поясах."
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Ярди"
+   },
+   "year": {
+      "message": "Роки"
+   },
+   "youWin": {
+      "message": "ВИ ПЕРЕМОГЛИ!"
+   },
+   "youWon": {
+      "message": "Ви перемогли!"
+   },
+   "youWonHeart": {
+      "message": "Ви перемогли! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

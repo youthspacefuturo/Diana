@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "쿠키 동의 해결됨"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "쿠키 동의 배너 및 팝업을 자동으로 처리합니다"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "쿠키 동의 관리자"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "이 페이지를 변경하려면 static/options.html을 편집하십시오!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "옵션 페이지"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "피드백 보내기"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "쿠키 동의 관리자가 꺼져 있습니다"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "쿠키 동의 관리자가 켜져 있습니다"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "해결된 쿠키 배너: $COUNT$개",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

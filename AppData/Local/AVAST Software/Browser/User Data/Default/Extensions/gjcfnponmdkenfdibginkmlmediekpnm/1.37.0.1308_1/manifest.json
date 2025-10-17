@@ -1,0 +1,46 @@
+{
+   "action": {
+      "default_icon": "img/icons/icon16.png",
+      "default_title": "__MSG_ExtName__"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "all_frames": false,
+      "js": [ "webstore.js" ],
+      "matches": [ "https://chrome.google.com/webstore/*" ],
+      "run_at": "document_start"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "default-src 'self'; connect-src https://dev-content.securebrowser.com https://beta-content.securebrowser.com https://content.securebrowser.com https://dev-config.avast.securebrowser.com https://dev-config.avg.securebrowser.com https://dev-config.norton.securebrowser.com https://dev-config.avira.securebrowser.com https://dev-config.ccleaner.securebrowser.com https://beta-config.avast.securebrowser.com https://beta-config.avg.securebrowser.com https://beta-config.norton.securebrowser.com https://beta-config.avira.securebrowser.com https://beta-config.ccleaner.securebrowser.com https://config.avast.securebrowser.com https://config.avg.securebrowser.com https://config.norton.securebrowser.com https://config.avira.securebrowser.com https://config.ccleaner.securebrowser.com; script-src 'self'; font-src * data:; style-src 'self'; frame-src https://onboarding.avastbrowser.com/ https://beta-onboarding.avastbrowser.com/ https://dev-onboarding.avastbrowser.com/ https://onboarding.avgbrowser.com/ https://beta-onboarding.avgbrowser.com/ https://dev-onboarding.avgbrowser.com/ https://onboarding.ccleanerbrowser.com/ https://beta-onboarding.ccleanerbrowser.com/ https://dev-onboarding.ccleanerbrowser.com/ https://dev-onboarding.avast.securebrowser.com/ https://dev-onboarding.avg.securebrowser.com/ https://dev-onboarding.norton.securebrowser.com/ https://dev-onboarding.avira.securebrowser.com/ https://dev-onboarding.ccleaner.securebrowser.com/ https://beta-onboarding.avast.securebrowser.com/ https://beta-onboarding.avg.securebrowser.com/ https://beta-onboarding.norton.securebrowser.com/ https://beta-onboarding.avira.securebrowser.com/ https://beta-onboarding.ccleaner.securebrowser.com/ https://onboarding.avast.securebrowser.com/ https://onboarding.avg.securebrowser.com/ https://onboarding.norton.securebrowser.com/ https://onboarding.avira.securebrowser.com/ https://onboarding.ccleaner.securebrowser.com/; child-src https://onboarding.avastbrowser.com/ https://beta-onboarding.avastbrowser.com/ https://dev-onboarding.avastbrowser.com/ https://onboarding.avgbrowser.com/ https://beta-onboarding.avgbrowser.com/ https://dev-onboarding.avgbrowser.com/ https://onboarding.ccleanerbrowser.com/ https://beta-onboarding.ccleanerbrowser.com/ https://dev-onboarding.ccleanerbrowser.com/ https://dev-onboarding.avast.securebrowser.com/ https://dev-onboarding.avg.securebrowser.com/ https://dev-onboarding.norton.securebrowser.com/ https://dev-onboarding.avira.securebrowser.com/ https://dev-onboarding.ccleaner.securebrowser.com/ https://beta-onboarding.avast.securebrowser.com/ https://beta-onboarding.avg.securebrowser.com/ https://beta-onboarding.norton.securebrowser.com/ https://beta-onboarding.avira.securebrowser.com/ https://beta-onboarding.ccleaner.securebrowser.com/ https://onboarding.avast.securebrowser.com/ https://onboarding.avg.securebrowser.com/ https://onboarding.norton.securebrowser.com/ https://onboarding.avira.securebrowser.com/ https://onboarding.ccleaner.securebrowser.com"
+   },
+   "default_locale": "en",
+   "description": "__MSG_ExtShortDesc__",
+   "externally_connectable": {
+      "ids": [ "lcnkbjkhidiiddemagoiomgenlachkfm", "jfijboeaeajnoejbcdbhejlnmhepeige" ],
+      "matches": [ "https://onboarding.avastbrowser.com/*", "https://beta-onboarding.avastbrowser.com/*", "https://dev-onboarding.avastbrowser.com/*", "https://onboarding.avgbrowser.com/*", "https://beta-onboarding.avgbrowser.com/*", "https://dev-onboarding.avgbrowser.com/*", "https://onboarding.ccleanerbrowser.com/*", "https://beta-onboarding.ccleanerbrowser.com/*", "https://dev-onboarding.ccleanerbrowser.com/*", "https://dev-onboarding.avast.securebrowser.com/*", "https://dev-onboarding.avg.securebrowser.com/*", "https://dev-onboarding.norton.securebrowser.com/*", "https://dev-onboarding.avira.securebrowser.com/*", "https://dev-onboarding.ccleaner.securebrowser.com/*", "https://beta-onboarding.avast.securebrowser.com/*", "https://beta-onboarding.avg.securebrowser.com/*", "https://beta-onboarding.norton.securebrowser.com/*", "https://beta-onboarding.avira.securebrowser.com/*", "https://beta-onboarding.ccleaner.securebrowser.com/*", "https://onboarding.avast.securebrowser.com/*", "https://onboarding.avg.securebrowser.com/*", "https://onboarding.norton.securebrowser.com/*", "https://onboarding.avira.securebrowser.com/*", "https://onboarding.ccleaner.securebrowser.com/*" ]
+   },
+   "host_permissions": [ "*://*/*" ],
+   "icons": {
+      "128": "img/icons/icon128.png",
+      "16": "img/icons/icon16.png",
+      "48": "img/icons/icon48.png"
+   },
+   "incognito": "split",
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvNUhT8/5lI0jgIHkW5TTLrjQIUUQH422BZpQSQIaY5v9oSpXPrqR6/ArjzXHYFn1XGO/Re1wVrLvBN+gOclgT2XA9doCX2rQWqXC5s7CQppGBZq5BtPL/AQZ73JlNYy2cwHNyFpGP8+E6LPxz5bgxPtp02NZE6rGhnA0oimhfiQ//GuS9LI9ww+eu2Kfz69GhdRR4Efdz/kRtRpVPfz0r6FaD0JSA0ZUBxUxQhV7WhQOzRTtThTTmz9ZzP94Kz1ggfh8YkhA5R9G3//znqiFfK/dP1t1rEvFLDYIh63PFdEp00wC8fnbfZ7sq2XfUMKHUgbUcpSED1WoBzlyav6jOQIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_ExtName__",
+   "permissions": [ "management", "tabs", "storage", "notifications", "unlimitedStorage", "webNavigation", "webRequest", "scripting", "nativeMessaging", "alarms", "contextMenus" ],
+   "version": "1.37.0.1308",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "popup.*", "img/logos/*" ]
+   }, {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "devTools.*" ]
+   }, {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "img/devTools/*" ]
+   } ]
+}

@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Slå sammen brikker for å nå 2048-brikken"
+   },
+   "acre": {
+      "message": "Acre"
+   },
+   "addNewNote": {
+      "message": "Legg til nytt notat"
+   },
+   "addTimezone": {
+      "message": "Legg til tidssone"
+   },
+   "addToPalette": {
+      "message": "Legg til i palett"
+   },
+   "addWebsiteLink": {
+      "message": "Legg til nettstedkobling"
+   },
+   "allItemsCleared": {
+      "message": "Alle elementer slettet"
+   },
+   "alreadyAdded": {
+      "message": "Allerede lagt til"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Område"
+   },
+   "arrowKeysInstruction": {
+      "message": "Piltaster: Kontroller slangens retning"
+   },
+   "autos": {
+      "message": "Bil"
+   },
+   "back": {
+      "message": "Tilbake"
+   },
+   "base64DataPlaceholder": {
+      "message": "Base64-kodede data vil vises her..."
+   },
+   "base64EncodedData": {
+      "message": "Base64-kodede data:"
+   },
+   "baseCurrency": {
+      "message": "Basisvaluta"
+   },
+   "baseCurrencyChanged": {
+      "message": "Basevaluta endret til {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Klassisk arkadespill der du må ødelegge mursteiner"
+   },
+   "breathingMode": {
+      "message": "Pusting"
+   },
+   "browser2048": {
+      "message": "2048 i nettleseren"
+   },
+   "browserBrickBreaker": {
+      "message": "Brick Breaker i nettleseren"
+   },
+   "browserFlappyBird": {
+      "message": "Flappy Bird i nettleseren"
+   },
+   "browserMinesweeper": {
+      "message": "Minesweeper i nettleseren"
+   },
+   "browserSnake": {
+      "message": "Snake i nettleseren"
+   },
+   "browserSolitaire": {
+      "message": "Kabal i nettleseren"
+   },
+   "browserTetris": {
+      "message": "Tetris i nettleseren"
+   },
+   "browserWordle": {
+      "message": "Wordle i nettleseren"
+   },
+   "by": {
+      "message": "Av "
+   },
+   "bytes": {
+      "message": "Byte"
+   },
+   "calculator": {
+      "message": "Kalkulator"
+   },
+   "calculatorDescription": {
+      "message": "En enkel kalkulator med grunnleggende aritmetiske funksjoner og minnefunksjoner"
+   },
+   "calculatorRootNotFound": {
+      "message": "Kunne ikke finne rotelementet for kalkulator. Sørger for at et element med ID «rot» eksisterer i calculator.html."
+   },
+   "cancel": {
+      "message": "Avbryt"
+   },
+   "celsius": {
+      "message": "Celsius"
+   },
+   "centimeter": {
+      "message": "Centimeter"
+   },
+   "chat": {
+      "message": "Nettprat"
+   },
+   "clear": {
+      "message": "Fjern"
+   },
+   "clearAllItems": {
+      "message": "Fjern alle elementer"
+   },
+   "clearHistory": {
+      "message": "Tøm logg"
+   },
+   "clearUnpinnedItems": {
+      "message": "Fjern løsnede elementer"
+   },
+   "clickInstruction": {
+      "message": "Klikk: Velg of flytt kort"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Klikk eller bruk mellomromstasten for å bla"
+   },
+   "clickStartToPlay": {
+      "message": "Klikk START for å spille"
+   },
+   "clickToSelectFile": {
+      "message": "Klikk for å velge en fil"
+   },
+   "clipboardManager": {
+      "message": "Administrering av utklippstavle"
+   },
+   "clipboardManagerDescription": {
+      "message": "Et offlineverktøy for utklippstavle som lagrer nylig kopierte tekstutdrag lokalt"
+   },
+   "clipboardNote": {
+      "message": "Merk:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Dette administrasjonsverktøyet for utklippstavle krever tillatelser for utklippstavle for å fungere ordentlig."
+   },
+   "close": {
+      "message": "Lukk"
+   },
+   "collapse": {
+      "message": "Skjul"
+   },
+   "colorPicker": {
+      "message": "Fargevelger"
+   },
+   "colorPickerDescription": {
+      "message": "Velg farger og opprett paletter"
+   },
+   "colorPickerTitle": {
+      "message": "Fargevelger og palettskaper"
+   },
+   "colorSchemes": {
+      "message": "Fargeskjemaer"
+   },
+   "communication": {
+      "message": "Kommunikasjon"
+   },
+   "confirmDelete": {
+      "message": "Bekreft sletting"
+   },
+   "confirmDeleteMessage": {
+      "message": "Er du sikker på at du vil slette dette utklippstavlelementet?"
+   },
+   "congratulations": {
+      "message": "Gratulerer!"
+   },
+   "conversionLoaded": {
+      "message": "Konvertering lastet inn fra historikk"
+   },
+   "convert": {
+      "message": "Konverter"
+   },
+   "copied": {
+      "message": "Kopiert!"
+   },
+   "copiedToClipboard": {
+      "message": "Kopiert til utklippstavle!"
+   },
+   "copiedToClipboardValue": {
+      "message": "Kopiert {0} til utklippstavlen!"
+   },
+   "copyBase64": {
+      "message": "Kopier Base64"
+   },
+   "copyDataOnly": {
+      "message": "Kopier kun data"
+   },
+   "copyHex": {
+      "message": "Kopier HEX"
+   },
+   "copyHsl": {
+      "message": "Kopier HSL"
+   },
+   "copyRgb": {
+      "message": "Kopier RGB"
+   },
+   "copyToClipboard": {
+      "message": "Kopier til utklippstavlen"
+   },
+   "copyToClipboardAction": {
+      "message": "Kopier til utklippstavlen"
+   },
+   "cup": {
+      "message": "Cup"
+   },
+   "currenciesFound": {
+      "message": "Valutaer funnet"
+   },
+   "currentPalette": {
+      "message": "Gjeldende palett"
+   },
+   "currentTime": {
+      "message": "Aktuell tid"
+   },
+   "custom": {
+      "message": "Tilpasset:"
+   },
+   "customize": {
+      "message": "Tilpass"
+   },
+   "customizeDescription": {
+      "message": "Gjør nettleseren til din egen – tilpass sidepanelet så det matcher din stil."
+   },
+   "day": {
+      "message": "Dag"
+   },
+   "daysAgo": {
+      "message": "{0} d siden"
+   },
+   "deals": {
+      "message": "Avtaler"
+   },
+   "dealsDescription": {
+      "message": "Få dagens beste tilbud og spar masse – sjekk ut nye tilbud hver dag."
+   },
+   "delete": {
+      "message": "Slett"
+   },
+   "deleteItem": {
+      "message": "Slett element"
+   },
+   "deleteNote": {
+      "message": "Slett notat"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Oppdagerer over 50 valutaer og symboler"
+   },
+   "disabled": {
+      "message": "Deaktivert"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Dobbeltklikk: Flytt kort automatisk til grunnlaget"
+   },
+   "dragInstruction": {
+      "message": "Dra: Flytt kort mellom kolonner"
+   },
+   "dstActive": {
+      "message": "DST aktiv"
+   },
+   "edit": {
+      "message": "Rediger"
+   },
+   "enabled": {
+      "message": "Aktivert"
+   },
+   "energy": {
+      "message": "Energi"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/klikk: Skyt ball"
+   },
+   "entertainment": {
+      "message": "Underholdning"
+   },
+   "error": {
+      "message": "Feil"
+   },
+   "errorLoadingNews": {
+      "message": "Feil ved lasting av nyheter"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Pust ut:"
+   },
+   "extShortDesc": {
+      "message": "Utvidelse av nettleserens sidepanel"
+   },
+   "extTitle": {
+      "message": "Utvidelse av sidepanel"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Fahrenheit"
+   },
+   "failedToCopy": {
+      "message": "Kunne ikke kopiere til utklippstavlen"
+   },
+   "failedToLoadNews": {
+      "message": "Kunne ikke laste inn nyheter"
+   },
+   "failedToLoadSettings": {
+      "message": "Kunne ikke laste inn innstillinger"
+   },
+   "failedToReadClipboard": {
+      "message": "Kunne ikke lese utklippstavle. Sjekk tillatelser."
+   },
+   "failedToResetStats": {
+      "message": "Kunne ikke tilbakestille statistikk"
+   },
+   "failedToSaveSettings": {
+      "message": "Kunne ikke lagre innstillinger"
+   },
+   "failedToUpdateConverter": {
+      "message": "Kunne ikke oppdatere konverterstatus"
+   },
+   "fast": {
+      "message": "Rask"
+   },
+   "featured": {
+      "message": "Utvalgt"
+   },
+   "features": {
+      "message": "Funksjoner"
+   },
+   "feetPerSecond": {
+      "message": "Fot/sekund"
+   },
+   "fileName": {
+      "message": "Filnavn:"
+   },
+   "fileSize": {
+      "message": "Filstørrelse:"
+   },
+   "fileSizeBase64": {
+      "message": "Filsørrelse og Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Konverter tekst og bilder til base64 og regn ut filstørrelser"
+   },
+   "fileType": {
+      "message": "Filtype:"
+   },
+   "finalScore": {
+      "message": "Endelig poengsum"
+   },
+   "finance": {
+      "message": "Økonomi"
+   },
+   "flappyBirdDescription": {
+      "message": "Naviger en fugl gjennom smale røråpninger"
+   },
+   "fluidOunce": {
+      "message": "Fluid Ounce"
+   },
+   "focusTimer": {
+      "message": "Fokustidtaker"
+   },
+   "focusTimerDescription": {
+      "message": "Pomodoro-tidtaker, pusteveiledning og stoppeklokke for produktivitet og mindfulness"
+   },
+   "foot": {
+      "message": "Foot"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Gratis forsendelse hos Amazon"
+   },
+   "from": {
+      "message": "Fra"
+   },
+   "gallon": {
+      "message": "Gallon (US)"
+   },
+   "gameControls": {
+      "message": "Spillkontroll"
+   },
+   "gameOver": {
+      "message": "Spill slutt"
+   },
+   "gameOverExclamation": {
+      "message": "Spill slutt!"
+   },
+   "gameOverExclamationMark": {
+      "message": "SPILL SLUTT"
+   },
+   "gameOverMessage": {
+      "message": "Spill slutt"
+   },
+   "gameOverStatus": {
+      "message": "Spill slutt"
+   },
+   "gameOverWordWas": {
+      "message": "Spill slutt! Ordet var "
+   },
+   "gamePaused": {
+      "message": "Spill midlertidig stoppet"
+   },
+   "gameReset": {
+      "message": "Tilbakestill spill"
+   },
+   "gameStats": {
+      "message": "Spillstatistikk"
+   },
+   "games": {
+      "message": "Spill"
+   },
+   "gamesDescription": {
+      "message": "Trenger du en pause? Prøv ut minispillene våre for en rask, avslappende aktivitet."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gram"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Helse"
+   },
+   "hectare": {
+      "message": "Hektar"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Høyeste poengsum"
+   },
+   "highScoreLabel": {
+      "message": "Høy poengsum: "
+   },
+   "history": {
+      "message": "Logg"
+   },
+   "historyCleared": {
+      "message": "Historikk slettet"
+   },
+   "hold": {
+      "message": "Hold:"
+   },
+   "home": {
+      "message": "Hjem"
+   },
+   "homeDescription": {
+      "message": "Søk smartere fra sidepanelet – sammenlign raskt søkeresultater og utforsk nettet med ro i sjelen."
+   },
+   "hour": {
+      "message": "Time"
+   },
+   "hoursAgo": {
+      "message": "{0} t siden"
+   },
+   "howToUse": {
+      "message": "Slik bruker du"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Inch"
+   },
+   "info": {
+      "message": "Informasjon"
+   },
+   "inhale": {
+      "message": "Pust inn:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Element lagt til i utklippstavlens historikk"
+   },
+   "itemAlreadyExists": {
+      "message": "Element eksisterer allerede i utklippstavlen"
+   },
+   "itemDeleted": {
+      "message": "Element slettet"
+   },
+   "itemPinUpdated": {
+      "message": "Status for feste av element oppdatert"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} elementer"
+   },
+   "justNow": {
+      "message": "Nå nettopp"
+   },
+   "kelvin": {
+      "message": "Kelvin"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilogram"
+   },
+   "kilometer": {
+      "message": "Kilometer"
+   },
+   "kilometersPerHour": {
+      "message": "Kilometer/time"
+   },
+   "knot": {
+      "message": "Knop"
+   },
+   "lap": {
+      "message": "Rundetid"
+   },
+   "lapNumber": {
+      "message": "Rundetid {0}"
+   },
+   "lastActivity": {
+      "message": "Siste aktivitet"
+   },
+   "lastModified": {
+      "message": "Sist endret:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Pil venstre/høyre: Flytt racket"
+   },
+   "length": {
+      "message": "Lengde"
+   },
+   "level": {
+      "message": "Nivå"
+   },
+   "levelComplete": {
+      "message": "Fullført!"
+   },
+   "levelCompleteStatus": {
+      "message": "Nivå fullført!"
+   },
+   "levelReady": {
+      "message": "Klar!"
+   },
+   "lifestyle": {
+      "message": "Livsstil"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Lett og rask"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Liter"
+   },
+   "lives": {
+      "message": "Liv"
+   },
+   "loading": {
+      "message": "Laster inn …"
+   },
+   "loadingNews": {
+      "message": "Laster inn nyheter ..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Loop Timer (Fokus → Pause)"
+   },
+   "loopTimer": {
+      "message": "Loop Timer (Fokus → Pause)"
+   },
+   "mainMenu": {
+      "message": "Hovedmeny"
+   },
+   "maxFileSize": {
+      "message": "Maksimal filstørrelse: 10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Meter"
+   },
+   "metersPerSecond": {
+      "message": "Meter/sekund"
+   },
+   "mile": {
+      "message": "Mile"
+   },
+   "milesPerHour": {
+      "message": "Miles/time"
+   },
+   "milliliter": {
+      "message": "Milliliter"
+   },
+   "millimeter": {
+      "message": "Millimeter"
+   },
+   "minesweeperDescription": {
+      "message": "Klassisk puslespill der du unngår skjulte miner"
+   },
+   "minute": {
+      "message": "Minutt"
+   },
+   "minutes": {
+      "message": "minutter"
+   },
+   "minutesAgo": {
+      "message": "{0} min siden"
+   },
+   "month": {
+      "message": "Måned"
+   },
+   "moreDeals": {
+      "message": "Flere tilbud"
+   },
+   "moreNews": {
+      "message": "Flere nyheter"
+   },
+   "moves": {
+      "message": "Bevegelser"
+   },
+   "music": {
+      "message": "Musikk"
+   },
+   "myWebsites": {
+      "message": "MINE NETTSTEDER"
+   },
+   "never": {
+      "message": "Aldri"
+   },
+   "newBestTime": {
+      "message": "NY REKORTTID!"
+   },
+   "newNote": {
+      "message": "Nytt notat"
+   },
+   "news": {
+      "message": "Nyheter"
+   },
+   "newsDescription": {
+      "message": "Få de siste nyhetene og populære historiene fra rundt i verden."
+   },
+   "nextLevel": {
+      "message": "Neste nivå"
+   },
+   "noClipboardItems": {
+      "message": "Ingen utklippstavleelementer funnet."
+   },
+   "noMoveToUndo": {
+      "message": "Ingen trekk å angre."
+   },
+   "noNotesFound": {
+      "message": "Ingen notat funnet som matcher"
+   },
+   "noNotesYet": {
+      "message": "Ingen notater ennå"
+   },
+   "noTimezonesFound": {
+      "message": "Ingen tidssoner funnet for"
+   },
+   "normal": {
+      "message": "Normal"
+   },
+   "notEnoughLetters": {
+      "message": "Ikke nok bokstaver"
+   },
+   "notes": {
+      "message": "Merknader"
+   },
+   "notesDescription": {
+      "message": "Fang opp tankene dine umiddelbart! Skriv enkelt ned idéer og opprett lister."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "På venstre side"
+   },
+   "onTheRight": {
+      "message": "På høyre side"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Ounce"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: Pause/fortsett spill"
+   },
+   "paletteName": {
+      "message": "Palettnavn"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Lim inn fra utklippstavle"
+   },
+   "pause": {
+      "message": "Sett på pause"
+   },
+   "paused": {
+      "message": "MIDLERTIDIG STOPPET"
+   },
+   "pausedStatus": {
+      "message": "MIDLERTIDIG STOPPET"
+   },
+   "pinItem": {
+      "message": "Fest element"
+   },
+   "pint": {
+      "message": "Pint"
+   },
+   "playAgain": {
+      "message": "Spill på nytt"
+   },
+   "playing": {
+      "message": "Spiller"
+   },
+   "pound": {
+      "message": "Pound"
+   },
+   "powerUps": {
+      "message": "Powerups"
+   },
+   "precision": {
+      "message": "Presisjon"
+   },
+   "pressSpaceToResume": {
+      "message": "Trykk på mellomrom eller klikk start for å fortsette"
+   },
+   "pressure": {
+      "message": "Trykk"
+   },
+   "preview": {
+      "message": "Forhåndsvisning"
+   },
+   "published": {
+      "message": "Publisert"
+   },
+   "quart": {
+      "message": "Quart"
+   },
+   "ready": {
+      "message": "Klar til å spille"
+   },
+   "realtimeConversion": {
+      "message": "Konvertering i sanntid ved å holde musepekeren over"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Fjern"
+   },
+   "removeTimezone": {
+      "message": "Fjern"
+   },
+   "reset": {
+      "message": "Tilbakestill"
+   },
+   "resetGame": {
+      "message": "Tilbakestill spill"
+   },
+   "resetStatistics": {
+      "message": "Tilbakestill statistikk"
+   },
+   "restart": {
+      "message": "Start på nytt"
+   },
+   "restartInstruction": {
+      "message": "Start på nytt: Start nytt spill"
+   },
+   "resume": {
+      "message": "Gjenoppta"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Lagre palett"
+   },
+   "savedPalettes": {
+      "message": "Lagrede paletter"
+   },
+   "score": {
+      "message": "Rangering"
+   },
+   "search": {
+      "message": "Søk"
+   },
+   "searchClipboardItems": {
+      "message": "Søk i utklippstavleelementer ..."
+   },
+   "searchForCity": {
+      "message": "Søk etter en by"
+   },
+   "searchForNote": {
+      "message": "Søk"
+   },
+   "searchTimezone": {
+      "message": "Søk etter tidssone ..."
+   },
+   "second": {
+      "message": "Sekund"
+   },
+   "send": {
+      "message": "Send"
+   },
+   "settings": {
+      "message": "Innstillinger"
+   },
+   "showTooltips": {
+      "message": "Vis verktøytips for konvertering"
+   },
+   "sidePanelPosition": {
+      "message": "POSISJON FOR SIDEPANEL"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Sakte"
+   },
+   "smartConverterDescription": {
+      "message": "Oppdagerer automatisk valutaverdier på nettsider og viser konverteringer når du holder musepekeren over. Fungerer på alle nettsteder med prisinformasjon."
+   },
+   "smartConverterDisabled": {
+      "message": "Smart enhetskonverter deaktivert"
+   },
+   "smartConverterEnabled": {
+      "message": "Smart enhetskonverter aktivert"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Smart enhetskonverter"
+   },
+   "snakeDescription": {
+      "message": "Klassisk snake-spill med moderne funksjoner"
+   },
+   "social": {
+      "message": "Sosialt"
+   },
+   "solitaireDescription": {
+      "message": "Klassisk Klondike kortspill"
+   },
+   "soundCues": {
+      "message": "Lydsignaler"
+   },
+   "soundNotifications": {
+      "message": "Lydvarsler"
+   },
+   "spaceInstruction": {
+      "message": "Mellomrom: Pause/fortsett spill"
+   },
+   "speed": {
+      "message": "Speed"
+   },
+   "speedCategory": {
+      "message": "Speed"
+   },
+   "sponsored": {
+      "message": "Sponset"
+   },
+   "sports": {
+      "message": "Sport"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Kvadratcentimeter"
+   },
+   "squareFoot": {
+      "message": "Kvadratfot"
+   },
+   "squareInch": {
+      "message": "Kvadrattomme"
+   },
+   "squareKilometer": {
+      "message": "Kvadratkilometer"
+   },
+   "squareMeter": {
+      "message": "Kvadratmeter"
+   },
+   "standardTime": {
+      "message": "Standard tid"
+   },
+   "start": {
+      "message": "Start"
+   },
+   "statistics": {
+      "message": "Statistikk"
+   },
+   "statisticsReset": {
+      "message": "Statistikk tilbakestilt"
+   },
+   "step1": {
+      "message": "1. Aktiver Smart Unit Converter ved å bruke veksleknappen ovenfor"
+   },
+   "step2": {
+      "message": "2. Besøk et hvilket som helst nettsted med valutaverdier (f.eks. shoppingsider, nyhetsartikler)"
+   },
+   "step3": {
+      "message": "3. Hold musepekeren over oppdagede valutaverdier for å se konverteringer til basisvalutaen din"
+   },
+   "step4": {
+      "message": "4. Valutaverdier vil bli uthevet med en stiplet kant når de oppdages"
+   },
+   "stone": {
+      "message": "Stone"
+   },
+   "stopwatchMode": {
+      "message": "Stoppeklokke"
+   },
+   "supportsFormats": {
+      "message": "Støtter flere tallformater"
+   },
+   "swap": {
+      "message": "Bytt"
+   },
+   "switchUnits": {
+      "message": "Bytt enhet"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Temperatur"
+   },
+   "testConversionTriggered": {
+      "message": "Testkonvertering utløst - sjekk hvilken som helst nettside med valutaverdier!"
+   },
+   "testConverter": {
+      "message": "Testkonverterer"
+   },
+   "tetrisDescription": {
+      "message": "Klassisk puslespill med blokkstabling"
+   },
+   "time": {
+      "message": "Tidspunkt"
+   },
+   "timeDuration": {
+      "message": "Tidspunkt"
+   },
+   "timerRootNotFound": {
+      "message": "Kunne ikke finne rotelementet for Timer. Sørg for at et element med ID-en «rot» finnes i timer.html."
+   },
+   "to": {
+      "message": "Til"
+   },
+   "toggleMode": {
+      "message": "Veksle mørk/lys modus"
+   },
+   "ton": {
+      "message": "Tonn"
+   },
+   "tooltipsDisabled": {
+      "message": "Verktøytips deaktivert"
+   },
+   "tooltipsEnabled": {
+      "message": "Verktøytips aktivert"
+   },
+   "topNews": {
+      "message": "Toppnyheter"
+   },
+   "totalConversions": {
+      "message": "Totalt antall konverteringer"
+   },
+   "travel": {
+      "message": "Reise"
+   },
+   "typeMessage": {
+      "message": "Skriv inn en melding ..."
+   },
+   "undo": {
+      "message": "Angre"
+   },
+   "undoDisabled": {
+      "message": "Angring er deaktivert."
+   },
+   "undoInstruction": {
+      "message": "Angre: Angre siste bevegelse"
+   },
+   "unitConverter": {
+      "message": "Enhetskonvertør"
+   },
+   "unitConverterDescription": {
+      "message": "En allsidig enhetskonvertør optimalisert for kompakt vertikal layout og bruk offline"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Fant ikke rotelementet for enhetskonvertereren. Sørg for at et element med ID-en «rot» finnes i unit-converter.html."
+   },
+   "unknown": {
+      "message": "Ukjent"
+   },
+   "unpinItem": {
+      "message": "Løsne element"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Løsnede elementer slettet"
+   },
+   "useAsPalette": {
+      "message": "Bruk som palett"
+   },
+   "useClipboardPaste": {
+      "message": "Bruk «Lim inn fra utklippstavle» for å legge til elementer i historikken."
+   },
+   "utcOffset": {
+      "message": "UTC-forskyvning"
+   },
+   "utilities": {
+      "message": "Verktøy"
+   },
+   "utilitiesDescription": {
+      "message": "Få rask tilgang til praktiske verktøy som forenkler oppgavene og øker produktiviteten."
+   },
+   "utility": {
+      "message": "Verktøy"
+   },
+   "video": {
+      "message": "Video"
+   },
+   "volume": {
+      "message": "Volum"
+   },
+   "wallCollision": {
+      "message": "Veggkollisjon"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Alternative kontroller"
+   },
+   "weather": {
+      "message": "Været"
+   },
+   "week": {
+      "message": "Uke"
+   },
+   "weight": {
+      "message": "Vekt"
+   },
+   "welcomeToChat": {
+      "message": "Velkommen til nettpraten!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Gjett et ord på 5 bokstaver på 6 forsøk"
+   },
+   "worksOnAllSites": {
+      "message": "Fungerer på alle nettsteder"
+   },
+   "worldClock": {
+      "message": "Verdensklokke"
+   },
+   "worldClockDescription": {
+      "message": "Viser klokkeslett i forskjellige tidssoner"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Yard"
+   },
+   "year": {
+      "message": "År"
+   },
+   "youWin": {
+      "message": "DU VANT!"
+   },
+   "youWon": {
+      "message": "Du vant!"
+   },
+   "youWonHeart": {
+      "message": "Du vant! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

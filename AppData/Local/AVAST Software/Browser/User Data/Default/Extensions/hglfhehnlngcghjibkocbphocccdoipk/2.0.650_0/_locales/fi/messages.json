@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Yhdistele laattoja saavuttaaksesi laatan 2048"
+   },
+   "acre": {
+      "message": "Eekkeri"
+   },
+   "addNewNote": {
+      "message": "Lisää uusi muistiinpano"
+   },
+   "addTimezone": {
+      "message": "Lisää aikavyöhyke"
+   },
+   "addToPalette": {
+      "message": "Lisää palettiin"
+   },
+   "addWebsiteLink": {
+      "message": "Lisää verkkosivuston linkki"
+   },
+   "allItemsCleared": {
+      "message": "Kaikki kohteet poistettiin"
+   },
+   "alreadyAdded": {
+      "message": "Jo lisätty"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Alue"
+   },
+   "arrowKeysInstruction": {
+      "message": "Nuolinäppäimet: Ohjaa matoa"
+   },
+   "autos": {
+      "message": "Autot"
+   },
+   "back": {
+      "message": "Takaisin"
+   },
+   "base64DataPlaceholder": {
+      "message": "Base64-koodattu data näkyy tässä…"
+   },
+   "base64EncodedData": {
+      "message": "Base64-koodattu data:"
+   },
+   "baseCurrency": {
+      "message": "Perusvaluutta"
+   },
+   "baseCurrencyChanged": {
+      "message": "Perusvaluutaksi vaihdettiin {0}"
+   },
+   "blue": {
+      "message": "S"
+   },
+   "breakoutDescription": {
+      "message": "Perinteinen tiilenmurskauspeli"
+   },
+   "breathingMode": {
+      "message": "Hengitys"
+   },
+   "browser2048": {
+      "message": "Selain-2048"
+   },
+   "browserBrickBreaker": {
+      "message": "Tiilenmurskauspeli selaimessa"
+   },
+   "browserFlappyBird": {
+      "message": "Flappy Bird selaimessa"
+   },
+   "browserMinesweeper": {
+      "message": "Selain-Miinanraivaaja"
+   },
+   "browserSnake": {
+      "message": "Selainmatopeli"
+   },
+   "browserSolitaire": {
+      "message": "Selainpasianssi"
+   },
+   "browserTetris": {
+      "message": "Selain-Tetris"
+   },
+   "browserWordle": {
+      "message": "Selain-Wordle"
+   },
+   "by": {
+      "message": "Lähde"
+   },
+   "bytes": {
+      "message": "Tavua"
+   },
+   "calculator": {
+      "message": "Laskin"
+   },
+   "calculatorDescription": {
+      "message": "Yksinkertainen laskin, perustason aritmetiikka- ja muistitoiminnot"
+   },
+   "calculatorRootNotFound": {
+      "message": "Laskimen root-elementtiä ei löytynyt. Varmista, että calculator.html-tiedostossa on elementti, jonka tunnuksessa on ”root”."
+   },
+   "cancel": {
+      "message": "Peruuta"
+   },
+   "celsius": {
+      "message": "Celsius"
+   },
+   "centimeter": {
+      "message": "Senttimetri"
+   },
+   "chat": {
+      "message": "Chat"
+   },
+   "clear": {
+      "message": "Tyhjennä"
+   },
+   "clearAllItems": {
+      "message": "Poista kaikki kohteet"
+   },
+   "clearHistory": {
+      "message": "Tyhjennä historia"
+   },
+   "clearUnpinnedItems": {
+      "message": "Poista kiinnittämättömät kohteet"
+   },
+   "clickInstruction": {
+      "message": "Napsautus: Valitse ja siirrä kortteja"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Läpsytä siipiä napsauttamalla tai painamalla välilyöntinäppäintä"
+   },
+   "clickStartToPlay": {
+      "message": "Pelaa napsauttamalla ALOITA"
+   },
+   "clickToSelectFile": {
+      "message": "Valitse tiedosto napsauttamalla"
+   },
+   "clipboardManager": {
+      "message": "Leikepöydän hallinta"
+   },
+   "clipboardManagerDescription": {
+      "message": "Offline-leikepöytätyökalu, joka tallentaa viimeisimmät kopioidut tekstin pätkät paikallisesti"
+   },
+   "clipboardNote": {
+      "message": "Huomautus:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Tämä leikepöytätyökalu tarvitsee leikepöydän käyttöoikeuden, jotta se voi toimia kunnolla."
+   },
+   "close": {
+      "message": "Sulje"
+   },
+   "collapse": {
+      "message": "Kutista"
+   },
+   "colorPicker": {
+      "message": "Värin valitsin"
+   },
+   "colorPickerDescription": {
+      "message": "Valitse värejä ja luo paletteja"
+   },
+   "colorPickerTitle": {
+      "message": "Värin valitsin ja Paletin luonti"
+   },
+   "colorSchemes": {
+      "message": "Väriteema"
+   },
+   "communication": {
+      "message": "Viestintä"
+   },
+   "confirmDelete": {
+      "message": "Vahvista poisto"
+   },
+   "confirmDeleteMessage": {
+      "message": "Haluatko varmasti poistaa tämän leikepöytäkohteen?"
+   },
+   "congratulations": {
+      "message": "Onnittelut!"
+   },
+   "conversionLoaded": {
+      "message": "Muunnos ladattiin historiasta"
+   },
+   "convert": {
+      "message": "Muunna"
+   },
+   "copied": {
+      "message": "Kopioitu!"
+   },
+   "copiedToClipboard": {
+      "message": "Kopioitiin leikepöydälle"
+   },
+   "copiedToClipboardValue": {
+      "message": "{0} kopioitiin leikepöydälle"
+   },
+   "copyBase64": {
+      "message": "Kopioi Base64"
+   },
+   "copyDataOnly": {
+      "message": "Kopioi vain data"
+   },
+   "copyHex": {
+      "message": "Kopioi HEX"
+   },
+   "copyHsl": {
+      "message": "Kopioi HSL"
+   },
+   "copyRgb": {
+      "message": "Kopioi RGB"
+   },
+   "copyToClipboard": {
+      "message": "Kopioi leikepöydälle"
+   },
+   "copyToClipboardAction": {
+      "message": "Kopioi leikepöydälle"
+   },
+   "cup": {
+      "message": "Kuppi"
+   },
+   "currenciesFound": {
+      "message": "Löydetyt valuutat"
+   },
+   "currentPalette": {
+      "message": "Nykyinen paletti"
+   },
+   "currentTime": {
+      "message": "Nykyinen aika"
+   },
+   "custom": {
+      "message": "Mukautettu:"
+   },
+   "customize": {
+      "message": "Mukauta"
+   },
+   "customizeDescription": {
+      "message": "Tee selaimesta omasi – mukauta sivupaneeli tyylisi mukaiseksi."
+   },
+   "day": {
+      "message": "Päivä"
+   },
+   "daysAgo": {
+      "message": "{0} vrk sitten"
+   },
+   "deals": {
+      "message": "Tarjoukset"
+   },
+   "dealsDescription": {
+      "message": "Nappaa päivän parhaat tarjoukset ja säästä isosti – tutustu uusiin tarjouksiin joka päivä."
+   },
+   "delete": {
+      "message": "Poista"
+   },
+   "deleteItem": {
+      "message": "Poista kohde"
+   },
+   "deleteNote": {
+      "message": "Poista muistiinpano"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Tunnistaa yli 50 valuuttaa ja symbolia"
+   },
+   "disabled": {
+      "message": "Poissa päältä"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Kaksoisnapsautus: Siirrä kortti automaattisesti pohjapakkaan"
+   },
+   "dragInstruction": {
+      "message": "Vedä: Siirrä kortteja"
+   },
+   "dstActive": {
+      "message": "Kesäaika aktiivinen"
+   },
+   "edit": {
+      "message": "Muokkaa"
+   },
+   "enabled": {
+      "message": "Päällä"
+   },
+   "energy": {
+      "message": "Energia"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/Napsautus: Laita pallo liikkeelle"
+   },
+   "entertainment": {
+      "message": "Viihde"
+   },
+   "error": {
+      "message": "Virhe"
+   },
+   "errorLoadingNews": {
+      "message": "Virhe uutisten lataamisessa"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Hengitä ulos:"
+   },
+   "extShortDesc": {
+      "message": "Selaimen sivupaneelilaajennus"
+   },
+   "extTitle": {
+      "message": "Sivupaneelilaajennus"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Fahrenheit"
+   },
+   "failedToCopy": {
+      "message": "Leikepöydälle kopioiminen ei onnistunut"
+   },
+   "failedToLoadNews": {
+      "message": "Uutisten lataaminen ei onnistunut"
+   },
+   "failedToLoadSettings": {
+      "message": "Asetusten lataaminen ei onnistunut"
+   },
+   "failedToReadClipboard": {
+      "message": "Leikepöydän lukeminen ei onnistunut. Tarkista oikeudet."
+   },
+   "failedToResetStats": {
+      "message": "Tilastojen nollaus ei onnistunut"
+   },
+   "failedToSaveSettings": {
+      "message": "Asetusten tallentaminen ei onnistunut"
+   },
+   "failedToUpdateConverter": {
+      "message": "Muuntimen tilan päivittäminen ei onnistunut"
+   },
+   "fast": {
+      "message": "Nopea"
+   },
+   "featured": {
+      "message": "Esitellyt"
+   },
+   "features": {
+      "message": "Ominaisuudet"
+   },
+   "feetPerSecond": {
+      "message": "Jalkaa sekunnissa"
+   },
+   "fileName": {
+      "message": "Tiedoston nimi:"
+   },
+   "fileSize": {
+      "message": "Tiedoston koko:"
+   },
+   "fileSizeBase64": {
+      "message": "Tiedoston koko ja Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Muunna tekstiä ja kuvia Base64-muotoon ja laske tiedostojen koot"
+   },
+   "fileType": {
+      "message": "Tiedostotyyppi:"
+   },
+   "finalScore": {
+      "message": "Tulos"
+   },
+   "finance": {
+      "message": "Rahoitus"
+   },
+   "flappyBirdDescription": {
+      "message": "Ohjaa lintu kapeiden aukkojen läpi"
+   },
+   "fluidOunce": {
+      "message": "Nesteunssi"
+   },
+   "focusTimer": {
+      "message": "Keskittymisajastin"
+   },
+   "focusTimerDescription": {
+      "message": "Pomodoro-ajastin, hengitysopas ja sekuntikello tuottavuutta ja mindfulnessia varten"
+   },
+   "foot": {
+      "message": "Jalka"
+   },
+   "freeShippingAmazon": {
+      "message": "ja maksuton toimitus Amazonista"
+   },
+   "from": {
+      "message": "Tästä"
+   },
+   "gallon": {
+      "message": "Gallona (USA)"
+   },
+   "gameControls": {
+      "message": "Pelin ohjaus"
+   },
+   "gameOver": {
+      "message": "Peli ohi"
+   },
+   "gameOverExclamation": {
+      "message": "Peli ohi!"
+   },
+   "gameOverExclamationMark": {
+      "message": "PELI OHI"
+   },
+   "gameOverMessage": {
+      "message": "Peli ohi"
+   },
+   "gameOverStatus": {
+      "message": "Peli ohi"
+   },
+   "gameOverWordWas": {
+      "message": "Peli ohi! Sana oli "
+   },
+   "gamePaused": {
+      "message": "Peli keskeytetty"
+   },
+   "gameReset": {
+      "message": "Pelin nollaus"
+   },
+   "gameStats": {
+      "message": "Pelin tilastot"
+   },
+   "games": {
+      "message": "Pelit"
+   },
+   "gamesDescription": {
+      "message": "Tarvitsetko tauon? Rentoudu hetken ajan pienten peliemme parissa."
+   },
+   "gigabytes": {
+      "message": "Gt"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gramma"
+   },
+   "green": {
+      "message": "V"
+   },
+   "health": {
+      "message": "Terveys"
+   },
+   "hectare": {
+      "message": "Hehtaari"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Paras tulos"
+   },
+   "highScoreLabel": {
+      "message": "Paras tulos: "
+   },
+   "history": {
+      "message": "Historia"
+   },
+   "historyCleared": {
+      "message": "Historia tyhjennetty"
+   },
+   "hold": {
+      "message": "Pidä:"
+   },
+   "home": {
+      "message": "Koti"
+   },
+   "homeDescription": {
+      "message": "Hae älykkäämmin sivupaneelista – voit verrata hakutuloksia nopeasti ja selata nettiä helposti."
+   },
+   "hour": {
+      "message": "Tunti"
+   },
+   "hoursAgo": {
+      "message": "{0} t sitten"
+   },
+   "howToUse": {
+      "message": "Käyttöohjeet"
+   },
+   "hue": {
+      "message": "S"
+   },
+   "inch": {
+      "message": "Tuuma"
+   },
+   "info": {
+      "message": "Tiedot"
+   },
+   "inhale": {
+      "message": "Hengitä sisään:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Kohde lisättiin leikepöytähistoriaan"
+   },
+   "itemAlreadyExists": {
+      "message": "Kohde on jo leikepöydällä"
+   },
+   "itemDeleted": {
+      "message": "Kohde poistettu"
+   },
+   "itemPinUpdated": {
+      "message": "Kohteen kiinnitystila päivitettiin"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} kohdetta"
+   },
+   "justNow": {
+      "message": "Juuri äsken"
+   },
+   "kelvin": {
+      "message": "Kelvin"
+   },
+   "kilobytes": {
+      "message": "kt"
+   },
+   "kilogram": {
+      "message": "Kilogramma"
+   },
+   "kilometer": {
+      "message": "Kilometri"
+   },
+   "kilometersPerHour": {
+      "message": "Kilometriä tunnissa"
+   },
+   "knot": {
+      "message": "Solmu"
+   },
+   "lap": {
+      "message": "Kierros"
+   },
+   "lapNumber": {
+      "message": "Kierros {0}"
+   },
+   "lastActivity": {
+      "message": "Viimeisin tapahtuma"
+   },
+   "lastModified": {
+      "message": "Viimeksi muutettu:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Vasen/oikea nuoli: Liikuta melaa"
+   },
+   "length": {
+      "message": "Pituus"
+   },
+   "level": {
+      "message": "Taso"
+   },
+   "levelComplete": {
+      "message": "Valmis!"
+   },
+   "levelCompleteStatus": {
+      "message": "Taso valmis!"
+   },
+   "levelReady": {
+      "message": "Valmis!"
+   },
+   "lifestyle": {
+      "message": "Lifestyle"
+   },
+   "lightness": {
+      "message": "V"
+   },
+   "lightweightFast": {
+      "message": "Kevyt ja nopea"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Litra"
+   },
+   "lives": {
+      "message": "Elämät"
+   },
+   "loading": {
+      "message": "Ladataan…"
+   },
+   "loadingNews": {
+      "message": "Ladataan uutisia…"
+   },
+   "locationSeparator": {
+      "message": " – "
+   },
+   "loop": {
+      "message": "Kierrosajastin (keskittyminen → tauko)"
+   },
+   "loopTimer": {
+      "message": "Kierrosajastin (keskittyminen → tauko)"
+   },
+   "mainMenu": {
+      "message": "Päävalikko"
+   },
+   "maxFileSize": {
+      "message": "Tiedoston enimmäiskoko: 10 Mt"
+   },
+   "megabytes": {
+      "message": "Mt"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Metri"
+   },
+   "metersPerSecond": {
+      "message": "Metriä sekunnissa"
+   },
+   "mile": {
+      "message": "Maili"
+   },
+   "milesPerHour": {
+      "message": "Mailia tunnissa"
+   },
+   "milliliter": {
+      "message": "Millilitra"
+   },
+   "millimeter": {
+      "message": "Millimetri"
+   },
+   "minesweeperDescription": {
+      "message": "Perinteinen miinojen välttelypeli"
+   },
+   "minute": {
+      "message": "Minuutti"
+   },
+   "minutes": {
+      "message": "minuuttia"
+   },
+   "minutesAgo": {
+      "message": "{0} min sitten"
+   },
+   "month": {
+      "message": "Kuukausi"
+   },
+   "moreDeals": {
+      "message": "Lisää tarjouksia"
+   },
+   "moreNews": {
+      "message": "Lisää uutisia"
+   },
+   "moves": {
+      "message": "Siirrot"
+   },
+   "music": {
+      "message": "Musiikki"
+   },
+   "myWebsites": {
+      "message": "OMAT VERKKOSIVUSTOT"
+   },
+   "never": {
+      "message": "Ei koskaan"
+   },
+   "newBestTime": {
+      "message": "UUSI PARAS AIKA!"
+   },
+   "newNote": {
+      "message": "Uusi muistiinpano"
+   },
+   "news": {
+      "message": "Uutiset"
+   },
+   "newsDescription": {
+      "message": "Uusimmat uutiset ja suositut tarinat kaikkialta."
+   },
+   "nextLevel": {
+      "message": "Seuraava taso"
+   },
+   "noClipboardItems": {
+      "message": "Leikepöytäkohteita ei löytynyt."
+   },
+   "noMoveToUndo": {
+      "message": "Ei peruttavaa siirtoa."
+   },
+   "noNotesFound": {
+      "message": "Muistiinpanoja ei löytynyt haulla"
+   },
+   "noNotesYet": {
+      "message": "Ei vielä muistiinpanoja"
+   },
+   "noTimezonesFound": {
+      "message": "Aikavyöhykettä ei löydetty kohteelle"
+   },
+   "normal": {
+      "message": "Normaali"
+   },
+   "notEnoughLetters": {
+      "message": "Ei tarpeeksi kirjaimia"
+   },
+   "notes": {
+      "message": "Muistiinpanot"
+   },
+   "notesDescription": {
+      "message": "Tallenna ajatukset välittömästi. Kirjoita ideat muistiin ja luo listoja helposti."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Vasemmalla"
+   },
+   "onTheRight": {
+      "message": "Oikealla"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Unssi"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: Keskeytä/jatka"
+   },
+   "paletteName": {
+      "message": "Paletin nimi"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Liitä leikepöydältä"
+   },
+   "pause": {
+      "message": "Keskeytä"
+   },
+   "paused": {
+      "message": "KESKEYTETTY"
+   },
+   "pausedStatus": {
+      "message": "KESKEYTETTY"
+   },
+   "pinItem": {
+      "message": "Kiinnitä kohde"
+   },
+   "pint": {
+      "message": "Pintti"
+   },
+   "playAgain": {
+      "message": "Uusi peli"
+   },
+   "playing": {
+      "message": "Pelataan"
+   },
+   "pound": {
+      "message": "Pauna"
+   },
+   "powerUps": {
+      "message": "Buustit"
+   },
+   "precision": {
+      "message": "Tarkkuus"
+   },
+   "pressSpaceToResume": {
+      "message": "Jatka painamalla välilyöntinäppäintä tai napsauttamalla Jatka"
+   },
+   "pressure": {
+      "message": "Paine"
+   },
+   "preview": {
+      "message": "Esikatselu"
+   },
+   "published": {
+      "message": "Julkaistu"
+   },
+   "quart": {
+      "message": "Neljännes"
+   },
+   "ready": {
+      "message": "Valmiina pelaamaan"
+   },
+   "realtimeConversion": {
+      "message": "Reaaliaikainen muunnos osoittimella"
+   },
+   "red": {
+      "message": "P"
+   },
+   "remove": {
+      "message": "Poista"
+   },
+   "removeTimezone": {
+      "message": "Poista"
+   },
+   "reset": {
+      "message": "Nollaa"
+   },
+   "resetGame": {
+      "message": "Nollaa peli"
+   },
+   "resetStatistics": {
+      "message": "Nollaa tilastot"
+   },
+   "restart": {
+      "message": "Käynnistä uudelleen"
+   },
+   "restartInstruction": {
+      "message": "Käynnistä uudelleen: Aloita uusi peli"
+   },
+   "resume": {
+      "message": "Jatka"
+   },
+   "saturation": {
+      "message": "K"
+   },
+   "savePalette": {
+      "message": "Tallenna paletti"
+   },
+   "savedPalettes": {
+      "message": "Tallennetut paletit"
+   },
+   "score": {
+      "message": "Tulos"
+   },
+   "search": {
+      "message": "Hae"
+   },
+   "searchClipboardItems": {
+      "message": "Hae leikepöydältä…"
+   },
+   "searchForCity": {
+      "message": "Hae kaupunkia"
+   },
+   "searchForNote": {
+      "message": "Hae"
+   },
+   "searchTimezone": {
+      "message": "Hae aikavyöhykettä…"
+   },
+   "second": {
+      "message": "Sekunti"
+   },
+   "send": {
+      "message": "Lähetä"
+   },
+   "settings": {
+      "message": "Asetukset"
+   },
+   "showTooltips": {
+      "message": "Näytä muunnokset työkaluvihjeinä"
+   },
+   "sidePanelPosition": {
+      "message": "Sivupaneelin sijainti"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Hidas"
+   },
+   "smartConverterDescription": {
+      "message": "Tunnistaa automaattisesti verkkosivujen valuutta-arvot ja näyttää muunnoksen, kun osoitin viedään arvon päälle. Toimii kaikilla verkkosivustoilla, joilla on hintatietoja."
+   },
+   "smartConverterDisabled": {
+      "message": "Älykäs yksikkömuunnin poissa päältä"
+   },
+   "smartConverterEnabled": {
+      "message": "Älykäs yksikkömuunnin päällä"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Älykäs yksikkömuunnin"
+   },
+   "snakeDescription": {
+      "message": "Perinteinen matopeli nykyajan ominaisuuksilla"
+   },
+   "social": {
+      "message": "Sosiaalinen media"
+   },
+   "solitaireDescription": {
+      "message": "Perinteinen Klondike-korttipeli"
+   },
+   "soundCues": {
+      "message": "Äänivihjeet"
+   },
+   "soundNotifications": {
+      "message": "Ääni-ilmoitukset"
+   },
+   "spaceInstruction": {
+      "message": "Välilyönti: Keskeytä/jatka"
+   },
+   "speed": {
+      "message": "Nopeus"
+   },
+   "speedCategory": {
+      "message": "Nopeus"
+   },
+   "sponsored": {
+      "message": "Sponsoroitu"
+   },
+   "sports": {
+      "message": "Urheilu"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Neliösenttimetri"
+   },
+   "squareFoot": {
+      "message": "Neliöjalka"
+   },
+   "squareInch": {
+      "message": "Neliötuuma"
+   },
+   "squareKilometer": {
+      "message": "Neliökilometri"
+   },
+   "squareMeter": {
+      "message": "Neliömetri"
+   },
+   "standardTime": {
+      "message": "Normaali aika"
+   },
+   "start": {
+      "message": "Aloita"
+   },
+   "statistics": {
+      "message": "Tilastot"
+   },
+   "statisticsReset": {
+      "message": "Tilastojen nollaus"
+   },
+   "step1": {
+      "message": "1. Laita Älykäs yksikkömuunnin päälle yllä olevalla kytkimellä."
+   },
+   "step2": {
+      "message": "2. Käy millä tahansa verkkosivustolla, jossa on valuutta-arvoja (esim. verkkokaupat tai uutiset)."
+   },
+   "step3": {
+      "message": "3. Vie osoitin havaitun valuutta-arvon päälle, niin näet muunnoksen perusvaluuttaan."
+   },
+   "step4": {
+      "message": "4. Havaitut valuutta-arvot korostetaan katkoviivarajoilla."
+   },
+   "stone": {
+      "message": "Stone"
+   },
+   "stopwatchMode": {
+      "message": "Sekuntikello"
+   },
+   "supportsFormats": {
+      "message": "Tukee useita numeroryhmittelyjä"
+   },
+   "swap": {
+      "message": "Vaihda"
+   },
+   "switchUnits": {
+      "message": "Vaihda yksikköjä"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Lämpötila"
+   },
+   "testConversionTriggered": {
+      "message": "Koemuunnos käynnistetty – katso jotain verkkosivua, jolla on valuutta-arvoja."
+   },
+   "testConverter": {
+      "message": "Testaa muunninta"
+   },
+   "tetrisDescription": {
+      "message": "Perinteinen pinoamispeli"
+   },
+   "time": {
+      "message": "Aika"
+   },
+   "timeDuration": {
+      "message": "Aika"
+   },
+   "timerRootNotFound": {
+      "message": "Ajastimen root-elementtiä ei löytynyt. Varmista, että timer.html-tiedostossa on elementti, jonka tunnuksessa on ”root”."
+   },
+   "to": {
+      "message": "Tähän"
+   },
+   "toggleMode": {
+      "message": "Vaihda tumman ja vaalean tilan välillä"
+   },
+   "ton": {
+      "message": "Tonni"
+   },
+   "tooltipsDisabled": {
+      "message": "Työkaluvihjeet poissa päältä"
+   },
+   "tooltipsEnabled": {
+      "message": "Työkaluvihjeet päällä"
+   },
+   "topNews": {
+      "message": "Suosituimmat uutiset"
+   },
+   "totalConversions": {
+      "message": "Muunnoksia yhteensä"
+   },
+   "travel": {
+      "message": "Matkailu"
+   },
+   "typeMessage": {
+      "message": "Kirjoita viesti…"
+   },
+   "undo": {
+      "message": "Kumoa"
+   },
+   "undoDisabled": {
+      "message": "Peruminen ei ole päällä."
+   },
+   "undoInstruction": {
+      "message": "Kumoa: Kumoa viimeisin siirto"
+   },
+   "unitConverter": {
+      "message": "Yksikkömuunnin"
+   },
+   "unitConverterDescription": {
+      "message": "Monikäyttöinen muunnin, optimoitu tiiviiseen pystynäyttöön ja offline-käyttöön"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Yksikkömuuntimen root-elementtiä ei löytynyt. Varmista, että unit-converter.html-tiedostossa on elementti, jonka tunnuksessa on ”root”."
+   },
+   "unknown": {
+      "message": "Tuntematon"
+   },
+   "unpinItem": {
+      "message": "Poista kohteen kiinnitys"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Kiinnittämättömät kohteet poistettiin"
+   },
+   "useAsPalette": {
+      "message": "Käytä palettina"
+   },
+   "useClipboardPaste": {
+      "message": "Lisää kohteita historiaan komennolla Liitä leikepöydältä."
+   },
+   "utcOffset": {
+      "message": "UTC-siirtymä"
+   },
+   "utilities": {
+      "message": "Apuohjelmat"
+   },
+   "utilitiesDescription": {
+      "message": "Kätevät työkalut, jotka yksinkertaistavat tehtäviä ja tehostavat tuottavuutta."
+   },
+   "utility": {
+      "message": "Hyötyohjelma"
+   },
+   "video": {
+      "message": "Videotiedostot"
+   },
+   "volume": {
+      "message": "Tilavuus"
+   },
+   "wallCollision": {
+      "message": "Seinätörmäys"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Vaihtoehtoiset ohjausnäppäimet"
+   },
+   "weather": {
+      "message": "Sää"
+   },
+   "week": {
+      "message": "Viikko"
+   },
+   "weight": {
+      "message": "Paino"
+   },
+   "welcomeToChat": {
+      "message": "Tervetuloa chatiin!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Arvaa viisikirjaiminen sana kuudella yrityksellä"
+   },
+   "worksOnAllSites": {
+      "message": "Toimii kaikilla verkkosivustoilla"
+   },
+   "worldClock": {
+      "message": "Maailman kello"
+   },
+   "worldClockDescription": {
+      "message": "Ajat eri aikavyöhykkeillä"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Jaardi"
+   },
+   "year": {
+      "message": "Vuosi"
+   },
+   "youWin": {
+      "message": "VOITTO!"
+   },
+   "youWon": {
+      "message": "Voitit!"
+   },
+   "youWonHeart": {
+      "message": "Voitit! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

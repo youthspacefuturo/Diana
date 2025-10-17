@@ -1,0 +1,1118 @@
+{
+  "extTitle": {
+    "message": "Пашырэнне «Бакавая панэль»"
+  },
+  "extShortDesc": {
+    "message": "Пашырэнне браўзера «Бакавая панэль»"
+  },
+  "featured": {
+    "message": "Вартае ўвагі"
+  },
+  "communication": {
+    "message": "Камунікацыя"
+  },
+  "social": {
+    "message": "Сацсеткі"
+  },
+  "music": {
+    "message": "Музыка"
+  },
+  "notes": {
+    "message": "Нататкі"
+  },
+  "search": {
+    "message": "Пошук"
+  },
+  "sponsored": {
+    "message": "Спонсарскае змесціва"
+  },
+  "customize": {
+    "message": "Наладзіць"
+  },
+  "myWebsites": {
+    "message": "МАЕ ВЭБ-САЙТЫ"
+  },
+  "addWebsiteLink": {
+    "message": "Дадаць спасылку на сайт"
+  },
+  "remove": {
+    "message": "Выдаліць"
+  },
+  "home": {
+    "message": "Галоўная"
+  },
+  "homeDescription": {
+    "message": "Шукайце эфектыўней праз бакавую панэль — хутка параўноўвайце вынікі пошуку і з лёгкасцю праглядайце старонкі ў інтэрнэце."
+  },
+  "games": {
+    "message": "Гульні"
+  },
+  "gamesDescription": {
+    "message": "Трэба зрабіць перапынак? Паспрабуйце нашы міні-гульні, каб хутка адпачыць."
+  },
+  "browserSolitaire": {
+    "message": "Пасьянс для браўзера"
+  },
+  "browserSnake": {
+    "message": "Змейка для браўзера"
+  },
+  "browserBrickBreaker": {
+    "message": "Brick Breaker для браўзера"
+  },
+  "solitaireDescription": {
+    "message": "Класічная картачная гульня «Кландайк»"
+  },
+  "snakeDescription": {
+    "message": "Класічная гульня «Змейка» з сучаснымі рысамі"
+  },
+  "breakoutDescription": {
+    "message": "Класічная аркадная гульня з разбіваннем блокаў"
+  },
+  "pause": {
+    "message": "Прыпыніць"
+  },
+  "resume": {
+    "message": "Узнавіць"
+  },
+  "restart": {
+    "message": "Перазапусціць"
+  },
+  "undo": {
+    "message": "Адрабіць"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "gameOver": {
+    "message": "Канец гульні"
+  },
+  "score": {
+    "message": "Лік"
+  },
+  "time": {
+    "message": "Час"
+  },
+  "moves": {
+    "message": "Рухі"
+  },
+  "level": {
+    "message": "Узровень"
+  },
+  "gameControls": {
+    "message": "Кіраванне ў гульні"
+  },
+  "info": {
+    "message": "Інфармацыя"
+  },
+  "settings": {
+    "message": "Налады"
+  },
+  "start": {
+    "message": "Запусціць"
+  },
+  "reset": {
+    "message": "Скінуць"
+  },
+  "lives": {
+    "message": "Жыцці"
+  },
+  "clickInstruction": {
+    "message": "Націсканне: Выбар і перамяшчэнне карт"
+  },
+  "doubleClickInstruction": {
+    "message": "Падвойнае націсканне: Аўтаматычнае перамяшчэнне карты на базу"
+  },
+  "spaceInstruction": {
+    "message": "Прабел: Прыпыніць/узнавіць гульню"
+  },
+  "dragInstruction": {
+    "message": "Перацягванне: Перамяшчэнне карт паміж слупкамі"
+  },
+  "undoInstruction": {
+    "message": "Адрабіць: Адрабіць апошняе перамяшчэнне"
+  },
+  "restartInstruction": {
+    "message": "Перазапусціць: Пачаць новую гульню"
+  },
+  "enterClickInstruction": {
+    "message": "Увод/націсканне: Запусціць шарык"
+  },
+  "leftRightArrowsInstruction": {
+    "message": "Стрэлка ўлева/управа: Перамясціць платформу"
+  },
+  "pInstruction": {
+    "message": "P: Прыпыніць/узнавіць гульню"
+  },
+  "powerUps": {
+    "message": "Узмацненні"
+  },
+  "gameStats": {
+    "message": "Статыстыка гульні"
+  },
+  "arrowKeysInstruction": {
+    "message": "Клавішы са стрэлкамі: Кіраванне напрамкам руху змейкі"
+  },
+  "wasdKeysInstruction": {
+    "message": "WASD: Альтэрнатыўныя клавішы кіравання"
+  },
+  "wallCollision": {
+    "message": "Сутыкненне са сценкай"
+  },
+  "speed": {
+    "message": "Хуткасць"
+  },
+  "slow": {
+    "message": "Павольна"
+  },
+  "normal": {
+    "message": "Звычайна"
+  },
+  "fast": {
+    "message": "Хутка"
+  },
+  "highScore": {
+    "message": "Найбольшы лік"
+  },
+  "length": {
+    "message": "Даўжыня"
+  },
+  "weight": {
+    "message": "Вага"
+  },
+  "temperature": {
+    "message": "Тэмпература"
+  },
+  "volume": {
+    "message": "Аб’ём"
+  },
+  "timeDuration": {
+    "message": "Час"
+  },
+  "speedCategory": {
+    "message": "Хуткасць"
+  },
+  "area": {
+    "message": "Плошча"
+  },
+  "pressure": {
+    "message": "Ціск"
+  },
+  "energy": {
+    "message": "Энергія"
+  },
+  "convert": {
+    "message": "Пераўтварыць"
+  },
+  "from": {
+    "message": "З"
+  },
+  "to": {
+    "message": "У"
+  },
+  "swap": {
+    "message": "Памяняць месцамі"
+  },
+  "clear": {
+    "message": "Ачысціць"
+  },
+  "history": {
+    "message": "Гісторыя"
+  },
+  "clearHistory": {
+    "message": "Ачысціць гісторыю"
+  },
+  "precision": {
+    "message": "Дакладнасць"
+  },
+  "copyToClipboard": {
+    "message": "Капіраваць у буфер абмену"
+  },
+  "copied": {
+    "message": "Скапіравана!"
+  },
+  "searchTimezone": {
+    "message": "Пошук часавага пояса…"
+  },
+  "noTimezonesFound": {
+    "message": "Не знойдзена часавых паясоў для"
+  },
+  "addTimezone": {
+    "message": "Дадаць часавы пояс"
+  },
+  "removeTimezone": {
+    "message": "Выдаліць"
+  },
+  "currentTime": {
+    "message": "Бягучы час"
+  },
+  "utcOffset": {
+    "message": "Розніца з UTC"
+  },
+  "alreadyAdded": {
+    "message": "Ужо дададзены"
+  },
+  "dstActive": {
+    "message": "Актыўны летні час"
+  },
+  "standardTime": {
+    "message": "Стандартны час"
+  },
+  "locationSeparator": {
+    "message": " - "
+  },
+  "detailsSeparator": {
+    "message": " • "
+  },
+  "notesDescription": {
+    "message": "Не губляйце свае думкі! З лёгкасцю запісвайце ідэі і стварайце спісы."
+  },
+  "loading": {
+    "message": "Загрузка..."
+  },
+  "searchForNote": {
+    "message": "Пошук"
+  },
+  "addNewNote": {
+    "message": "Дадаць новую нататку"
+  },
+  "newNote": {
+    "message": "Новая нататка"
+  },
+  "edit": {
+    "message": "Рэдагаваць"
+  },
+  "deleteNote": {
+    "message": "Выдаліць нататку"
+  },
+  "noNotesFound": {
+    "message": "Не знойдзена нататак з супадзеннямі"
+  },
+  "loadingNews": {
+    "message": "Загрузка навін..."
+  },
+  "errorLoadingNews": {
+    "message": "Падчас загрузкі навін адбылася памылка"
+  },
+  "failedToLoadNews": {
+    "message": "Не ўдалося загрузіць навіны"
+  },
+  "by": {
+    "message": "Крыніца"
+  },
+  "published": {
+    "message": "Апублікавана"
+  },
+  "deals": {
+    "message": "Спецыяльныя прапановы"
+  },
+  "dealsDescription": {
+    "message": "Скарыстайце сённяшнія найлепшыя прапановы і атрымайце вялікую эканомію — глядзіце новыя прапановы кожны дзень."
+  },
+  "news": {
+    "message": "Навіны"
+  },
+  "newsDescription": {
+    "message": "Атрымлівайце апошнія навіны і трэндавыя гісторыі з усяго свету."
+  },
+  "utilities": {
+    "message": "Утыліты"
+  },
+  "utilitiesDescription": {
+    "message": "Атрымайце хуткі доступ да практычных інструментаў, якія дазволяць прасцей выконваць задачы і павялічыць прадукцыйнасць."
+  },
+  "calculator": {
+    "message": "Калькулятар"
+  },
+  "calculatorDescription": {
+    "message": "Просты калькулятар з базавымі арыфметычнымі аперацыямі і функцыямі памяці"
+  },
+  "worldClock": {
+    "message": "Сусветны час"
+  },
+  "worldClockDescription": {
+    "message": "Глядзіце час у розных часавых паясах"
+  },
+  "unitConverter": {
+    "message": "Канвертар адзінак"
+  },
+  "unitConverterDescription": {
+    "message": "Універсальны канвертар, аптымізаваны для паказу ў вертыкальнай арыентацыі і выкарыстання па-за сеткай"
+  },
+  "colorPicker": {
+    "message": "Выбар колераў"
+  },
+  "colorPickerDescription": {
+    "message": "Выбірайце колеры і стварайце палітры"
+  },
+  "clipboardManager": {
+    "message": "Менеджар буфера абмену"
+  },
+  "clipboardManagerDescription": {
+    "message": "Пазасеткавы інструмент для буфера абмену, які захоўвае скапіраваныя тэкставыя фрагменты на лакальным дыску"
+  },
+  "close": {
+    "message": "Закрыць"
+  },
+  "collapse": {
+    "message": "Згарнуць"
+  },
+  "focusTimer": {
+    "message": "Таймер фокуса"
+  },
+  "focusTimerDescription": {
+    "message": "Таймер Pomodoro, дапаможнік па дыханні і секундамер для лепшай прадукцыйнасці і ўважлівасці"
+  },
+  "fileSizeBase64": {
+    "message": "Памер файла і Base64"
+  },
+  "fileSizeBase64Description": {
+    "message": "Пераўтварайце тэксты і відарысы ў фармат base64 і разлічвайце памеры файлаў"
+  },
+  "chat": {
+    "message": "Чат"
+  },
+  "welcomeToChat": {
+    "message": "Вітаем у чаце!"
+  },
+  "typeMessage": {
+    "message": "Напішыце паведамленне..."
+  },
+  "send": {
+    "message": "Адправіць"
+  },
+  "error": {
+    "message": "Памылка"
+  },
+  "utility": {
+    "message": "Утыліта"
+  },
+  "customizeDescription": {
+    "message": "Зрабіце браўзер сваім: наладзьце бакавую панэль у адпаведнасці са сваім стылем."
+  },
+  "sidePanelPosition": {
+    "message": "РАЗМЯШЧЭННЕ БАКАВОЙ ПАНЭЛІ"
+  },
+  "onTheRight": {
+    "message": "Справа"
+  },
+  "onTheLeft": {
+    "message": "Злева"
+  },
+  "moreDeals": {
+    "message": "Больш прапаноў"
+  },
+  "moreNews": {
+    "message": "Больш навін"
+  },
+  "topNews": {
+    "message": "Галоўныя навіны"
+  },
+  "health": {
+    "message": "Здароўе"
+  },
+  "weather": {
+    "message": "Надвор’е"
+  },
+  "entertainment": {
+    "message": "Забавы"
+  },
+  "travel": {
+    "message": "Падарожжы"
+  },
+  "sports": {
+    "message": "Спорт"
+  },
+  "autos": {
+    "message": "Аўтамабілі"
+  },
+  "finance": {
+    "message": "Фінансы"
+  },
+  "video": {
+    "message": "Відэа"
+  },
+  "lifestyle": {
+    "message": "Лад жыцця"
+  },
+  "paused": {
+    "message": "ПРЫПЫНЕНА"
+  },
+  "gameOverExclamation": {
+    "message": "Канец гульні!"
+  },
+  "playAgain": {
+    "message": "Гуляць зноў"
+  },
+  "nextLevel": {
+    "message": "Наступны ўзровень"
+  },
+  "finalScore": {
+    "message": "Канчатковы лік"
+  },
+  "gamePaused": {
+    "message": "Гульня прыпынена"
+  },
+  "pressSpaceToResume": {
+    "message": "Каб узнавіць гульню, націсніце прабел або «Запуск»"
+  },
+  "meter": {
+    "message": "Метр"
+  },
+  "kilometer": {
+    "message": "Кіламетр"
+  },
+  "centimeter": {
+    "message": "Сантыметр"
+  },
+  "millimeter": {
+    "message": "Міліметр"
+  },
+  "inch": {
+    "message": "Цаля"
+  },
+  "foot": {
+    "message": "Фут"
+  },
+  "yard": {
+    "message": "Ярд"
+  },
+  "mile": {
+    "message": "Міля"
+  },
+  "kilogram": {
+    "message": "Кілаграм"
+  },
+  "gram": {
+    "message": "Грам"
+  },
+  "pound": {
+    "message": "Фунт"
+  },
+  "ounce": {
+    "message": "Унцыя"
+  },
+  "ton": {
+    "message": "Тона"
+  },
+  "stone": {
+    "message": "Стон"
+  },
+  "celsius": {
+    "message": "Градусы Цэльсія"
+  },
+  "fahrenheit": {
+    "message": "Градусы Фарэнгейта"
+  },
+  "kelvin": {
+    "message": "Градусы Кельвіна"
+  },
+  "liter": {
+    "message": "Літр"
+  },
+  "milliliter": {
+    "message": "Мілілітр"
+  },
+  "gallon": {
+    "message": "Галон (амерыканскі)"
+  },
+  "quart": {
+    "message": "Кварта"
+  },
+  "pint": {
+    "message": "Пінта"
+  },
+  "cup": {
+    "message": "Кубак"
+  },
+  "fluidOunce": {
+    "message": "Вадкая ўнцыя"
+  },
+  "second": {
+    "message": "Секунда"
+  },
+  "minute": {
+    "message": "Хвіліна"
+  },
+  "hour": {
+    "message": "Гадзіна"
+  },
+  "day": {
+    "message": "Дзень"
+  },
+  "week": {
+    "message": "Тыдзень"
+  },
+  "month": {
+    "message": "Месяц"
+  },
+  "year": {
+    "message": "Год"
+  },
+  "metersPerSecond": {
+    "message": "Метраў за секунду"
+  },
+  "kilometersPerHour": {
+    "message": "Кіламетраў за гадзіну"
+  },
+  "milesPerHour": {
+    "message": "Міль за гадзіну"
+  },
+  "knot": {
+    "message": "Вузел"
+  },
+  "feetPerSecond": {
+    "message": "Футаў за секунду"
+  },
+  "squareMeter": {
+    "message": "Квадратны метр"
+  },
+  "squareKilometer": {
+    "message": "Квадратны кіламетр"
+  },
+  "squareCentimeter": {
+    "message": "Квадратны сантыметр"
+  },
+  "squareInch": {
+    "message": "Квадратная цаля"
+  },
+  "squareFoot": {
+    "message": "Квадратны фут"
+  },
+  "acre": {
+    "message": "Акр"
+  },
+  "hectare": {
+    "message": "Гектар"
+  },
+  "levelComplete": {
+    "message": "Завершана!"
+  },
+  "levelReady": {
+    "message": "Гатова!"
+  },
+  "resetGame": {
+    "message": "Скінуць гульню"
+  },
+  "mainMenu": {
+    "message": "Галоўнае меню"
+  },
+  "browserWordle": {
+    "message": "Гульня Wordle для браўзера"
+  },
+  "wordleDescription": {
+    "message": "Адгадайце слова з 5 літар за 6 спроб"
+  },
+  "browserTetris": {
+    "message": "Гульня «Тэтрыс» для браўзера"
+  },
+  "tetrisDescription": {
+    "message": "Класічная гульня-галаваломка са складаннем блокаў"
+  },
+  "browser2048": {
+    "message": "Гульня «2048» для браўзера"
+  },
+  "2048Description": {
+    "message": "Аб’ядноўвайце пліткі, каб дайсці да пліткі з лікам 2048"
+  },
+  "browserMinesweeper": {
+    "message": "Гульня «Сапёр» для браўзера"
+  },
+  "minesweeperDescription": {
+    "message": "Класічная гульня-галаваломка, у якой трэба пазбягаць схаваных мін"
+  },
+  "browserFlappyBird": {
+    "message": "Гульня Flappy Bird для браўзера"
+  },
+  "flappyBirdDescription": {
+    "message": "Кіруйце птушкай, якая ляціць праз вузкую прастору сярод труб"
+  },
+  "noNotesYet": {
+    "message": "Нататак пакуль няма"
+  },
+  "amazonMusic": {
+    "message": "Amazon Music"
+  },
+  "appleMusic": {
+    "message": "Apple Music"
+  },
+  "discord": {
+    "message": "Discord"
+  },
+  "evernote": {
+    "message": "Evernote"
+  },
+  "facebook": {
+    "message": "Facebook"
+  },
+  "gmail": {
+    "message": "Gmail"
+  },
+  "googleKeep": {
+    "message": "Google Keep"
+  },
+  "linkedin": {
+    "message": "LinkedIn"
+  },
+  "messenger": {
+    "message": "Messenger"
+  },
+  "notion": {
+    "message": "Notion"
+  },
+  "oneNote": {
+    "message": "OneNote"
+  },
+  "outlook": {
+    "message": "Outlook"
+  },
+  "slack": {
+    "message": "Slack"
+  },
+  "spotify": {
+    "message": "Spotify"
+  },
+  "teams": {
+    "message": "Teams"
+  },
+  "whatsApp": {
+    "message": "WhatsApp"
+  },
+  "x": {
+    "message": "X"
+  },
+  "yahooMail": {
+    "message": "Yahoo Mail"
+  },
+  "youtubeMusic": {
+    "message": "YouTube Music"
+  },
+  "youtube": {
+    "message": "YouTube"
+  },
+  "ready": {
+    "message": "Гатоўнасць да гульні"
+  },
+  "playing": {
+    "message": "Ідзе гульня"
+  },
+  "gameOverStatus": {
+    "message": "Канец гульні"
+  },
+  "youWon": {
+    "message": "Вы перамаглі!"
+  },
+  "youWin": {
+    "message": "ПЕРАМОГА!"
+  },
+  "gameReset": {
+    "message": "Скід гульні"
+  },
+  "levelCompleteStatus": {
+    "message": "Узровень пройдзены!"
+  },
+  "clickStartToPlay": {
+    "message": "Каб пачаць гульню, націсніце «СТАРТ»"
+  },
+  "notEnoughLetters": {
+    "message": "Недастаткова літар"
+  },
+  "gameOverWordWas": {
+    "message": "Канец гульні! Гэта было слова "
+  },
+  "youWonHeart": {
+    "message": "Вы перамаглі! ♡"
+  },
+  "newBestTime": {
+    "message": "НОВЫ НАЙЛЕПШЫ ЧАС!"
+  },
+  "noMoveToUndo": {
+    "message": "Няма рухаў, якія можна адрабіць."
+  },
+  "undoDisabled": {
+    "message": "Функцыя «Адрабіць» адключана."
+  },
+  "gameOverExclamationMark": {
+    "message": "КАНЕЦ ГУЛЬНІ"
+  },
+  "gameOverMessage": {
+    "message": "Канец гульні"
+  },
+  "pausedStatus": {
+    "message": "ПРЫПЫНЕНА"
+  },
+  "calculatorRootNotFound": {
+    "message": "Не ўдалося знайсці каранёвы элемент калькулятара. Упэўніцеся, што ў calculator.html ёсць элемент з ідэнтыфікатарам «root»."
+  },
+  "itemAddedToClipboard": {
+    "message": "Аб’ект дададзены ў гісторыю буфера абмену"
+  },
+  "itemAlreadyExists": {
+    "message": "Аб’ект ужо знаходзіцца ў буферы абмену"
+  },
+  "failedToReadClipboard": {
+    "message": "Не ўдалося прачытаць змесціва буфера абмену. Праверце дазволы."
+  },
+  "copiedToClipboard": {
+    "message": "Скапіравана ў буфер абмену!"
+  },
+  "failedToCopy": {
+    "message": "Не ўдалося скапіраваць у буфер абмену"
+  },
+  "itemPinUpdated": {
+    "message": "Стан замацоўвання аб’екта абноўлены"
+  },
+  "itemDeleted": {
+    "message": "Аб’ект выдалены"
+  },
+  "allItemsCleared": {
+    "message": "Усе аб’екты выдалены"
+  },
+  "unpinnedItemsCleared": {
+    "message": "Незамацаваныя аб’екты выдалены"
+  },
+  "justNow": {
+    "message": "Толькі што"
+  },
+  "minutesAgo": {
+    "message": "{0} хв таму"
+  },
+  "hoursAgo": {
+    "message": "{0} гадз таму"
+  },
+  "daysAgo": {
+    "message": "{0} сут таму"
+  },
+  "clipboardNote": {
+    "message": "Нататка:"
+  },
+  "clipboardPermissionsNote": {
+    "message": "Для правільнай працы гэтаму менеджару буфера абмену патрабуюцца дазволы для буфера абмену."
+  },
+  "pasteFromClipboard": {
+    "message": "📋 Уставіць з буфера абмену"
+  },
+  "itemsCount": {
+    "message": "Аб’ектаў: {0}/{1}"
+  },
+  "clearUnpinnedItems": {
+    "message": "Выдаліць незамацаваныя аб’екты"
+  },
+  "clearAllItems": {
+    "message": "Выдаліць усе аб’екты"
+  },
+  "searchClipboardItems": {
+    "message": "Пошук у буферы абмену..."
+  },
+  "noClipboardItems": {
+    "message": "Не знойдзена аб’ектаў у буферы абмену."
+  },
+  "useClipboardPaste": {
+    "message": "Каб дадаць аб’екты ў сваю гісторыю, выберыце «Уставіць з буфера абмену»."
+  },
+  "copyToClipboardAction": {
+    "message": "Капіраваць у буфер абмену"
+  },
+  "unpinItem": {
+    "message": "Адмацаваць аб’ект"
+  },
+  "pinItem": {
+    "message": "Замацаваць аб’ект"
+  },
+  "deleteItem": {
+    "message": "Выдаліць аб’ект"
+  },
+  "confirmDelete": {
+    "message": "Пацвердзіць выдаленне"
+  },
+  "confirmDeleteMessage": {
+    "message": "Вы сапраўды хочаце выдаліць гэты аб’ект буфера абмену?"
+  },
+  "cancel": {
+    "message": "Адмяніць"
+  },
+  "delete": {
+    "message": "Выдаліць"
+  },
+  "copiedToClipboardValue": {
+    "message": "Скапіравана ў буфер абмену: {0}"
+  },
+  "colorPickerTitle": {
+    "message": "Выбар колераў і стваральнік палітраў"
+  },
+  "hex": {
+    "message": "HEX"
+  },
+  "red": {
+    "message": "Чырв (R)"
+  },
+  "green": {
+    "message": "Зял (G)"
+  },
+  "blue": {
+    "message": "Сіні (B)"
+  },
+  "hue": {
+    "message": "Адц (H)"
+  },
+  "saturation": {
+    "message": "Насыч (S)"
+  },
+  "lightness": {
+    "message": "Ярк (L)"
+  },
+  "copyHex": {
+    "message": "Капіраваць HEX"
+  },
+  "copyRgb": {
+    "message": "Капіраваць RGB"
+  },
+  "copyHsl": {
+    "message": "Капіраваць HSL"
+  },
+  "addToPalette": {
+    "message": "Дадаць да палітры"
+  },
+  "currentPalette": {
+    "message": "Бягучая палітра"
+  },
+  "paletteName": {
+    "message": "Назва палітры"
+  },
+  "savePalette": {
+    "message": "Захаваць палітру"
+  },
+  "savedPalettes": {
+    "message": "Захаваныя палітры"
+  },
+  "colorSchemes": {
+    "message": "Колеравыя схемы"
+  },
+  "useAsPalette": {
+    "message": "Выкарыстаць як палітру"
+  },
+  "bytes": {
+    "message": "Байты"
+  },
+  "kilobytes": {
+    "message": "КБ"
+  },
+  "megabytes": {
+    "message": "МБ"
+  },
+  "gigabytes": {
+    "message": "ГБ"
+  },
+  "clickToSelectFile": {
+    "message": "Націсніце, каб выбраць файл"
+  },
+  "maxFileSize": {
+    "message": "Максімальны памер файла 10 МБ"
+  },
+  "fileName": {
+    "message": "Імя файла:"
+  },
+  "fileSize": {
+    "message": "Памер файла:"
+  },
+  "fileType": {
+    "message": "Тып файла:"
+  },
+  "unknown": {
+    "message": "Невядома"
+  },
+  "lastModified": {
+    "message": "Апошняе змяненне:"
+  },
+  "preview": {
+    "message": "Папярэдні прагляд"
+  },
+  "base64EncodedData": {
+    "message": "Шыфраваныя даныя Base64:"
+  },
+  "base64DataPlaceholder": {
+    "message": "Тут з’явяцца шыфраваныя даныя Base64..."
+  },
+  "copyBase64": {
+    "message": "Капіраваць Base64"
+  },
+  "copyDataOnly": {
+    "message": "Капіраваць толькі даныя"
+  },
+  "never": {
+    "message": "Ніколі"
+  },
+  "failedToLoadSettings": {
+    "message": "Не ўдалося загрузіць налады"
+  },
+  "failedToSaveSettings": {
+    "message": "Не ўдалося захаваць налады"
+  },
+  "smartConverterEnabled": {
+    "message": "«Разумны канвертар адзінак» уключаны"
+  },
+  "smartConverterDisabled": {
+    "message": "«Разумны канвертар адзінак» выключаны"
+  },
+  "failedToUpdateConverter": {
+    "message": "Не ўдалося абнавіць стан канвертара"
+  },
+  "baseCurrencyChanged": {
+    "message": "Базавая валюта зменена на {0}"
+  },
+  "tooltipsDisabled": {
+    "message": "Усплывальныя падказкі адключаны"
+  },
+  "tooltipsEnabled": {
+    "message": "Усплывальныя падказкі ўключаны"
+  },
+  "statisticsReset": {
+    "message": "Скід статыстыкі"
+  },
+  "failedToResetStats": {
+    "message": "Не ўдалося скінуць статыстыку"
+  },
+  "testConversionTriggered": {
+    "message": "Запушчана тэставая канвертацыя: адкрыйце любую вэб-старонку са значэннямі ў валюце!"
+  },
+  "smartUnitConverter": {
+    "message": "💱 Разумны канвертар адзінак"
+  },
+  "enabled": {
+    "message": "Уключана"
+  },
+  "disabled": {
+    "message": "Адключана"
+  },
+  "smartConverterDescription": {
+    "message": "Аўтаматычна распазнае значэнні ў валюце на вэб-старонках і паказвае пералічаныя вынікі, калі навесці курсор. Працуе на любым вэб-сайце з інфармацыяй пра цэны."
+  },
+  "features": {
+    "message": "Функцыі"
+  },
+  "detectsCurrencies": {
+    "message": "Распазнае больш за 50 валют і сімвалаў"
+  },
+  "realtimeConversion": {
+    "message": "Канвертацыя ў рэальным часе пры навядзенні курсора"
+  },
+  "supportsFormats": {
+    "message": "Падтрымлівае розныя фарматы лікаў"
+  },
+  "worksOnAllSites": {
+    "message": "Працуе на ўсіх вэб-сайтах"
+  },
+  "lightweightFast": {
+    "message": "Лёгкі і хуткі"
+  },
+  "baseCurrency": {
+    "message": "Базавая валюта"
+  },
+  "showTooltips": {
+    "message": "Паказваць усплывальныя падказкі для канвертацыі"
+  },
+  "statistics": {
+    "message": "Статыстыка"
+  },
+  "totalConversions": {
+    "message": "Усе канвертацыі"
+  },
+  "currenciesFound": {
+    "message": "Знойдзеныя валюты"
+  },
+  "lastActivity": {
+    "message": "Апошняе дзеянне"
+  },
+  "testConverter": {
+    "message": "Пратэсціраваць канвертар"
+  },
+  "resetStatistics": {
+    "message": "Скінуць статыстыку"
+  },
+  "howToUse": {
+    "message": "Як карыстацца"
+  },
+  "step1": {
+    "message": "1. Уключыце Разумны канвертар адзінак пераключальнікам вышэй"
+  },
+  "step2": {
+    "message": "2. Перайдзіце на любы вэб-сайт са значэннямі ў валюце (напрыклад, сайты пакупак, артыкулы з навінамі)"
+  },
+  "step3": {
+    "message": "3. Наводзьце курсор на знойдзеныя лічбы ў валюце, каб паглядзець канвертацыю ў вашу базавую валюту"
+  },
+  "step4": {
+    "message": "4. Значэнні валюты пасля выяўлення пазначаюцца пункцірнымі межамі"
+  },
+  "toggleMode": {
+    "message": "Уключыць цёмны/светлы рэжым"
+  },
+  "breathingMode": {
+    "message": "Дыханне"
+  },
+  "stopwatchMode": {
+    "message": "Секундамер"
+  },
+  "loop": {
+    "message": "Таймер цыкла (канцэнтрацыя → перарыў)"
+  },
+  "custom": {
+    "message": "Стандартна:"
+  },
+  "minutes": {
+    "message": "хвіліны"
+  },
+  "loopTimer": {
+    "message": "Таймер цыкла (канцэнтрацыя → перарыў)"
+  },
+  "soundNotifications": {
+    "message": "Гукавыя апавяшчэнні"
+  },
+  "inhale": {
+    "message": "Удых:"
+  },
+  "hold": {
+    "message": "Трыманне:"
+  },
+  "exhale": {
+    "message": "Выдых"
+  },
+  "soundCues": {
+    "message": "Гукавыя меткі"
+  },
+  "lap": {
+    "message": "Круг"
+  },
+  "lapNumber": {
+    "message": "Круг {0}"
+  },
+  "timerRootNotFound": {
+    "message": "Не ўдалося знайсці каранёвы элемент таймера. Упэўніцеся, што ў timer.html ёсць элемент з ідэнтыфікатарам «root»."
+  },
+  "conversionLoaded": {
+    "message": "Канвертацыя загружана з гісторыі"
+  },
+  "historyCleared": {
+    "message": "Гісторыя ачышчана"
+  },
+  "switchUnits": {
+    "message": "Змяніць адзінкі"
+  },
+  "unitConverterRootNotFound": {
+    "message": "Не ўдалося знайсці каранёвы элемент Канвертара адзінак. Упэўніцеся, што ў unit-converter.html ёсць элемент з ідэнтыфікатарам «root»."
+  },
+  "searchForCity": {
+    "message": "Шукаць горад"
+  },
+  "clickOrSpaceToFlap": {
+    "message": "Націсніце на кнопку ці на прабел, каб адкінуць"
+  },
+  "highScoreLabel": {
+    "message": "Найбольшы лік: "
+  },
+  "congratulations": {
+    "message": "Віншуем!"
+  },
+  "freeShippingAmazon": {
+    "message": "+ бясплатная дастаўка на Amazon"
+  }
+}

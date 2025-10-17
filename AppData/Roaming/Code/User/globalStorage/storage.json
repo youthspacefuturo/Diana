@@ -1,0 +1,146 @@
+{
+    "telemetry.machineId": "d3982915a7e35f6943e00bf3b438d869c65c8e9670d0aec509ae9d64c953add5",
+    "telemetry.sqmId": "{12A819ED-3532-4626-B97C-64AEE8F13718}",
+    "telemetry.devDeviceId": "12fdafd0-bf58-44bc-a34c-82147eb6e80b",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///c%3A/Users/clara/Downloads/Space%20-%20Web/Space%20-%20Web"
+            }
+        ],
+        "emptyWindows": [
+            {
+                "backupFolder": "1760725373077"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///c%3A/Users/clara/Downloads/loja-youth%20%282%29%20%281%29/loja-youth%20%284%29%20%281%29/loja-youth%20%282%29%20%281%29/loja-youth/loja-youth": "__default__profile__",
+            "file:///c%3A/Users/clara/Documents/loja-youth": "__default__profile__",
+            "file:///c%3A/Users/clara/Downloads/loja-youth%20%282%29%20%281%29/loja-youth%20%284%29%20%281%29/loja-youth%20%282%29%20%281%29/loja-youth": "__default__profile__",
+            "file:///c%3A/Users/clara/Downloads/Space%20-%20Web%20%281%29/Space%20-%20Web/Space%20-%20Web": "__default__profile__",
+            "file:///c%3A/Users/clara/OneDrive/Desktop/Space%20-%20Web": "__default__profile__",
+            "file:///c%3A/Users/clara/OneDrive/Desktop/loja-youth": "__default__profile__",
+            "file:///c%3A/Users/clara/OneDrive/Documents/loja-youth": "__default__profile__",
+            "file:///c%3A/Users/clara/Downloads/Space%20-%20Web": "__default__profile__",
+            "file:///c%3A/Users/clara/Downloads/Space%20-%20Web/Space%20-%20Web": "__default__profile__",
+            "file:///c%3A/Users/clara/Downloads/Space%20-%20Web/Space%20-%20Web/src/pages/admin/management/notifications": "__default__profile__"
+        },
+        "emptyWindows": {
+            "1760725373077": "__default__profile__"
+        }
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "backupPath": "C:\\Users\\clara\\AppData\\Roaming\\Code\\Backups\\1760725373077",
+            "uiState": {
+                "mode": 0,
+                "x": 168,
+                "y": 32,
+                "width": 1200,
+                "height": 800
+            }
+        },
+        "openedWindows": [
+            {
+                "folder": "file:///c%3A/Users/clara/Downloads/Space%20-%20Web/Space%20-%20Web",
+                "backupPath": "C:\\Users\\clara\\AppData\\Roaming\\Code\\Backups\\4c92035c1e379a76ba54c93589e63146",
+                "uiState": {
+                    "mode": 0,
+                    "x": 144,
+                    "y": 0,
+                    "width": 1208,
+                    "height": 816,
+                    "zoomLevel": -1
+                }
+            },
+            {
+                "backupPath": "C:\\Users\\clara\\AppData\\Roaming\\Code\\Backups\\1760725373077",
+                "uiState": {
+                    "mode": 0,
+                    "x": 168,
+                    "y": 32,
+                    "width": 1200,
+                    "height": 800
+                }
+            }
+        ]
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 200,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "dc641c76b917ac8b500afd293c097381": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "f18187f4b0e7c122d105fee9ad53dec0": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "a236893cb64907115eda5ef1442676e7": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "5582847c9ad8000d6efd3537a1ecdb46": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "0f1c0c2a901f8206c96ada9959cf8b7d": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "743f9b08e3f05ec98253d3297ed956de": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "c029f19e54db41bc5cd4284cc0f70f4e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "42c4e0caacfb0a13585a87b4f7e45703": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "ea4c29309aa6704d582965598c6d032f": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

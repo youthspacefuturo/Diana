@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Combineu les fitxes perquè sumin 2048"
+   },
+   "acre": {
+      "message": "Acre"
+   },
+   "addNewNote": {
+      "message": "Afegeix una nota nova"
+   },
+   "addTimezone": {
+      "message": "Afegeix fus horari"
+   },
+   "addToPalette": {
+      "message": "Afegeix a la paleta"
+   },
+   "addWebsiteLink": {
+      "message": "Afegeix enllaç de lloc web"
+   },
+   "allItemsCleared": {
+      "message": "S'han eliminat tots els elements"
+   },
+   "alreadyAdded": {
+      "message": "Ja s'ha afegit"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Àrea"
+   },
+   "arrowKeysInstruction": {
+      "message": "Tecles de fletxa: Controla la direcció de la serp"
+   },
+   "autos": {
+      "message": "Automòbils"
+   },
+   "back": {
+      "message": "Enrere"
+   },
+   "base64DataPlaceholder": {
+      "message": "Les dades amb codificació Base64 apareixeran aquí..."
+   },
+   "base64EncodedData": {
+      "message": "Dades amb codificació Base64:"
+   },
+   "baseCurrency": {
+      "message": "Divisa base"
+   },
+   "baseCurrencyChanged": {
+      "message": "La divisa base s'ha canviat a {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Clàssic joc arcade Trenca blocs"
+   },
+   "breathingMode": {
+      "message": "Respiració"
+   },
+   "browser2048": {
+      "message": "Navegador 2048"
+   },
+   "browserBrickBreaker": {
+      "message": "Navegador Trenca blocs"
+   },
+   "browserFlappyBird": {
+      "message": "Navegador Flappy Bird"
+   },
+   "browserMinesweeper": {
+      "message": "Navegador Cercamines"
+   },
+   "browserSnake": {
+      "message": "Navegador Serp"
+   },
+   "browserSolitaire": {
+      "message": "Navegador Solitari"
+   },
+   "browserTetris": {
+      "message": "Navegador Tetris"
+   },
+   "browserWordle": {
+      "message": "Navegador Paraula del dia"
+   },
+   "by": {
+      "message": "Per"
+   },
+   "bytes": {
+      "message": "Bytes"
+   },
+   "calculator": {
+      "message": "Calculadora"
+   },
+   "calculatorDescription": {
+      "message": "Una calculadora senzilla amb operacions aritmètiques i funcions de memòria"
+   },
+   "calculatorRootNotFound": {
+      "message": "No s'ha pogut trobar l'element root per a la Calculadora. Assegureu-vos que al fitxer calculator.html hi hagi un element que tingui l'ID 'root'."
+   },
+   "cancel": {
+      "message": "Cancel·la"
+   },
+   "celsius": {
+      "message": "Celsius"
+   },
+   "centimeter": {
+      "message": "Centímetre"
+   },
+   "chat": {
+      "message": "Xat"
+   },
+   "clear": {
+      "message": "Esborra"
+   },
+   "clearAllItems": {
+      "message": "Elimina tots els elements"
+   },
+   "clearHistory": {
+      "message": "Esborra l'historial"
+   },
+   "clearUnpinnedItems": {
+      "message": "Elimina els elements sense ancorar"
+   },
+   "clickInstruction": {
+      "message": "Clic: Selecciona cartes i les mou"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Feu clic o premeu la barra espaiadora per batre"
+   },
+   "clickStartToPlay": {
+      "message": "Feu Clic a INICIA per jugar"
+   },
+   "clickToSelectFile": {
+      "message": "Feu clic per seleccionar un fitxer"
+   },
+   "clipboardManager": {
+      "message": "Gestor del porta-retalls"
+   },
+   "clipboardManagerDescription": {
+      "message": "Eina de porta-retalls sense connexió que emmagatzema localment els fragments de text que s'acaben de copiar"
+   },
+   "clipboardNote": {
+      "message": "Nota:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Aquest gestor del porta-retalls ha de tenir permisos de porta-retalls perquè funcioni correctament."
+   },
+   "close": {
+      "message": "Tanca"
+   },
+   "collapse": {
+      "message": "Contrau"
+   },
+   "colorPicker": {
+      "message": "Selector de colors"
+   },
+   "colorPickerDescription": {
+      "message": "Trieu els colors i creeu-ne paletes"
+   },
+   "colorPickerTitle": {
+      "message": "Selector de colors i Creador de paletes"
+   },
+   "colorSchemes": {
+      "message": "Esquemes de colors"
+   },
+   "communication": {
+      "message": "Comunicació"
+   },
+   "confirmDelete": {
+      "message": "Confirma l'eliminació"
+   },
+   "confirmDeleteMessage": {
+      "message": "Segur que voleu eliminar aquest element del porta-retalls?"
+   },
+   "congratulations": {
+      "message": "Enhorabona!"
+   },
+   "conversionLoaded": {
+      "message": "La conversió s'ha carregat de l'historial"
+   },
+   "convert": {
+      "message": "Converteix"
+   },
+   "copied": {
+      "message": "S'ha copiat"
+   },
+   "copiedToClipboard": {
+      "message": "S'ha copiat al porta-retalls"
+   },
+   "copiedToClipboardValue": {
+      "message": "{0} s'ha copiat al porta-retalls"
+   },
+   "copyBase64": {
+      "message": "Copia Base64"
+   },
+   "copyDataOnly": {
+      "message": "Copia només les dades"
+   },
+   "copyHex": {
+      "message": "Copia HEX"
+   },
+   "copyHsl": {
+      "message": "Copia HSL"
+   },
+   "copyRgb": {
+      "message": "Copia RGB"
+   },
+   "copyToClipboard": {
+      "message": "Copia al porta-retalls"
+   },
+   "copyToClipboardAction": {
+      "message": "Copia al porta-retalls"
+   },
+   "cup": {
+      "message": "Tassa"
+   },
+   "currenciesFound": {
+      "message": "Divises trobades"
+   },
+   "currentPalette": {
+      "message": "Paleta actual"
+   },
+   "currentTime": {
+      "message": "Hora actual"
+   },
+   "custom": {
+      "message": "Personalitzat:"
+   },
+   "customize": {
+      "message": "Personalitza"
+   },
+   "customizeDescription": {
+      "message": "Definiu el vostre navegador: personalitzeu el tauler lateral perquè coincideixi amb el vostre estil."
+   },
+   "day": {
+      "message": "Dia"
+   },
+   "daysAgo": {
+      "message": "Fa {0} dies"
+   },
+   "deals": {
+      "message": "Ofertes"
+   },
+   "dealsDescription": {
+      "message": "Aprofiteu les millors ofertes d'avui i gaudiu d'un fantàstic estalvi. Cada dia hi ha ofertes noves. Comproveu-les."
+   },
+   "delete": {
+      "message": "Suprimeix"
+   },
+   "deleteItem": {
+      "message": "Elimina l'element"
+   },
+   "deleteNote": {
+      "message": "Elimina la nota"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Detecta més de 50 divises i símbols"
+   },
+   "disabled": {
+      "message": "Desactivat"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Doble clic: Mou la carta a la base automàticament"
+   },
+   "dragInstruction": {
+      "message": "Arrossega: Mou les cartes entre les columnes"
+   },
+   "dstActive": {
+      "message": "Horari d'estiu actiu"
+   },
+   "edit": {
+      "message": "Edita"
+   },
+   "enabled": {
+      "message": "Activat"
+   },
+   "energy": {
+      "message": "Energia"
+   },
+   "enterClickInstruction": {
+      "message": "Intro/Clic: Posa en marxa la bola"
+   },
+   "entertainment": {
+      "message": "Entreteniment"
+   },
+   "error": {
+      "message": "Error"
+   },
+   "errorLoadingNews": {
+      "message": "Error en carregar les notícies"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Exhala:"
+   },
+   "extShortDesc": {
+      "message": "Extensió del panell lateral del navegador"
+   },
+   "extTitle": {
+      "message": "Extensió del panell lateral"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Fahrenheit"
+   },
+   "failedToCopy": {
+      "message": "No s'ha pogut copiar al porta-retalls"
+   },
+   "failedToLoadNews": {
+      "message": "No s'han pogut carregar les notícies"
+   },
+   "failedToLoadSettings": {
+      "message": "No s'ha pogut carregar la configuració"
+   },
+   "failedToReadClipboard": {
+      "message": "No s'ha pogut llegir el porta-retalls. Comproveu-ne els permisos."
+   },
+   "failedToResetStats": {
+      "message": "No s'han pogut restablir les estadístiques"
+   },
+   "failedToSaveSettings": {
+      "message": "No s'ha pogut desar la configuració"
+   },
+   "failedToUpdateConverter": {
+      "message": "No s'ha pogut actualitzar l'estat del convertidor"
+   },
+   "fast": {
+      "message": "Ràpid"
+   },
+   "featured": {
+      "message": "Destacat"
+   },
+   "features": {
+      "message": "Funcions"
+   },
+   "feetPerSecond": {
+      "message": "Peus/segon"
+   },
+   "fileName": {
+      "message": "Nom del fitxer:"
+   },
+   "fileSize": {
+      "message": "Mida del fitxer:"
+   },
+   "fileSizeBase64": {
+      "message": "Mida del fitxer i Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Convertiu text i imatges a base64 i calculeu la mida dels fitxers"
+   },
+   "fileType": {
+      "message": "Tipus de fitxer:"
+   },
+   "finalScore": {
+      "message": "Puntuació final"
+   },
+   "finance": {
+      "message": "Finances"
+   },
+   "flappyBirdDescription": {
+      "message": "Feu volar un ocell a través d'obstacles estrets"
+   },
+   "fluidOunce": {
+      "message": "Unça líquida"
+   },
+   "focusTimer": {
+      "message": "Temporitzador de concentració"
+   },
+   "focusTimerDescription": {
+      "message": "Temporitzador en forma de tomàquet, guia per a la respiració i eines de cronòmetre per a la productivitat i la concentració"
+   },
+   "foot": {
+      "message": "Peu"
+   },
+   "freeShippingAmazon": {
+      "message": "Més compres gratis a Amazon"
+   },
+   "from": {
+      "message": "De"
+   },
+   "gallon": {
+      "message": "Galó (EUA)"
+   },
+   "gameControls": {
+      "message": "Controls del joc"
+   },
+   "gameOver": {
+      "message": "Final de la partida"
+   },
+   "gameOverExclamation": {
+      "message": "Final de la partida!"
+   },
+   "gameOverExclamationMark": {
+      "message": "FINAL DE LA PARTIDA"
+   },
+   "gameOverMessage": {
+      "message": "Final de la partida"
+   },
+   "gameOverStatus": {
+      "message": "Final de la partida"
+   },
+   "gameOverWordWas": {
+      "message": "Final de la partida! La paraula era "
+   },
+   "gamePaused": {
+      "message": "Joc en pausa"
+   },
+   "gameReset": {
+      "message": "Restabliment del joc"
+   },
+   "gameStats": {
+      "message": "Estadístiques del joc"
+   },
+   "games": {
+      "message": "Jocs"
+   },
+   "gamesDescription": {
+      "message": "Us cal una pausa? Proveu els nostres petits jocs i relaxeu-vos una mica."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gram"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Salut"
+   },
+   "hectare": {
+      "message": "Hectàrea"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Puntuació alta"
+   },
+   "highScoreLabel": {
+      "message": "Puntuació alta: "
+   },
+   "history": {
+      "message": "Historial"
+   },
+   "historyCleared": {
+      "message": "S'ha eliminat l'historial"
+   },
+   "hold": {
+      "message": "Aguanta:"
+   },
+   "home": {
+      "message": "Inici"
+   },
+   "homeDescription": {
+      "message": "Cerqueu de manera més intel·ligent al tauler lateral. Compareu ràpidament els resultats i exploreu Internet amb facilitat."
+   },
+   "hour": {
+      "message": "Hora"
+   },
+   "hoursAgo": {
+      "message": "Fa {0} h"
+   },
+   "howToUse": {
+      "message": "Instruccions d'ús"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Polzada"
+   },
+   "info": {
+      "message": "Informació"
+   },
+   "inhale": {
+      "message": "Inspira:"
+   },
+   "itemAddedToClipboard": {
+      "message": "L'element s'ha afegit a l'historial del porta-retalls"
+   },
+   "itemAlreadyExists": {
+      "message": "L'element ja existeix al porta-retalls"
+   },
+   "itemDeleted": {
+      "message": "S'ha eliminat l'element"
+   },
+   "itemPinUpdated": {
+      "message": "S'ha actualitzat l'estat d'ancoratge de l'element"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} elements"
+   },
+   "justNow": {
+      "message": "Just ara"
+   },
+   "kelvin": {
+      "message": "Kelvin"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilogram"
+   },
+   "kilometer": {
+      "message": "Kilòmetre"
+   },
+   "kilometersPerHour": {
+      "message": "Kilòmetres/hora"
+   },
+   "knot": {
+      "message": "Nus"
+   },
+   "lap": {
+      "message": "Volta"
+   },
+   "lapNumber": {
+      "message": "Volta {0}"
+   },
+   "lastActivity": {
+      "message": "Darrera activitat"
+   },
+   "lastModified": {
+      "message": "Darrera modificació:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Fletxes esquerra/dreta: Mou la pala"
+   },
+   "length": {
+      "message": "Longitud"
+   },
+   "level": {
+      "message": "Nivell"
+   },
+   "levelComplete": {
+      "message": "Complet!"
+   },
+   "levelCompleteStatus": {
+      "message": "Nivell completat!"
+   },
+   "levelReady": {
+      "message": "Llest!"
+   },
+   "lifestyle": {
+      "message": "Estil de vida"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Lleuger i ràpid"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Litre"
+   },
+   "lives": {
+      "message": "Vides"
+   },
+   "loading": {
+      "message": "S'està carregant..."
+   },
+   "loadingNews": {
+      "message": "S'estan carregant notícies..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Temporitzador en bucle (Concentració → Pausa)"
+   },
+   "loopTimer": {
+      "message": "Temporitzador en bucle (Concentració → Pausa)"
+   },
+   "mainMenu": {
+      "message": "Menú principal"
+   },
+   "maxFileSize": {
+      "message": "Mida màxima de fitxer: 10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Metre"
+   },
+   "metersPerSecond": {
+      "message": "Metres/segon"
+   },
+   "mile": {
+      "message": "Milla"
+   },
+   "milesPerHour": {
+      "message": "Milles/hora"
+   },
+   "milliliter": {
+      "message": "Mil·lilitre"
+   },
+   "millimeter": {
+      "message": "Mil·límetre"
+   },
+   "minesweeperDescription": {
+      "message": "Clàssic trencaclosques en què s'han d'evitar les mines amagades"
+   },
+   "minute": {
+      "message": "Minut"
+   },
+   "minutes": {
+      "message": "minuts"
+   },
+   "minutesAgo": {
+      "message": "Fa {0} m"
+   },
+   "month": {
+      "message": "Mes"
+   },
+   "moreDeals": {
+      "message": "Més ofertes"
+   },
+   "moreNews": {
+      "message": "Més noticies"
+   },
+   "moves": {
+      "message": "Moviments"
+   },
+   "music": {
+      "message": "Música"
+   },
+   "myWebsites": {
+      "message": "ELS MEUS LLOCS WEB"
+   },
+   "never": {
+      "message": "Mai"
+   },
+   "newBestTime": {
+      "message": "NOU MILLOR TEMPS!"
+   },
+   "newNote": {
+      "message": "Nota nova"
+   },
+   "news": {
+      "message": "Notícies"
+   },
+   "newsDescription": {
+      "message": "Informeu-vos de les notícies més recents i els temes del moment de tot el món."
+   },
+   "nextLevel": {
+      "message": "Següent nivell"
+   },
+   "noClipboardItems": {
+      "message": "No s'han trobat elements del porta-retalls."
+   },
+   "noMoveToUndo": {
+      "message": "No hi ha cap moviment a desfer."
+   },
+   "noNotesFound": {
+      "message": "No s'han trobat notes que coincideixin"
+   },
+   "noNotesYet": {
+      "message": "Encara no hi ha notes"
+   },
+   "noTimezonesFound": {
+      "message": "No s'han trobat fusos horaris per"
+   },
+   "normal": {
+      "message": "Normal"
+   },
+   "notEnoughLetters": {
+      "message": "No hi ha suficients lletres"
+   },
+   "notes": {
+      "message": "Notes"
+   },
+   "notesDescription": {
+      "message": "Captureu a l'instant el que penseu! Anoteu les idees i creeu llistes fàcilment."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "A l'esquerra"
+   },
+   "onTheRight": {
+      "message": "A la dreta"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Unça"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: Posa en pausa o continua el joc"
+   },
+   "paletteName": {
+      "message": "Nom de la paleta"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Enganxa del porta-retalls"
+   },
+   "pause": {
+      "message": "Posa en pausa"
+   },
+   "paused": {
+      "message": "EN PAUSA"
+   },
+   "pausedStatus": {
+      "message": "EN PAUSA"
+   },
+   "pinItem": {
+      "message": "Ancora l'element"
+   },
+   "pint": {
+      "message": "Pinta"
+   },
+   "playAgain": {
+      "message": "Torna a jugar"
+   },
+   "playing": {
+      "message": "S'està jugant"
+   },
+   "pound": {
+      "message": "Lliura"
+   },
+   "powerUps": {
+      "message": "Potenciadors"
+   },
+   "precision": {
+      "message": "Precisió"
+   },
+   "pressSpaceToResume": {
+      "message": "Premeu la barra espaiadora o feu clic a Continua per continuar"
+   },
+   "pressure": {
+      "message": "Pressió"
+   },
+   "preview": {
+      "message": "Previsualització"
+   },
+   "published": {
+      "message": "Publicat"
+   },
+   "quart": {
+      "message": "Quart"
+   },
+   "ready": {
+      "message": "Preparat per jugar"
+   },
+   "realtimeConversion": {
+      "message": "Conversió en temps real col·locant el cursor al damunt"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Elimina"
+   },
+   "removeTimezone": {
+      "message": "Elimina"
+   },
+   "reset": {
+      "message": "Restableix"
+   },
+   "resetGame": {
+      "message": "Restableix el joc"
+   },
+   "resetStatistics": {
+      "message": "Restableix les estadístiques"
+   },
+   "restart": {
+      "message": "Reinicia"
+   },
+   "restartInstruction": {
+      "message": "Reinicia: Comença una partida nova"
+   },
+   "resume": {
+      "message": "Continua"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Desa la paleta"
+   },
+   "savedPalettes": {
+      "message": "Paletes desades"
+   },
+   "score": {
+      "message": "Puntuació"
+   },
+   "search": {
+      "message": "Cerca"
+   },
+   "searchClipboardItems": {
+      "message": "Cerca elements del porta-retalls..."
+   },
+   "searchForCity": {
+      "message": "Cerca una ciutat"
+   },
+   "searchForNote": {
+      "message": "Cerca"
+   },
+   "searchTimezone": {
+      "message": "Cerca el fus horari..."
+   },
+   "second": {
+      "message": "Segon"
+   },
+   "send": {
+      "message": "Envia"
+   },
+   "settings": {
+      "message": "Configuració"
+   },
+   "showTooltips": {
+      "message": "Mostra els indicadors de funcions de conversió"
+   },
+   "sidePanelPosition": {
+      "message": "POSICIÓ DEL TAULER LATERAL"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Lent"
+   },
+   "smartConverterDescription": {
+      "message": "Detecta automàticament els valors de les divises a les pàgines web i en mostra les conversions col·locant el cursor al damunt. Funciona en qualsevol lloc web que contingui informació sobre preus."
+   },
+   "smartConverterDisabled": {
+      "message": "S'ha desactivat el Convertidor intel·ligent d'unitats"
+   },
+   "smartConverterEnabled": {
+      "message": "S'ha activat el Convertidor intel·ligent d'unitats"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Convertidor intel·ligent d'unitats"
+   },
+   "snakeDescription": {
+      "message": "Clàssic joc de la Serp amb funcions modernes"
+   },
+   "social": {
+      "message": "Social"
+   },
+   "solitaireDescription": {
+      "message": "Clàssic joc de cartes Klondike"
+   },
+   "soundCues": {
+      "message": "Indicacions de sons"
+   },
+   "soundNotifications": {
+      "message": "Notificacions de sons"
+   },
+   "spaceInstruction": {
+      "message": "Barra espaiadora: Posa en pausa o continua el joc"
+   },
+   "speed": {
+      "message": "Velocitat"
+   },
+   "speedCategory": {
+      "message": "Velocitat"
+   },
+   "sponsored": {
+      "message": "Patrocinada"
+   },
+   "sports": {
+      "message": "Esports"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Centímetre quadrat"
+   },
+   "squareFoot": {
+      "message": "Peu quadrat"
+   },
+   "squareInch": {
+      "message": "Polzada quadrada"
+   },
+   "squareKilometer": {
+      "message": "Kilòmetre quadrat"
+   },
+   "squareMeter": {
+      "message": "Metre quadrat"
+   },
+   "standardTime": {
+      "message": "Hora estàndard"
+   },
+   "start": {
+      "message": "Inicia"
+   },
+   "statistics": {
+      "message": "Estadístiques"
+   },
+   "statisticsReset": {
+      "message": "Restabliment de les estadístiques"
+   },
+   "step1": {
+      "message": "1. Activeu el Convertidor intel·ligent d'unitats amb el botó de commutació de dalt"
+   },
+   "step2": {
+      "message": "2. Visiteu qualsevol lloc web on hi hagi valors de divises, com ara llocs de compres o articles de notícies"
+   },
+   "step3": {
+      "message": "3. Col·loqueu el cursor damunt dels valors de divises detectats per veure les conversions a la vostra divisa base"
+   },
+   "step4": {
+      "message": "4. Els valors de divises es ressaltaran amb una línia de punts quan es detectin"
+   },
+   "stone": {
+      "message": "Pedra"
+   },
+   "stopwatchMode": {
+      "message": "Cronòmetre"
+   },
+   "supportsFormats": {
+      "message": "Admet diversos formats numèrics"
+   },
+   "swap": {
+      "message": "Canvia"
+   },
+   "switchUnits": {
+      "message": "Canvia les unitats"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Temperatura"
+   },
+   "testConversionTriggered": {
+      "message": "S'ha activat la conversió de prova. Comproveu qualsevol pàgina web on hi hagi valors de divisa"
+   },
+   "testConverter": {
+      "message": "Prova el Convertidor"
+   },
+   "tetrisDescription": {
+      "message": "Clàssic trencaclosques d'anar apilant blocs"
+   },
+   "time": {
+      "message": "Temps"
+   },
+   "timeDuration": {
+      "message": "Temps"
+   },
+   "timerRootNotFound": {
+      "message": "No s'ha pogut trobar l'element root per al Temporitzador. Assegureu-vos que al fitxer timer.html hi hagi un element que tingui l'ID 'root'."
+   },
+   "to": {
+      "message": "A"
+   },
+   "toggleMode": {
+      "message": "Activa o desactiva el mode fosc/clar"
+   },
+   "ton": {
+      "message": "Tona"
+   },
+   "tooltipsDisabled": {
+      "message": "S'han desactivat els indicadors de funcions"
+   },
+   "tooltipsEnabled": {
+      "message": "S'han activat els indicadors de funcions"
+   },
+   "topNews": {
+      "message": "Notícies destacades"
+   },
+   "totalConversions": {
+      "message": "Total de conversions"
+   },
+   "travel": {
+      "message": "Viatges"
+   },
+   "typeMessage": {
+      "message": "Escriviu un missatge..."
+   },
+   "undo": {
+      "message": "Desfés"
+   },
+   "undoDisabled": {
+      "message": "L'opció Desfés està desactivada."
+   },
+   "undoInstruction": {
+      "message": "Desfés: Desfà el darrer moviment"
+   },
+   "unitConverter": {
+      "message": "Convertidor d'unitats"
+   },
+   "unitConverterDescription": {
+      "message": "Convertidor d'unitats de diversos usos, optimitzat per a la distribució vertical compacta i l'ús sense connexió"
+   },
+   "unitConverterRootNotFound": {
+      "message": "No s'ha pogut trobar l'element root per al Convertidor d'unitats. Assegureu-vos que al fitxer unit-converter.html hi hagi un element que tingui l'ID 'root'."
+   },
+   "unknown": {
+      "message": "Desconegut"
+   },
+   "unpinItem": {
+      "message": "Desancora l'element"
+   },
+   "unpinnedItemsCleared": {
+      "message": "S'han eliminat els elements sense ancorar"
+   },
+   "useAsPalette": {
+      "message": "Utilitza com a paleta"
+   },
+   "useClipboardPaste": {
+      "message": "Feu servir \"Enganxa del porta-retalls\" per afegir elements a l'historial."
+   },
+   "utcOffset": {
+      "message": "Òfset UTC"
+   },
+   "utilities": {
+      "message": "Utilitats"
+   },
+   "utilitiesDescription": {
+      "message": "Accediu ràpidament a eines pràctiques que simplifiquen les tasques i augmenten la productivitat."
+   },
+   "utility": {
+      "message": "Utilitat"
+   },
+   "video": {
+      "message": "Vídeos"
+   },
+   "volume": {
+      "message": "Volum"
+   },
+   "wallCollision": {
+      "message": "Col·lisió del mur"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Controls alternatius"
+   },
+   "weather": {
+      "message": "El temps"
+   },
+   "week": {
+      "message": "Setmana"
+   },
+   "weight": {
+      "message": "Pes"
+   },
+   "welcomeToChat": {
+      "message": "Us donem la benvinguda al xat!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Endevineu una paraula de 5 lletres en 6 intents"
+   },
+   "worksOnAllSites": {
+      "message": "Funciona a tots els llocs web"
+   },
+   "worldClock": {
+      "message": "Rellotge mundial"
+   },
+   "worldClockDescription": {
+      "message": "Vegeu les hores de diferents fusos horaris"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Iarda"
+   },
+   "year": {
+      "message": "Any"
+   },
+   "youWin": {
+      "message": "HEU GUANYAT!"
+   },
+   "youWon": {
+      "message": "Heu guanyat!"
+   },
+   "youWonHeart": {
+      "message": "Heu guanyat! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

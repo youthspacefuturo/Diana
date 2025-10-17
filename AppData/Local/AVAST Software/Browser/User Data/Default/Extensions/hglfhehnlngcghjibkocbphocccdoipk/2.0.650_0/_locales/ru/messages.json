@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Объединяйте плитки, чтобы получить число 2048"
+   },
+   "acre": {
+      "message": "Акр"
+   },
+   "addNewNote": {
+      "message": "Добавить заметку"
+   },
+   "addTimezone": {
+      "message": "Добавить часовой пояс"
+   },
+   "addToPalette": {
+      "message": "Добавить в палитру"
+   },
+   "addWebsiteLink": {
+      "message": "Добавить ссылку на веб-сайт"
+   },
+   "allItemsCleared": {
+      "message": "Все элементы удалены"
+   },
+   "alreadyAdded": {
+      "message": "Уже добавлено"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Площадь"
+   },
+   "arrowKeysInstruction": {
+      "message": "Клавиши со стрелками: управление направлением змейки"
+   },
+   "autos": {
+      "message": "Авто"
+   },
+   "back": {
+      "message": "Назад"
+   },
+   "base64DataPlaceholder": {
+      "message": "Данные в кодировке Base64 появятся здесь..."
+   },
+   "base64EncodedData": {
+      "message": "Данные в кодировке Base64:"
+   },
+   "baseCurrency": {
+      "message": "Базовая валюта"
+   },
+   "baseCurrencyChanged": {
+      "message": "Базовая валюта изменена на {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Классическая аркадная игра Brick Breaker"
+   },
+   "breathingMode": {
+      "message": "Дыхание"
+   },
+   "browser2048": {
+      "message": "«2048» в браузере"
+   },
+   "browserBrickBreaker": {
+      "message": "Brick Breaker в браузере"
+   },
+   "browserFlappyBird": {
+      "message": "Flappy Bird в браузере"
+   },
+   "browserMinesweeper": {
+      "message": "«Сапер» в браузере"
+   },
+   "browserSnake": {
+      "message": "«Змейка» в браузере"
+   },
+   "browserSolitaire": {
+      "message": "Пасьянс в браузере"
+   },
+   "browserTetris": {
+      "message": "Тетрис в браузере"
+   },
+   "browserWordle": {
+      "message": "Wordle в браузере"
+   },
+   "by": {
+      "message": "От"
+   },
+   "bytes": {
+      "message": "Байты"
+   },
+   "calculator": {
+      "message": "Калькулятор"
+   },
+   "calculatorDescription": {
+      "message": "Простой калькулятор с базовыми арифметическими операциями и функциями памяти"
+   },
+   "calculatorRootNotFound": {
+      "message": "Не удалось найти корневой элемент для калькулятора. Убедитесь, что в calculator.html существует элемент с идентификатором root."
+   },
+   "cancel": {
+      "message": "Отмена"
+   },
+   "celsius": {
+      "message": "Градусы Цельсия"
+   },
+   "centimeter": {
+      "message": "Сантиметр"
+   },
+   "chat": {
+      "message": "Чат"
+   },
+   "clear": {
+      "message": "Очистить"
+   },
+   "clearAllItems": {
+      "message": "Удалить все элементы"
+   },
+   "clearHistory": {
+      "message": "Очистить журнал"
+   },
+   "clearUnpinnedItems": {
+      "message": "Удалить незакрепленные элементы"
+   },
+   "clickInstruction": {
+      "message": "Нажатие: выбор и перемещение карт"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Нажмите или пробел, чтобы взлететь"
+   },
+   "clickStartToPlay": {
+      "message": "Нажмите НАЧАТЬ, чтобы запустить игру"
+   },
+   "clickToSelectFile": {
+      "message": "Нажмите, чтобы выбрать файл"
+   },
+   "clipboardManager": {
+      "message": "Менеджер буфера обмена"
+   },
+   "clipboardManagerDescription": {
+      "message": "Автономный инструмент буфера обмена, который сохраняет недавно скопированные фрагменты текста на устройстве"
+   },
+   "clipboardNote": {
+      "message": "Примечание."
+   },
+   "clipboardPermissionsNote": {
+      "message": "Для правильной работы менеджера буфера обмена требуются разрешения на доступ к буферу обмена."
+   },
+   "close": {
+      "message": "Закрыть"
+   },
+   "collapse": {
+      "message": "Свернуть"
+   },
+   "colorPicker": {
+      "message": "Цветовой миксер"
+   },
+   "colorPickerDescription": {
+      "message": "Выбирайте цвета и создавайте палитры"
+   },
+   "colorPickerTitle": {
+      "message": "«Цветовой миксер» и «Создание палитры»"
+   },
+   "colorSchemes": {
+      "message": "Цветовые схемы"
+   },
+   "communication": {
+      "message": "Коммуникация"
+   },
+   "confirmDelete": {
+      "message": "Подтвердить удаление"
+   },
+   "confirmDeleteMessage": {
+      "message": "Вы действительно хотите удалить этот элемент из буфера обмена?"
+   },
+   "congratulations": {
+      "message": "Поздравляем!"
+   },
+   "conversionLoaded": {
+      "message": "Конвертация загружена из истории"
+   },
+   "convert": {
+      "message": "Конвертировать"
+   },
+   "copied": {
+      "message": "Скопировано!"
+   },
+   "copiedToClipboard": {
+      "message": "Скопировано в буфер обмена!"
+   },
+   "copiedToClipboardValue": {
+      "message": "Скопировано {0} в буфер обмена!"
+   },
+   "copyBase64": {
+      "message": "Копировать Base64"
+   },
+   "copyDataOnly": {
+      "message": "Копировать только данные"
+   },
+   "copyHex": {
+      "message": "Копировать HEX"
+   },
+   "copyHsl": {
+      "message": "Копировать HSL"
+   },
+   "copyRgb": {
+      "message": "Копировать RGB"
+   },
+   "copyToClipboard": {
+      "message": "Копировать в буфер обмена"
+   },
+   "copyToClipboardAction": {
+      "message": "Копировать в буфер обмена"
+   },
+   "cup": {
+      "message": "Чашка"
+   },
+   "currenciesFound": {
+      "message": "Найдено валют"
+   },
+   "currentPalette": {
+      "message": "Текущая палитра"
+   },
+   "currentTime": {
+      "message": "Текущее время"
+   },
+   "custom": {
+      "message": "Настроить:"
+   },
+   "customize": {
+      "message": "Настройка"
+   },
+   "customizeDescription": {
+      "message": "Персонализируйте свой браузер — настройте боковую панель по своему вкусу."
+   },
+   "day": {
+      "message": "День"
+   },
+   "daysAgo": {
+      "message": "{0} д. назад"
+   },
+   "deals": {
+      "message": "Акции"
+   },
+   "dealsDescription": {
+      "message": "Воспользуйтесь лучшими предложениями сегодня и экономьте по-крупному — просматривайте новые акции каждый день."
+   },
+   "delete": {
+      "message": "Удалить"
+   },
+   "deleteItem": {
+      "message": "Удалить элемент"
+   },
+   "deleteNote": {
+      "message": "Удалить заметку"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Распознает более 50 валют и символов"
+   },
+   "disabled": {
+      "message": "Выключено"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Двойное нажатие: автоматическое перемещение карты на соответствующую базу"
+   },
+   "dragInstruction": {
+      "message": "Перетаскивание: перемещение карт между стопками"
+   },
+   "dstActive": {
+      "message": "Летнее время активно"
+   },
+   "edit": {
+      "message": "Изменить"
+   },
+   "enabled": {
+      "message": "Включено"
+   },
+   "energy": {
+      "message": "Энергия"
+   },
+   "enterClickInstruction": {
+      "message": "Клавиша Enter/нажатие: запуск мяча"
+   },
+   "entertainment": {
+      "message": "Развлечения"
+   },
+   "error": {
+      "message": "Ошибка"
+   },
+   "errorLoadingNews": {
+      "message": "Ошибка при загрузке новостей"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Выдох:"
+   },
+   "extShortDesc": {
+      "message": "Расширение боковой панели браузера"
+   },
+   "extTitle": {
+      "message": "Удлинение боковой панели"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Градусы Фаренгейта"
+   },
+   "failedToCopy": {
+      "message": "Не удалось скопировать в буфер обмена"
+   },
+   "failedToLoadNews": {
+      "message": "Не удалось загрузить новости"
+   },
+   "failedToLoadSettings": {
+      "message": "Не удалось загрузить настройки"
+   },
+   "failedToReadClipboard": {
+      "message": "Не удалось прочитать буфер обмена. Проверьте наличие разрешений."
+   },
+   "failedToResetStats": {
+      "message": "Не удалось сбросить статистику"
+   },
+   "failedToSaveSettings": {
+      "message": "Не удалось сохранить настройки"
+   },
+   "failedToUpdateConverter": {
+      "message": "Не удалось обновить состояние конвертера"
+   },
+   "fast": {
+      "message": "Быстро"
+   },
+   "featured": {
+      "message": "Рекомендуемое"
+   },
+   "features": {
+      "message": "Функции"
+   },
+   "feetPerSecond": {
+      "message": "Футов в секунду"
+   },
+   "fileName": {
+      "message": "Имя файла:"
+   },
+   "fileSize": {
+      "message": "Размер файла:"
+   },
+   "fileSizeBase64": {
+      "message": "Размер файла и Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Конвертируйте текст и изображения в base64 и рассчитывайте размер файлов"
+   },
+   "fileType": {
+      "message": "Тип файла:"
+   },
+   "finalScore": {
+      "message": "Общий счет"
+   },
+   "finance": {
+      "message": "Финансы"
+   },
+   "flappyBirdDescription": {
+      "message": "Управляйте птицей, лавируя между трубами"
+   },
+   "fluidOunce": {
+      "message": "Жидкая унция"
+   },
+   "focusTimer": {
+      "message": "Таймер фокусировки"
+   },
+   "focusTimerDescription": {
+      "message": "Таймер Pomodoro, руководство по дыханию и секундомер для повышения производительности и осознанности"
+   },
+   "foot": {
+      "message": "Фут"
+   },
+   "freeShippingAmazon": {
+      "message": "+ бесплатная доставка при заказе с Amazon"
+   },
+   "from": {
+      "message": "Из"
+   },
+   "gallon": {
+      "message": "Галлон (США)"
+   },
+   "gameControls": {
+      "message": "Управление игрой"
+   },
+   "gameOver": {
+      "message": "Конец игры"
+   },
+   "gameOverExclamation": {
+      "message": "Конец игры!"
+   },
+   "gameOverExclamationMark": {
+      "message": "КОНЕЦ ИГРЫ"
+   },
+   "gameOverMessage": {
+      "message": "Конец игры"
+   },
+   "gameOverStatus": {
+      "message": "Конец игры"
+   },
+   "gameOverWordWas": {
+      "message": "Конец игры! Это слово "
+   },
+   "gamePaused": {
+      "message": "Игра приостановлена"
+   },
+   "gameReset": {
+      "message": "Сброс игры"
+   },
+   "gameStats": {
+      "message": "Статистика игры"
+   },
+   "games": {
+      "message": "Игры"
+   },
+   "gamesDescription": {
+      "message": "Хотите передохнуть? Попробуйте мини-игры для быстрого расслабления."
+   },
+   "gigabytes": {
+      "message": "ГБ"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Грамм"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Здоровье"
+   },
+   "hectare": {
+      "message": "Гектар"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Рекорд"
+   },
+   "highScoreLabel": {
+      "message": "Рекорд: "
+   },
+   "history": {
+      "message": "Журнал"
+   },
+   "historyCleared": {
+      "message": "Журнал очищен"
+   },
+   "hold": {
+      "message": "Задержка дыхания:"
+   },
+   "home": {
+      "message": "Главная"
+   },
+   "homeDescription": {
+      "message": "Выполняйте поиск эффективнее с помощью боковой панели — быстро сравнивайте результаты поиска и с легкостью просматривайте веб-страницы."
+   },
+   "hour": {
+      "message": "Час"
+   },
+   "hoursAgo": {
+      "message": "{0} ч назад"
+   },
+   "howToUse": {
+      "message": "Инструкция"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Дюйм"
+   },
+   "info": {
+      "message": "Информация"
+   },
+   "inhale": {
+      "message": "Вдох:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Элемент добавлен в журнал буфера обмена"
+   },
+   "itemAlreadyExists": {
+      "message": "Элемент уже содержится в буфере обмена"
+   },
+   "itemDeleted": {
+      "message": "Элемент удален"
+   },
+   "itemPinUpdated": {
+      "message": "Статус закрепленного элемента обновлен"
+   },
+   "itemsCount": {
+      "message": "Элементов: {0}/{1}"
+   },
+   "justNow": {
+      "message": "Только что"
+   },
+   "kelvin": {
+      "message": "Кельвин"
+   },
+   "kilobytes": {
+      "message": "КБ"
+   },
+   "kilogram": {
+      "message": "Килограмм"
+   },
+   "kilometer": {
+      "message": "Километр"
+   },
+   "kilometersPerHour": {
+      "message": "Километров в час"
+   },
+   "knot": {
+      "message": "Узел"
+   },
+   "lap": {
+      "message": "Заход"
+   },
+   "lapNumber": {
+      "message": "Заход {0}"
+   },
+   "lastActivity": {
+      "message": "Последняя операция"
+   },
+   "lastModified": {
+      "message": "Последнее изменение:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Стрелки влево/вправо: перемещение платформы"
+   },
+   "length": {
+      "message": "Длина"
+   },
+   "level": {
+      "message": "Уровень"
+   },
+   "levelComplete": {
+      "message": "Выполнено!"
+   },
+   "levelCompleteStatus": {
+      "message": "Уровень пройден!"
+   },
+   "levelReady": {
+      "message": "Готово!"
+   },
+   "lifestyle": {
+      "message": "Стиль жизни"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Легкий и быстрый"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Литр"
+   },
+   "lives": {
+      "message": "Жизни"
+   },
+   "loading": {
+      "message": "Загрузка..."
+   },
+   "loadingNews": {
+      "message": "Загрузка новостей..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Таймер цикла (концентрация → перерыв)"
+   },
+   "loopTimer": {
+      "message": "Таймер цикла (концентрация → перерыв)"
+   },
+   "mainMenu": {
+      "message": "Главное меню"
+   },
+   "maxFileSize": {
+      "message": "Максимальный размер файла: 10 МБ"
+   },
+   "megabytes": {
+      "message": "МБ"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Метр"
+   },
+   "metersPerSecond": {
+      "message": "Метров в секунду"
+   },
+   "mile": {
+      "message": "Миля"
+   },
+   "milesPerHour": {
+      "message": "Миль в час"
+   },
+   "milliliter": {
+      "message": "Миллилитр"
+   },
+   "millimeter": {
+      "message": "Миллиметр"
+   },
+   "minesweeperDescription": {
+      "message": "Классическая игра-головоломка, в которой нужно избегать скрытых мин"
+   },
+   "minute": {
+      "message": "Минута"
+   },
+   "minutes": {
+      "message": "мин"
+   },
+   "minutesAgo": {
+      "message": "{0} мин назад"
+   },
+   "month": {
+      "message": "Месяц"
+   },
+   "moreDeals": {
+      "message": "Другие акции"
+   },
+   "moreNews": {
+      "message": "Другие новости"
+   },
+   "moves": {
+      "message": "Ходы"
+   },
+   "music": {
+      "message": "Музыка"
+   },
+   "myWebsites": {
+      "message": "МОИ ВЕБ-САЙТЫ"
+   },
+   "never": {
+      "message": "Никогда"
+   },
+   "newBestTime": {
+      "message": "НОВЫЙ РЕКОРД ВРЕМЕНИ!"
+   },
+   "newNote": {
+      "message": "Новая заметка"
+   },
+   "news": {
+      "message": "Новости"
+   },
+   "newsDescription": {
+      "message": "Будьте в курсе последних новостей и популярных тем со всего мира."
+   },
+   "nextLevel": {
+      "message": "Следующий уровень"
+   },
+   "noClipboardItems": {
+      "message": "Элементы в буфере обмена не найдены."
+   },
+   "noMoveToUndo": {
+      "message": "Нет хода для отмены."
+   },
+   "noNotesFound": {
+      "message": "Не найдено заметок по запросу"
+   },
+   "noNotesYet": {
+      "message": "Еще нет заметок"
+   },
+   "noTimezonesFound": {
+      "message": "Часовые пояса не найдены для"
+   },
+   "normal": {
+      "message": "Нормально"
+   },
+   "notEnoughLetters": {
+      "message": "Недостаточно букв"
+   },
+   "notes": {
+      "message": "Заметки"
+   },
+   "notesDescription": {
+      "message": "Фиксируйте свои мысли без промедления! Записывайте идеи и с легкостью создавайте списки."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Слева"
+   },
+   "onTheRight": {
+      "message": "Справа"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Унция"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: пауза/возобновление игры"
+   },
+   "paletteName": {
+      "message": "Название палитры"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Вставить из буфера обмена"
+   },
+   "pause": {
+      "message": "Пауза"
+   },
+   "paused": {
+      "message": "ПРИОСТАНОВЛЕНО"
+   },
+   "pausedStatus": {
+      "message": "ПРИОСТАНОВЛЕНО"
+   },
+   "pinItem": {
+      "message": "Закрепить элемент"
+   },
+   "pint": {
+      "message": "Пинта"
+   },
+   "playAgain": {
+      "message": "Перезапустить игру"
+   },
+   "playing": {
+      "message": "Игра"
+   },
+   "pound": {
+      "message": "Фунт"
+   },
+   "powerUps": {
+      "message": "Бонусы"
+   },
+   "precision": {
+      "message": "Точность"
+   },
+   "pressSpaceToResume": {
+      "message": "Нажмите пробел или кнопку «Возобновить», чтобы продолжить"
+   },
+   "pressure": {
+      "message": "Давление"
+   },
+   "preview": {
+      "message": "Предварительный просмотр"
+   },
+   "published": {
+      "message": "Опубликовано"
+   },
+   "quart": {
+      "message": "Кварта"
+   },
+   "ready": {
+      "message": "Вы готовы играть"
+   },
+   "realtimeConversion": {
+      "message": "Конвертация в реальном времени при наведении"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Удалить"
+   },
+   "removeTimezone": {
+      "message": "Удалить"
+   },
+   "reset": {
+      "message": "Сброс"
+   },
+   "resetGame": {
+      "message": "Сбросить игру"
+   },
+   "resetStatistics": {
+      "message": "Сбросить статистику"
+   },
+   "restart": {
+      "message": "Начать заново"
+   },
+   "restartInstruction": {
+      "message": "Начать заново: запуск новой игры"
+   },
+   "resume": {
+      "message": "Возобновить"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Сохранить палитру"
+   },
+   "savedPalettes": {
+      "message": "Сохраненные палитры"
+   },
+   "score": {
+      "message": "Счет"
+   },
+   "search": {
+      "message": "Введите поисковый запрос"
+   },
+   "searchClipboardItems": {
+      "message": "Поиск элементов в буфере обмена..."
+   },
+   "searchForCity": {
+      "message": "Найти город"
+   },
+   "searchForNote": {
+      "message": "Введите поисковый запрос"
+   },
+   "searchTimezone": {
+      "message": "Поиск часового пояса..."
+   },
+   "second": {
+      "message": "Секунда"
+   },
+   "send": {
+      "message": "Отправить"
+   },
+   "settings": {
+      "message": "Настройки"
+   },
+   "showTooltips": {
+      "message": "Показывать подсказки при конвертации"
+   },
+   "sidePanelPosition": {
+      "message": "РАСПОЛОЖЕНИЕ БОКОВОЙ ПАНЕЛИ"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Медленно"
+   },
+   "smartConverterDescription": {
+      "message": "Автоматически распознает валюты на веб-страницах и показывает значение конвертации при наведении курсора. Работает на любом веб-сайте с указанием цен."
+   },
+   "smartConverterDisabled": {
+      "message": "Умный конвертер величин отключен"
+   },
+   "smartConverterEnabled": {
+      "message": "Умный конвертер величин включен"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Умный конвертер величин"
+   },
+   "snakeDescription": {
+      "message": "Классическая «Змейка» с современными атрибутами"
+   },
+   "social": {
+      "message": "Социальные сети"
+   },
+   "solitaireDescription": {
+      "message": "Классическая карточная игра «Косынка»"
+   },
+   "soundCues": {
+      "message": "Звуковые подсказки"
+   },
+   "soundNotifications": {
+      "message": "Звуковые уведомления"
+   },
+   "spaceInstruction": {
+      "message": "Пробел: пауза/возобновление игры"
+   },
+   "speed": {
+      "message": "Скорость"
+   },
+   "speedCategory": {
+      "message": "Скорость"
+   },
+   "sponsored": {
+      "message": "Спонсорский контент"
+   },
+   "sports": {
+      "message": "Спорт"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Квадратный сантиметр"
+   },
+   "squareFoot": {
+      "message": "Квадратный фут"
+   },
+   "squareInch": {
+      "message": "Квадратный дюйм"
+   },
+   "squareKilometer": {
+      "message": "Квадратный километр"
+   },
+   "squareMeter": {
+      "message": "Квадратный метр"
+   },
+   "standardTime": {
+      "message": "Зимнее время"
+   },
+   "start": {
+      "message": "Начать"
+   },
+   "statistics": {
+      "message": "Статистика"
+   },
+   "statisticsReset": {
+      "message": "Сброс статистики"
+   },
+   "step1": {
+      "message": "1. Включите Умный конвертер с помощью переключателя выше"
+   },
+   "step2": {
+      "message": "2. Посетите любой веб-сайт с ценами в валютах (например, интернет-магазины, новостные статьи)"
+   },
+   "step3": {
+      "message": "3. Наведите указатель мыши на значения валют, чтобы посмотреть конвертацию в базовую валюту."
+   },
+   "step4": {
+      "message": "4. При распознавании валюты выделяются пунктирной рамкой."
+   },
+   "stone": {
+      "message": "Стоун"
+   },
+   "stopwatchMode": {
+      "message": "Секундомер"
+   },
+   "supportsFormats": {
+      "message": "Поддерживает несколько числовых форматов"
+   },
+   "swap": {
+      "message": "Поменять местами"
+   },
+   "switchUnits": {
+      "message": "Переключить величины"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Температура"
+   },
+   "testConversionTriggered": {
+      "message": "Тестовая конвертация запущена — проверьте любую веб-страницу со значениями валют!"
+   },
+   "testConverter": {
+      "message": "Тестировать конвертер"
+   },
+   "tetrisDescription": {
+      "message": "Классическая игра-головоломка с укладкой блоков"
+   },
+   "time": {
+      "message": "Время"
+   },
+   "timeDuration": {
+      "message": "Время"
+   },
+   "timerRootNotFound": {
+      "message": "Не удалось найти корневой элемент для Таймера. Убедитесь, что в timer.html существует элемент с идентификатором «корень»."
+   },
+   "to": {
+      "message": "В"
+   },
+   "toggleMode": {
+      "message": "Выбрать темный/светлый режим"
+   },
+   "ton": {
+      "message": "Тонна"
+   },
+   "tooltipsDisabled": {
+      "message": "Подсказки отключены"
+   },
+   "tooltipsEnabled": {
+      "message": "Подсказки включены"
+   },
+   "topNews": {
+      "message": "Главные новости"
+   },
+   "totalConversions": {
+      "message": "Общее количество конвертаций"
+   },
+   "travel": {
+      "message": "Путешествия"
+   },
+   "typeMessage": {
+      "message": "Введите сообщение..."
+   },
+   "undo": {
+      "message": "Отменить действие"
+   },
+   "undoDisabled": {
+      "message": "Отмена действия отключена."
+   },
+   "undoInstruction": {
+      "message": "Отменить действие: отмена последнего хода"
+   },
+   "unitConverter": {
+      "message": "Конвертер величин"
+   },
+   "unitConverterDescription": {
+      "message": "Универсальный конвертер величин, оптимизированный для компактного вертикального представления и работы в автономном режиме"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Не удалось найти корневой элемент для Конвертера. Убедитесь, что в unit-converter.html существует элемент с идентификатором «корень»."
+   },
+   "unknown": {
+      "message": "Неизвестно"
+   },
+   "unpinItem": {
+      "message": "Открепить элемент"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Незакрепленные элементы удалены"
+   },
+   "useAsPalette": {
+      "message": "Использовать как палитру"
+   },
+   "useClipboardPaste": {
+      "message": "Используйте команду «Вставить из буфера обмена», чтобы добавить элементы в свой журнал."
+   },
+   "utcOffset": {
+      "message": "Смещение относительно времени по Гринвичу"
+   },
+   "utilities": {
+      "message": "Утилиты"
+   },
+   "utilitiesDescription": {
+      "message": "Получите быстрый доступ к практичным инструментам, которые упростят выполнение задач и повысят производительность."
+   },
+   "utility": {
+      "message": "Утилита"
+   },
+   "video": {
+      "message": "Видео"
+   },
+   "volume": {
+      "message": "Объем"
+   },
+   "wallCollision": {
+      "message": "Столкновение со стеной"
+   },
+   "wasdKeysInstruction": {
+      "message": "Клавиши WASD: альтернативные клавиши управления"
+   },
+   "weather": {
+      "message": "Погода"
+   },
+   "week": {
+      "message": "Неделя"
+   },
+   "weight": {
+      "message": "Масса"
+   },
+   "welcomeToChat": {
+      "message": "Добро пожаловать в чат!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Угадайте слово из 5 букв за 6 попыток"
+   },
+   "worksOnAllSites": {
+      "message": "Работает на всех веб-сайтах"
+   },
+   "worldClock": {
+      "message": "Мировое время"
+   },
+   "worldClockDescription": {
+      "message": "Узнавайте время в разных часовых поясах"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Ярд"
+   },
+   "year": {
+      "message": "Год"
+   },
+   "youWin": {
+      "message": "ВЫ ВЫИГРАЛИ!"
+   },
+   "youWon": {
+      "message": "Вы выиграли!"
+   },
+   "youWonHeart": {
+      "message": "Вы выиграли! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

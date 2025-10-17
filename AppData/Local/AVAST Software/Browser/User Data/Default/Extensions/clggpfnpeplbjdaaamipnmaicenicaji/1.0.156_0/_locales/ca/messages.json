@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "CONSENTIMENT DE COOKIES RESOLT"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "De manera automàtica, administra els bàners i les finestres emergents de consentiment de galetes"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Gestor de consentiment de galetes"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Editeu el fitxer static/options.html per canviar aquesta pàgina!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Pàgina d'opcions"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Envia comentaris"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "El Gestor de consentiment de galetes està desactivat"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "El Gestor de consentiment de galetes està activat"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Bàners de galets solucionats: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

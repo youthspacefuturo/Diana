@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "הורדת וידאו לצפייה לא מקוונת"
+   },
+   "appName": {
+      "message": "מוריד וידאו"
+   },
+   "cancelDownloadText": {
+      "message": "ביטול הורדה"
+   },
+   "cancellingText": {
+      "message": "מבטל..."
+   },
+   "closeText": {
+      "message": "סגירה"
+   },
+   "continue": {
+      "message": "המשך"
+   },
+   "copyright": {
+      "message": "© 2025 Gen Digital‏ Inc. כל הזכויות שמורות"
+   },
+   "download": {
+      "message": "הורדה"
+   },
+   "downloadAudioOnly": {
+      "message": "הורדת שמע בלבד:"
+   },
+   "downloadComplete": {
+      "message": "ההורדה הושלמה!"
+   },
+   "downloadFailed": {
+      "message": "ההורדה נכשלה"
+   },
+   "downloadVideo": {
+      "message": "הורדת וידאו:"
+   },
+   "eulaConfirmation": {
+      "message": "מובן ומקובל עליי ה-EULA"
+   },
+   "eulaDescription": {
+      "message": "על ידי קבלת \u003Cdiv>\u003Ca target='blank' href='$link$'>הסכם רשיון משתמש קצה (EULA)\u003C/a>\u003C/div>שלנו, מובן ומוסכם שהאחריות להשתמש במוריד הוידאו בהתאם לחוקי זכויות יוצרים החלים ותנאי השימוש של כל אתר",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "סקירה וקבלת התנאים לפני הורדת הוידאו הראשון"
+   },
+   "extnInfoDescription": {
+      "message": "הורדת הוידאו המועדפים בקלות באיכות HD ופורמט שמע איכותי"
+   },
+   "learnMore": {
+      "message": "מידע נוסף"
+   },
+   "moreInformation": {
+      "message": "מידע נוסף"
+   },
+   "noVideosFound": {
+      "message": "אין וידאו זמין להורדה"
+   },
+   "noVideosFoundDesc": {
+      "message": "ייתכן שהסיבה לכך היא שאין וידאו בדף או שרזולוציית הוידאו או הפורמט אינם נתמכים"
+   },
+   "queued": {
+      "message": "בתור"
+   },
+   "showInFinder": {
+      "message": "הצגה ב-Finder"
+   },
+   "showInFolder": {
+      "message": "הצגה בתיקייה"
+   },
+   "tryAgain": {
+      "message": "ניסיון נוסף"
+   },
+   "ver": {
+      "message": "גרסה"
+   }
+}

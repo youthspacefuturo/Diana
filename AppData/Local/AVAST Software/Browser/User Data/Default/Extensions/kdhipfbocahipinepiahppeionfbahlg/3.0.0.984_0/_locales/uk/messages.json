@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "Завантажуйте відео для перегляду в режимі офлайн"
+   },
+   "appName": {
+      "message": "Завантаження відео"
+   },
+   "cancelDownloadText": {
+      "message": "Скасувати завантаження"
+   },
+   "cancellingText": {
+      "message": "Скасування..."
+   },
+   "closeText": {
+      "message": "Закрити"
+   },
+   "continue": {
+      "message": "Продовжити"
+   },
+   "copyright": {
+      "message": "© Gen Digital Inc., 2025. Усі права захищено."
+   },
+   "download": {
+      "message": "Завантажити"
+   },
+   "downloadAudioOnly": {
+      "message": "Завантажити лише аудіо:"
+   },
+   "downloadComplete": {
+      "message": "Завантаження завершено!"
+   },
+   "downloadFailed": {
+      "message": "Не вдалося завантажити"
+   },
+   "downloadVideo": {
+      "message": "Завантажити відео:"
+   },
+   "eulaConfirmation": {
+      "message": "Я розумію та приймаю умови EULA"
+   },
+   "eulaDescription": {
+      "message": "Приймаючи умови нашої \u003Cdiv>\u003Ca target='blank' href='$link$'>Ліцензійної угоди з кінцевим користувачем (EULA),\u003C/a>\u003C/div>ви підтверджуєте, що берете на себе відповідальність за використання функції «Завантаження відео» відповідно до застосовного законодавства про авторське право та умов використання будь-якого сайту, а також погоджуєтесь із цим.",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "Ознайомтеся з умовами та прийміть їх до завантаження першого відео"
+   },
+   "extnInfoDescription": {
+      "message": "Завантажуйте улюблені відео у форматі HD та з високою якістю звуку без зусиль."
+   },
+   "learnMore": {
+      "message": "Докладніше"
+   },
+   "moreInformation": {
+      "message": "Докладна інформація"
+   },
+   "noVideosFound": {
+      "message": "Немає доступних для завантаження відео"
+   },
+   "noVideosFoundDesc": {
+      "message": "Можливо, відео відсутні на сторінці або мають роздільну здатність чи формат, що не підтримуються."
+   },
+   "queued": {
+      "message": "У черзі"
+   },
+   "showInFinder": {
+      "message": "Показати у файловому менеджері"
+   },
+   "showInFolder": {
+      "message": "Показати в папці"
+   },
+   "tryAgain": {
+      "message": "Повторити спробу"
+   },
+   "ver": {
+      "message": "Версія"
+   }
+}

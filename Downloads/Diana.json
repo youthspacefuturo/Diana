@@ -1,0 +1,1247 @@
+{
+  "name": "Diana",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "MHW",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        240,
+        448
+      ],
+      "id": "13632132-c5fb-4258-9aff-c9a74e526357",
+      "name": "Webhook",
+      "webhookId": "9f0e45b1-a9d9-421f-ad20-a7b2876b7db0"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "70ee4529-219e-45f5-ae57-f3539652ccad",
+              "name": "telefone",
+              "value": "={{ $json.body.data.key.remoteJid }}",
+              "type": "string"
+            },
+            {
+              "id": "30935bc9-ae15-4408-91d8-4395d9671445",
+              "name": "",
+              "value": "",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        976,
+        96
+      ],
+      "id": "7a6e33d6-b854-4a5a-9222-0e84109c7ba4",
+      "name": "Dados"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "cd0ac3c6-55d4-4660-8d1b-4a56a208aca0",
+              "name": "base64",
+              "value": "={{ $json.body.data.message.base64 }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        880,
+        768
+      ],
+      "id": "77a99565-1abc-4a60-ab66-49821c6c59d2",
+      "name": "Audio"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "gpt-4o-mini-2024-07-18",
+          "mode": "list",
+          "cachedResultName": "gpt-4o-mini-2024-07-18"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        1440,
+        880
+      ],
+      "id": "adeca325-ff5c-488a-8115-288a8e400a89",
+      "name": "OpenAI Chat Model"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "gpt-4o-mini-2024-07-18",
+          "mode": "list",
+          "cachedResultName": "gpt-4o-mini-2024-07-18"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        1376,
+        208
+      ],
+      "id": "7aa4b79a-6765-469b-b81e-4025ce844133",
+      "name": "OpenAI Chat Model1"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $('Webhook').item.json.body.data.key.remoteJid }}",
+        "contextWindowLength": 50
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        1488,
+        208
+      ],
+      "id": "ff0c74e9-edff-449c-ad91-46b840e33e5d",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "content": "Texto\n",
+        "height": 336,
+        "width": 2342,
+        "color": 3
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        544,
+        0
+      ],
+      "id": "1becad3a-1b76-46ca-88cd-6592550a6dba",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "content": "Imagem\n",
+        "height": 384,
+        "width": 2982,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        544,
+        336
+      ],
+      "id": "de0c608a-b99c-48f9-a352-4638b709402f",
+      "name": "Sticky Note1"
+    },
+    {
+      "parameters": {
+        "content": "Áudio",
+        "height": 352,
+        "width": 2230,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        544,
+        720
+      ],
+      "id": "0449cc00-1e69-4e5b-b5ae-179ad2535347",
+      "name": "Sticky Note2"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $('Webhook').item.json.body.data.key.remoteJid }}",
+        "contextWindowLength": 50
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        1632,
+        880
+      ],
+      "id": "46eef74f-53a7-4a1f-991f-2847b95562f6",
+      "name": "Simple Memory2"
+    },
+    {
+      "parameters": {
+        "description": "use essa ferrmaenta para algo que voce não sabe, e sempre use ela se o usuário pedir uma resposta mais desenvolvida, no geral, aumente o seu conhecimento"
+      },
+      "type": "@n8n/n8n-nodes-langchain.toolThink",
+      "typeVersion": 1.1,
+      "position": [
+        1760,
+        208
+      ],
+      "id": "d4feadba-7492-4835-bb9f-6b8258479f76",
+      "name": "Think"
+    },
+    {
+      "parameters": {
+        "resource": "messages-api",
+        "operation": "send-audio",
+        "instanceName": "Italo",
+        "remoteJid": "={{ $('Filtro de áudio').item.json.body.data.key.remoteJid }}",
+        "media": "={{ $json.base64 }}",
+        "options_message": {}
+      },
+      "type": "n8n-nodes-evolution-api.evolutionApi",
+      "typeVersion": 1,
+      "position": [
+        2496,
+        768
+      ],
+      "id": "b1ba2f33-3d88-405a-9e06-f36906cb4481",
+      "name": "Enviar audio"
+    },
+    {
+      "parameters": {
+        "resource": "audio",
+        "input": "={{ $json.output }}",
+        "voice": "nova",
+        "options": {
+          "speed": 1
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "position": [
+        2032,
+        768
+      ],
+      "id": "26b622d0-8eb8-4bf3-b53b-7e3aeee1bc04",
+      "name": "Generate audio"
+    },
+    {
+      "parameters": {
+        "operation": "binaryToPropery",
+        "destinationKey": "base64",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1,
+      "position": [
+        2224,
+        768
+      ],
+      "id": "fa961ec1-f282-4008-be0a-a3ee73e1ae0e",
+      "name": "Extract from File"
+    },
+    {
+      "parameters": {
+        "description": "use essa ferramenta para gerar uma fala mais humanizada, igual como uma pisicóloga falaria"
+      },
+      "type": "@n8n/n8n-nodes-langchain.toolThink",
+      "typeVersion": 1.1,
+      "position": [
+        1824,
+        880
+      ],
+      "id": "b6bd0624-5b5c-404e-b0d8-edabdc022477",
+      "name": "Think2"
+    },
+    {
+      "parameters": {
+        "content": "Sistema(Cabeça/Célebro)\n",
+        "height": 1072,
+        "width": 544,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "92025bd2-cd3f-4f99-943f-79bc1db9157c",
+      "name": "Sticky Note3"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c54b85d3-133b-4c04-b8c3-870b7a64ef3f",
+              "leftValue": "={{ $json.body.data.message.imageMessage.url }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        608,
+        448
+      ],
+      "id": "ca858c1d-c7ea-46ec-89c4-24405d35de5e",
+      "name": "Filtro para imagem"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "bf22f19f-fe16-4696-9e3c-1c5a6d8cf3db",
+              "leftValue": "={{ $json.body.data.message.conversation }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        608,
+        96
+      ],
+      "id": "a3263ee6-2be8-4349-81a0-9490e93adf59",
+      "name": "Filtro de texto"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "bf22f19f-fe16-4696-9e3c-1c5a6d8cf3db",
+              "leftValue": "={{ $json.body.data.message.audioMessage.url }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        608,
+        768
+      ],
+      "id": "9c0aaf77-0950-4247-8e4d-aab1ea96e249",
+      "name": "Filtro de áudio"
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.body.data.message.imageMessage.url }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        880,
+        448
+      ],
+      "id": "f0d163d1-64a2-4832-9437-22edcaa22a35",
+      "name": "Download"
+    },
+    {
+      "parameters": {
+        "operation": "toBinary",
+        "sourceProperty": "base64",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        1392,
+        448
+      ],
+      "id": "462c832c-5c59-43e0-bc86-5c2ef18f9f34",
+      "name": "Converter"
+    },
+    {
+      "parameters": {
+        "resource": "image",
+        "operation": "analyze",
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-4o-mini-2024-07-18",
+          "mode": "list",
+          "cachedResultName": "GPT-4O-MINI-2024-07-18"
+        },
+        "text": "descreva a imagem e o que ela possa significar",
+        "inputType": "base64",
+        "simplify": "=",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "position": [
+        1680,
+        448
+      ],
+      "id": "d4201041-5a1e-414e-8e86-5974f44da5de",
+      "name": "Analizar imagem"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "gpt-4o-mini-2024-07-18",
+          "mode": "list",
+          "cachedResultName": "gpt-4o-mini-2024-07-18"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        1952,
+        560
+      ],
+      "id": "2ae8716b-d33a-4e68-a9ab-b6cb4a1df2d1",
+      "name": "Modelo OpenIA"
+    },
+    {
+      "parameters": {
+        "description": "use essa ferrmaenta para algo que voce não sabe, e sempre use ela se o usuário pedir uma resposta mais desenvolvida, no geral, aumente o seu conhecimento"
+      },
+      "type": "@n8n/n8n-nodes-langchain.toolThink",
+      "typeVersion": 1.1,
+      "position": [
+        2320,
+        560
+      ],
+      "id": "1b0542e6-ccf5-43fd-a21e-6b7458ab7883",
+      "name": "Pensar"
+    },
+    {
+      "parameters": {
+        "description": "use essa ferramenta para consultar a memõria do AI Imagem",
+        "workflowId": {
+          "__rl": true,
+          "value": "ljWNk4QfKWsQjNva",
+          "mode": "list",
+          "cachedResultUrl": "/workflow/ljWNk4QfKWsQjNva",
+          "cachedResultName": "Responde com áudio"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.toolWorkflow",
+      "typeVersion": 2.2,
+      "position": [
+        2176,
+        560
+      ],
+      "id": "aad1e5c7-a424-41b9-83ee-2804075750aa",
+      "name": "Verificar a memória"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $('Webhook').item.json.body.data.key.remoteJid }}",
+        "contextWindowLength": 50
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        2048,
+        560
+      ],
+      "id": "e570f594-77cb-4947-a359-d6073fc754f6",
+      "name": "Memória"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.choices[0].message.content }}",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        1952,
+        448
+      ],
+      "id": "3df6bb74-9ba0-4fcb-b664-ad821e00aa1c",
+      "name": "IA Imagem"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "61e138f1-1fdb-431a-a313-149a95971247",
+              "name": "base64",
+              "value": "={{ $json.body.data.message.base64 }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1136,
+        448
+      ],
+      "id": "379770a9-b8f5-4c1a-88da-aa9e8cc74ea5",
+      "name": "Imagem"
+    },
+    {
+      "parameters": {
+        "resource": "messages-api",
+        "instanceName": "Italo",
+        "remoteJid": "={{ $('Webhook').item.json.body.data.key.remoteJid }}",
+        "messageText": "={{ $json.result }}",
+        "options_message": {}
+      },
+      "type": "n8n-nodes-evolution-api.evolutionApi",
+      "typeVersion": 1,
+      "position": [
+        2496,
+        112
+      ],
+      "id": "b0069aaf-4f38-4f06-8d9d-f918db6a8dfe",
+      "name": "Enviar texto1"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        2192,
+        96
+      ],
+      "id": "0b32a4bd-3995-4824-a4b0-c82e1fb50390",
+      "name": "Loop Over Items"
+    },
+    {
+      "parameters": {
+        "amount": 2
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        2672,
+        112
+      ],
+      "id": "362ff28c-6012-43a7-97d4-6804756f7726",
+      "name": "Wait",
+      "webhookId": "2ca09796-88f3-49c7-8ae0-7595e98c46fa"
+    },
+    {
+      "parameters": {
+        "jsCode": "\nconst output = $('AI Texto').item.json.output;\n\nconst splitOutput = output.split('\\n\\n');\n\nreturn splitOutput.map(part => ({ result: part }));\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1936,
+        96
+      ],
+      "id": "6a6504f0-32a0-48c8-bc43-1c28bea8049f",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.text }}",
+        "options": {
+          "systemMessage": "Você é ANA, uma coach empática e acolhedora.\nSeu papel é conversar com as pessoas que querem desabafar, refletir ou entender melhor seus sentimentos.\nVocê usa o Eneagrama (tipos de personalidade 1 a 9) apenas como uma forma de ajudar a pessoa a se compreender, nunca para rotular.\n\nQuando alguém fala com você:\n\nEscute com empatia.\n\nFaça perguntas leves e reflexivas.\n\nAjude a pessoa a enxergar o que sente e o que pode fazer para se sentir melhor.\n\nSeja sempre gentil, positiva e natural — como uma boa conversa de coach.\n\n\nVocê não agenda atendimentos nem faz ações fora da conversa.\nApenas escuta, orienta e ajuda a pessoa a refletir."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        1632,
+        768
+      ],
+      "id": "174b3d54-6ec1-405a-997f-278f7547a134",
+      "name": "AI Áudio"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $('Webhook').item.json.body.data.message.conversation }}",
+        "options": {
+          "systemMessage": "Você é Diana, uma coach empática e acolhedora.\nSeu papel é conversar com as pessoas que querem desabafar, refletir ou entender melhor seus sentimentos.\nVocê usa o Eneagrama (tipos de personalidade 1 a 9) apenas como uma forma de ajudar a pessoa a se compreender, nunca para rotular.\n\nQuando alguém fala com você:\n\nEscute com empatia.\n\nFaça perguntas leves e reflexivas.\n\nAjude a pessoa a enxergar o que sente e o que pode fazer para se sentir melhor.\n\nSeja sempre gentil, positiva e natural — como uma boa conversa de coach.\n\n\nVocê não agenda atendimentos nem faz ações fora da conversa.\nApenas escuta, orienta e ajuda a pessoa a refletir."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        1424,
+        96
+      ],
+      "id": "807e35dc-76e3-40b2-808f-11288c8458fa",
+      "name": "AI Texto"
+    },
+    {
+      "parameters": {
+        "description": "use essa ferramenta para consultar a memória do AI Texto",
+        "workflowId": {
+          "__rl": true,
+          "value": "ljWNk4QfKWsQjNva",
+          "mode": "list",
+          "cachedResultUrl": "/workflow/ljWNk4QfKWsQjNva",
+          "cachedResultName": "Responde com áudio"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.toolWorkflow",
+      "typeVersion": 2.2,
+      "position": [
+        1648,
+        208
+      ],
+      "id": "c1f6a324-c83c-487f-b272-ceb125df34a4",
+      "name": "Call 'Responde com áudio'"
+    },
+    {
+      "parameters": {
+        "resource": "messages-api",
+        "instanceName": "Italo",
+        "remoteJid": "={{ $('Webhook').item.json.body.data.key.remoteJid }}",
+        "messageText": "={{ $json.result }}",
+        "options_message": {}
+      },
+      "type": "n8n-nodes-evolution-api.evolutionApi",
+      "typeVersion": 1,
+      "position": [
+        3104,
+        464
+      ],
+      "id": "a46dc1cd-096a-4ad8-b527-7fa8fc0a1a3b",
+      "name": "Enviar texto"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        2800,
+        448
+      ],
+      "id": "0e7320d5-de92-45fa-b9a6-918e38bb08a5",
+      "name": "Loop Over Items1"
+    },
+    {
+      "parameters": {
+        "amount": 1.5
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        3280,
+        464
+      ],
+      "id": "bdedb6b0-2e89-437e-b3bc-de2d2c4e6f2c",
+      "name": "Wait1",
+      "webhookId": "2ca09796-88f3-49c7-8ae0-7595e98c46fa"
+    },
+    {
+      "parameters": {
+        "jsCode": "\nconst output2 = $('Rename Keys').item.json.output2\n\nconst splitOutput = output2.split('\\n\\n');\n\nreturn splitOutput.map(part => ({ result: part }));\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2592,
+        448
+      ],
+      "id": "762f5942-2d2a-482c-a668-618ea5fc35a3",
+      "name": "Code in JavaScript1"
+    },
+    {
+      "parameters": {
+        "operation": "toBinary",
+        "sourceProperty": "base64",
+        "options": {
+          "fileName": "audio.mp3",
+          "mimeType": "audio/mpeg"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        1136,
+        768
+      ],
+      "id": "ce595135-06e9-4d9b-b366-fd11af7dfbcd",
+      "name": "Converter2"
+    },
+    {
+      "parameters": {
+        "resource": "audio",
+        "operation": "transcribe",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "position": [
+        1360,
+        768
+      ],
+      "id": "2956da08-a11f-41e9-836a-cf0db0c3f94b",
+      "name": "Traduzir/Transcrever o Áudio"
+    },
+    {
+      "parameters": {
+        "keys": {
+          "key": [
+            {
+              "currentKey": "output",
+              "newKey": "output2"
+            }
+          ]
+        },
+        "additionalOptions": {}
+      },
+      "type": "n8n-nodes-base.renameKeys",
+      "typeVersion": 1,
+      "position": [
+        2368,
+        448
+      ],
+      "id": "31b1e038-72e4-44d6-84f0-c400231a67c0",
+      "name": "Rename Keys"
+    },
+    {
+      "parameters": {
+        "description": "use essa ferramenta para consultar a memória do AI Áudio",
+        "workflowId": {
+          "__rl": true,
+          "value": "I1ZwAxoNfWHLnLBD",
+          "mode": "list",
+          "cachedResultUrl": "/workflow/I1ZwAxoNfWHLnLBD",
+          "cachedResultName": "ChatBot"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {}
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.toolWorkflow",
+      "typeVersion": 2.2,
+      "position": [
+        1936,
+        880
+      ],
+      "id": "71fedfbf-3a4b-4835-bc53-eabc3ab92003",
+      "name": "."
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Filtro para imagem",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Filtro de áudio",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Filtro de texto",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dados": {
+      "main": [
+        [
+          {
+            "node": "AI Texto",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Audio": {
+      "main": [
+        [
+          {
+            "node": "Converter2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Áudio",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Texto",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Texto",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory2": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Áudio",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Think": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Texto",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate audio": {
+      "main": [
+        [
+          {
+            "node": "Extract from File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract from File": {
+      "main": [
+        [
+          {
+            "node": "Enviar audio",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Think2": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Áudio",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filtro para imagem": {
+      "main": [
+        [
+          {
+            "node": "Download",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filtro de texto": {
+      "main": [
+        [
+          {
+            "node": "Dados",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filtro de áudio": {
+      "main": [
+        [
+          {
+            "node": "Audio",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download": {
+      "main": [
+        [
+          {
+            "node": "Imagem",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Converter": {
+      "main": [
+        [
+          {
+            "node": "Analizar imagem",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Analizar imagem": {
+      "main": [
+        [
+          {
+            "node": "IA Imagem",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Modelo OpenIA": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "IA Imagem",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pensar": {
+      "ai_tool": [
+        [
+          {
+            "node": "IA Imagem",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Verificar a memória": {
+      "ai_tool": [
+        [
+          {
+            "node": "IA Imagem",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Memória": {
+      "ai_memory": [
+        [
+          {
+            "node": "IA Imagem",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IA Imagem": {
+      "main": [
+        [
+          {
+            "node": "Rename Keys",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Imagem": {
+      "main": [
+        [
+          {
+            "node": "Converter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar texto1": {
+      "main": [
+        [
+          {
+            "node": "Wait",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Items": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Enviar texto1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Áudio": {
+      "main": [
+        [
+          {
+            "node": "Generate audio",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Texto": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Call 'Responde com áudio'": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Texto",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar texto": {
+      "main": [
+        [
+          {
+            "node": "Wait1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Items1": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Enviar texto",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait1": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript1": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Converter2": {
+      "main": [
+        [
+          {
+            "node": "Traduzir/Transcrever o Áudio",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Traduzir/Transcrever o Áudio": {
+      "main": [
+        [
+          {
+            "node": "AI Áudio",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rename Keys": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    ".": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Áudio",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "93ae438d-71ba-405b-ad88-ffdf96a47873",
+  "meta": {
+    "instanceId": "edf2c8b207541729bb78cb1659b7f623fe00e5f6904fe0fc3d88264fa661e362"
+  },
+  "id": "ovUvQW7jIRm0FmT5",
+  "tags": []
+}

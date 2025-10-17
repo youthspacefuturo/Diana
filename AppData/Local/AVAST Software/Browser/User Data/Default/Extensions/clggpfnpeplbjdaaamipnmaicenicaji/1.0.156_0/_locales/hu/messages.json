@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "COOKIE HOZZÁJÁRULÁS MEGOLDVA"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Automatikusan kezeli a cookie-hozzájárulások szalaghirdetéseit és felugró ablakait"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Cookie-hozzájárulás-kezelő"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Az oldal módosításához szerkessze a static/options.html fájlt!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Beállítások oldal"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Visszajelzés küldése"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "A Cookie-hozzájárulás-kezelő KI van kapcsolva"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "A Cookie-hozzájárulás-kezelő BE van kapcsolva"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Kezelt cookie-szalaghirdetések: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

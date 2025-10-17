@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "מיזוג אריחים להגעה לאריח 2048"
+   },
+   "acre": {
+      "message": "אקר"
+   },
+   "addNewNote": {
+      "message": "הוספת הערה חדשה"
+   },
+   "addTimezone": {
+      "message": "הוספת אזור זמן"
+   },
+   "addToPalette": {
+      "message": "הוספה לפלטה"
+   },
+   "addWebsiteLink": {
+      "message": "הוסף קישור אתר אינטרנט"
+   },
+   "allItemsCleared": {
+      "message": "כל הפריטים נוקו"
+   },
+   "alreadyAdded": {
+      "message": "כבר נוסף"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "שטח"
+   },
+   "arrowKeysInstruction": {
+      "message": "מקשי חץ: בקרת כיוון הנחש"
+   },
+   "autos": {
+      "message": "רכב"
+   },
+   "back": {
+      "message": "חזרה"
+   },
+   "base64DataPlaceholder": {
+      "message": "נתונים מקודדים base64 יופיעו כאן..."
+   },
+   "base64EncodedData": {
+      "message": "נתונים מקודדים Base64:"
+   },
+   "baseCurrency": {
+      "message": "מטבע בסיס"
+   },
+   "baseCurrencyChanged": {
+      "message": "מטבע הבסיס שונה ל-{0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "משחק ארקייד קלאסי לשבירת לבנים"
+   },
+   "breathingMode": {
+      "message": "נשימה"
+   },
+   "browser2048": {
+      "message": "2048 דפדפן"
+   },
+   "browserBrickBreaker": {
+      "message": "שובר לבנים דפדפן"
+   },
+   "browserFlappyBird": {
+      "message": "פלאפי בירד דפדפן"
+   },
+   "browserMinesweeper": {
+      "message": "מוקשים דפדפן"
+   },
+   "browserSnake": {
+      "message": "נחש דפדפן"
+   },
+   "browserSolitaire": {
+      "message": "סוליטר דפדפן"
+   },
+   "browserTetris": {
+      "message": "טטריס דפדפן"
+   },
+   "browserWordle": {
+      "message": "וורדל דפדפן"
+   },
+   "by": {
+      "message": "מאת"
+   },
+   "bytes": {
+      "message": "בייטים"
+   },
+   "calculator": {
+      "message": "מחשבון"
+   },
+   "calculatorDescription": {
+      "message": "מחשבון פשוט עם פעולות אריתמטיות בסיסיות ופונקציות זיכרון"
+   },
+   "calculatorRootNotFound": {
+      "message": "נכשל במציאת האלמנט הראשי עבור המחשבון. ודאו שקיים אלמנט עם ID 'root' ב-calculator.html."
+   },
+   "cancel": {
+      "message": "ביטול"
+   },
+   "celsius": {
+      "message": "צלזיוס"
+   },
+   "centimeter": {
+      "message": "סנטימטר"
+   },
+   "chat": {
+      "message": "צ'אט"
+   },
+   "clear": {
+      "message": "ניקוי"
+   },
+   "clearAllItems": {
+      "message": "ניקוי כל הפריטים"
+   },
+   "clearHistory": {
+      "message": "ניקוי היסטוריה"
+   },
+   "clearUnpinnedItems": {
+      "message": "ניקוי פריטים לא נעוצים"
+   },
+   "clickInstruction": {
+      "message": "לחיצה: בחירה והזזת קלפים"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "לחיצה או רווח לפרפור"
+   },
+   "clickStartToPlay": {
+      "message": "לחצו התחלה למשחק"
+   },
+   "clickToSelectFile": {
+      "message": "לחיצה לבחירת קובץ"
+   },
+   "clipboardManager": {
+      "message": "מנהל לוח"
+   },
+   "clipboardManagerDescription": {
+      "message": "כלי לוח לא מקוון השומר קטעי טקסט שהועתקו לאחרונה מקומית"
+   },
+   "clipboardNote": {
+      "message": "הערה:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "מנהל הלוח הזה דורש הרשאות לוח כדי לפעול כראוי."
+   },
+   "close": {
+      "message": "סגירה"
+   },
+   "collapse": {
+      "message": "צמצום"
+   },
+   "colorPicker": {
+      "message": "בוחר צבעים"
+   },
+   "colorPickerDescription": {
+      "message": "בחירת צבעים ויצירת פלטות"
+   },
+   "colorPickerTitle": {
+      "message": "בוחר צבעים ויוצר פלטות"
+   },
+   "colorSchemes": {
+      "message": "סכמות צבע"
+   },
+   "communication": {
+      "message": "תקשורת"
+   },
+   "confirmDelete": {
+      "message": "אישור מחיקה"
+   },
+   "confirmDeleteMessage": {
+      "message": "האם אתם בטוחים שרוצים למחוק את פריט הלוח הזה?"
+   },
+   "congratulations": {
+      "message": "ברכותינו!"
+   },
+   "conversionLoaded": {
+      "message": "המרה נטענה מההיסטוריה"
+   },
+   "convert": {
+      "message": "המרה"
+   },
+   "copied": {
+      "message": "הועתק!"
+   },
+   "copiedToClipboard": {
+      "message": "הועתק ללוח!"
+   },
+   "copiedToClipboardValue": {
+      "message": "הועתק {0} ללוח!"
+   },
+   "copyBase64": {
+      "message": "העתקת Base64"
+   },
+   "copyDataOnly": {
+      "message": "העתקת נתונים בלבד"
+   },
+   "copyHex": {
+      "message": "העתקת HEX"
+   },
+   "copyHsl": {
+      "message": "העתקת HSL"
+   },
+   "copyRgb": {
+      "message": "העתקת RGB"
+   },
+   "copyToClipboard": {
+      "message": "העתקה ללוח"
+   },
+   "copyToClipboardAction": {
+      "message": "העתקה ללוח"
+   },
+   "cup": {
+      "message": "כוס"
+   },
+   "currenciesFound": {
+      "message": "מטבעות שנמצאו"
+   },
+   "currentPalette": {
+      "message": "הפלטה הנוכחית"
+   },
+   "currentTime": {
+      "message": "שעה נוכחית"
+   },
+   "custom": {
+      "message": "מותאם אישית:"
+   },
+   "customize": {
+      "message": "התאם אישית"
+   },
+   "customizeDescription": {
+      "message": "הפיכת הדפדפן לשלכם — התאמה אישית של הפאנל הצדדי בהתאם לסגנון שלכם."
+   },
+   "day": {
+      "message": "יום"
+   },
+   "daysAgo": {
+      "message": "לפני {0} יום"
+   },
+   "deals": {
+      "message": "מבצעים"
+   },
+   "dealsDescription": {
+      "message": "תפיסת המבצעים הטובים ביותר של היום וחיסכון גדול — בדיקת הצעות חדשות מדי יום."
+   },
+   "delete": {
+      "message": "מחיקה"
+   },
+   "deleteItem": {
+      "message": "מחיקת פריט"
+   },
+   "deleteNote": {
+      "message": "מחיקת הערה"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "זיהוי 50+ מטבעות וסמלים"
+   },
+   "disabled": {
+      "message": "מושבת"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "לחיצה כפולה: העברה אוטומטית של קלף ליסוד"
+   },
+   "dragInstruction": {
+      "message": "גרירה: העברת קלפים בין עמודות"
+   },
+   "dstActive": {
+      "message": "שעון קיץ פעיל"
+   },
+   "edit": {
+      "message": "עריכה"
+   },
+   "enabled": {
+      "message": "מופעל"
+   },
+   "energy": {
+      "message": "אנרגיה"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/לחיצה: שיגור כדור"
+   },
+   "entertainment": {
+      "message": "בידור"
+   },
+   "error": {
+      "message": "שגיאה"
+   },
+   "errorLoadingNews": {
+      "message": "שגיאה בטעינת חדשות"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "נשיפה:"
+   },
+   "extShortDesc": {
+      "message": "הרחבת 'לוח צד' בדפדפן"
+   },
+   "extTitle": {
+      "message": "הרחבת 'לוח צד'"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "פרנהייט"
+   },
+   "failedToCopy": {
+      "message": "נכשל בהעתקה ללוח"
+   },
+   "failedToLoadNews": {
+      "message": "נכשל בטעינת חדשות"
+   },
+   "failedToLoadSettings": {
+      "message": "נכשל בטעינת הגדרות"
+   },
+   "failedToReadClipboard": {
+      "message": "נכשל בקריאת הלוח. אנא בדקו הרשאות."
+   },
+   "failedToResetStats": {
+      "message": "נכשל באיפוס הסטטיסטיקות"
+   },
+   "failedToSaveSettings": {
+      "message": "נכשל בשמירת הגדרות"
+   },
+   "failedToUpdateConverter": {
+      "message": "נכשל בעדכון מצב הממיר"
+   },
+   "fast": {
+      "message": "מהיר"
+   },
+   "featured": {
+      "message": "נבחרים"
+   },
+   "features": {
+      "message": "תכונות"
+   },
+   "feetPerSecond": {
+      "message": "רגל/שנייה"
+   },
+   "fileName": {
+      "message": "שם הקובץ:"
+   },
+   "fileSize": {
+      "message": "גודל הקובץ:"
+   },
+   "fileSizeBase64": {
+      "message": "גודל קובץ ו-Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "המרת טקסט ותמונות ל-base64 וחישוב גדלי קבצים"
+   },
+   "fileType": {
+      "message": "סוג הקובץ:"
+   },
+   "finalScore": {
+      "message": "ניקוד סופי"
+   },
+   "finance": {
+      "message": "פיננסים"
+   },
+   "flappyBirdDescription": {
+      "message": "ניווט ציפור דרך רווחים צרים בין צינורות"
+   },
+   "fluidOunce": {
+      "message": "אונקיית נוזלים"
+   },
+   "focusTimer": {
+      "message": "טיימר מיקוד"
+   },
+   "focusTimerDescription": {
+      "message": "טיימר פומודורו, מדריך נשימה וכלי שעון עצר לפרודוקטיביות ומיינדפולנס"
+   },
+   "foot": {
+      "message": "רגל"
+   },
+   "freeShippingAmazon": {
+      "message": "+ משלוח חינם ב-Amazon"
+   },
+   "from": {
+      "message": "מ-"
+   },
+   "gallon": {
+      "message": "גלון (ארה\"ב)"
+   },
+   "gameControls": {
+      "message": "בקרי משחק"
+   },
+   "gameOver": {
+      "message": "המשחק נגמר"
+   },
+   "gameOverExclamation": {
+      "message": "המשחק נגמר!"
+   },
+   "gameOverExclamationMark": {
+      "message": "המשחק נגמר"
+   },
+   "gameOverMessage": {
+      "message": "המשחק נגמר"
+   },
+   "gameOverStatus": {
+      "message": "המשחק נגמר"
+   },
+   "gameOverWordWas": {
+      "message": "המשחק נגמר! המילה הייתה "
+   },
+   "gamePaused": {
+      "message": "המשחק מושהה"
+   },
+   "gameReset": {
+      "message": "איפוס משחק"
+   },
+   "gameStats": {
+      "message": "סטטיסטיקות משחק"
+   },
+   "games": {
+      "message": "משחקים"
+   },
+   "gamesDescription": {
+      "message": "זקוקים להפסקה? נסו את המיני-משחקים שלנו להפוגה מהירה ומרגיעה."
+   },
+   "gigabytes": {
+      "message": "ג\"ב"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "גרם"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "בריאות"
+   },
+   "hectare": {
+      "message": "הקטר"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "שיא"
+   },
+   "highScoreLabel": {
+      "message": "שיא: "
+   },
+   "history": {
+      "message": "היסטוריה"
+   },
+   "historyCleared": {
+      "message": "ההיסטוריה נוקתה"
+   },
+   "hold": {
+      "message": "עצירה:"
+   },
+   "home": {
+      "message": "בית"
+   },
+   "homeDescription": {
+      "message": "חיפוש חכם מהפאנל הצדדי — השוואה מהירה של תוצאות חיפוש וגלישה באינטרנט בקלות."
+   },
+   "hour": {
+      "message": "שעה"
+   },
+   "hoursAgo": {
+      "message": "לפני {0} שע'"
+   },
+   "howToUse": {
+      "message": "אופן השימוש"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "אינץ'"
+   },
+   "info": {
+      "message": "מידע"
+   },
+   "inhale": {
+      "message": "שאיפה:"
+   },
+   "itemAddedToClipboard": {
+      "message": "פריט נוסף להיסטוריית הלוח"
+   },
+   "itemAlreadyExists": {
+      "message": "הפריט כבר קיים בלוח"
+   },
+   "itemDeleted": {
+      "message": "הפריט נמחק"
+   },
+   "itemPinUpdated": {
+      "message": "סטטוס נעיצת הפריט עודכן"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} פריטים"
+   },
+   "justNow": {
+      "message": "ממש עכשיו"
+   },
+   "kelvin": {
+      "message": "קלווין"
+   },
+   "kilobytes": {
+      "message": "ק\"ב"
+   },
+   "kilogram": {
+      "message": "קילוגרם"
+   },
+   "kilometer": {
+      "message": "קילומטר"
+   },
+   "kilometersPerHour": {
+      "message": "קילומטר/שעה"
+   },
+   "knot": {
+      "message": "קשר"
+   },
+   "lap": {
+      "message": "הקפה"
+   },
+   "lapNumber": {
+      "message": "הקפה {0}"
+   },
+   "lastActivity": {
+      "message": "פעילות אחרונה"
+   },
+   "lastModified": {
+      "message": "שונה לאחרונה:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "חצים שמאל/ימין: הזזת המחבט"
+   },
+   "length": {
+      "message": "אורך"
+   },
+   "level": {
+      "message": "רמה"
+   },
+   "levelComplete": {
+      "message": "הושלם!"
+   },
+   "levelCompleteStatus": {
+      "message": "הרמה הושלמה!"
+   },
+   "levelReady": {
+      "message": "מוכן!"
+   },
+   "lifestyle": {
+      "message": "אורח חיים"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "קל משקל ומהיר"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "ליטר"
+   },
+   "lives": {
+      "message": "חיים"
+   },
+   "loading": {
+      "message": "טוען..."
+   },
+   "loadingNews": {
+      "message": "טעינת חדשות..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "טיימר לולאה (מיקוד ← הפסקה)"
+   },
+   "loopTimer": {
+      "message": "טיימר לולאה (מיקוד ← הפסקה)"
+   },
+   "mainMenu": {
+      "message": "תפריט ראשי"
+   },
+   "maxFileSize": {
+      "message": "גודל קובץ מקסימלי: 10‏MB"
+   },
+   "megabytes": {
+      "message": "מ\"ב"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "מטר"
+   },
+   "metersPerSecond": {
+      "message": "מטר/שנייה"
+   },
+   "mile": {
+      "message": "מייל"
+   },
+   "milesPerHour": {
+      "message": "מייל/שעה"
+   },
+   "milliliter": {
+      "message": "מילליטר"
+   },
+   "millimeter": {
+      "message": "מילימטר"
+   },
+   "minesweeperDescription": {
+      "message": "משחק פאזל קלאסי בו נמנעים ממוקשים נסתרים"
+   },
+   "minute": {
+      "message": "דקה"
+   },
+   "minutes": {
+      "message": "דקות"
+   },
+   "minutesAgo": {
+      "message": "לפני {0} דק'"
+   },
+   "month": {
+      "message": "חודש"
+   },
+   "moreDeals": {
+      "message": "מבצעים נוספים"
+   },
+   "moreNews": {
+      "message": "חדשות נוספות"
+   },
+   "moves": {
+      "message": "מהלכים"
+   },
+   "music": {
+      "message": "מוזיקה"
+   },
+   "myWebsites": {
+      "message": "אתרי האינטרנט שלי"
+   },
+   "never": {
+      "message": "אף פעם"
+   },
+   "newBestTime": {
+      "message": "זמן שיא חדש!"
+   },
+   "newNote": {
+      "message": "הערה חדשה"
+   },
+   "news": {
+      "message": "חדשות"
+   },
+   "newsDescription": {
+      "message": "קבלת החדשות העדכניות והסיפורים הטרנדיים מרחבי העולם."
+   },
+   "nextLevel": {
+      "message": "רמה הבאה"
+   },
+   "noClipboardItems": {
+      "message": "לא נמצאו פריטי לוח."
+   },
+   "noMoveToUndo": {
+      "message": "אין מהלך לביטול."
+   },
+   "noNotesFound": {
+      "message": "לא נמצאו הערות התואמות"
+   },
+   "noNotesYet": {
+      "message": "אין הערות עדיין"
+   },
+   "noTimezonesFound": {
+      "message": "לא נמצאו אזורי זמן עבור"
+   },
+   "normal": {
+      "message": "רגיל"
+   },
+   "notEnoughLetters": {
+      "message": "לא מספיק אותיות"
+   },
+   "notes": {
+      "message": "פתקים"
+   },
+   "notesDescription": {
+      "message": "תיעוד המחשבות מיידי! רישום רעיונות ויצירת רשימות בקלות."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "משמאל"
+   },
+   "onTheRight": {
+      "message": "מימין"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "אונקיה"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: השהיה/חידוש משחק"
+   },
+   "paletteName": {
+      "message": "שם הפלטה"
+   },
+   "pasteFromClipboard": {
+      "message": "📋‎ הדבקה מהלוח"
+   },
+   "pause": {
+      "message": "השהיה"
+   },
+   "paused": {
+      "message": "מושהה"
+   },
+   "pausedStatus": {
+      "message": "מושהה"
+   },
+   "pinItem": {
+      "message": "נעיצת פריט"
+   },
+   "pint": {
+      "message": "פינט"
+   },
+   "playAgain": {
+      "message": "לשחק שוב"
+   },
+   "playing": {
+      "message": "משחק"
+   },
+   "pound": {
+      "message": "פאונד"
+   },
+   "powerUps": {
+      "message": "שיפורים"
+   },
+   "precision": {
+      "message": "דיוק"
+   },
+   "pressSpaceToResume": {
+      "message": "הקישו רווח או לחצו חידוש פעולה לחידוש"
+   },
+   "pressure": {
+      "message": "לחץ"
+   },
+   "preview": {
+      "message": "תצוגה מקדימה"
+   },
+   "published": {
+      "message": "פורסם"
+   },
+   "quart": {
+      "message": "קווארט"
+   },
+   "ready": {
+      "message": "מוכן למשחק"
+   },
+   "realtimeConversion": {
+      "message": "המרה בזמן אמת במעבר עכבר"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "הסרה"
+   },
+   "removeTimezone": {
+      "message": "הסרה"
+   },
+   "reset": {
+      "message": "איפוס"
+   },
+   "resetGame": {
+      "message": "איפוס משחק"
+   },
+   "resetStatistics": {
+      "message": "איפוס סטטיסטיקות"
+   },
+   "restart": {
+      "message": "הפעלה מחדש"
+   },
+   "restartInstruction": {
+      "message": "הפעלה מחדש: התחלת משחק חדש"
+   },
+   "resume": {
+      "message": "חידוש פעולה"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "שמירת פלטה"
+   },
+   "savedPalettes": {
+      "message": "פלטות שמורות"
+   },
+   "score": {
+      "message": "ניקוד"
+   },
+   "search": {
+      "message": "חיפוש"
+   },
+   "searchClipboardItems": {
+      "message": "חיפוש פריטי לוח..."
+   },
+   "searchForCity": {
+      "message": "חיפוש עיר"
+   },
+   "searchForNote": {
+      "message": "חיפוש"
+   },
+   "searchTimezone": {
+      "message": "חיפוש אזור זמן..."
+   },
+   "second": {
+      "message": "שנייה"
+   },
+   "send": {
+      "message": "שליחה"
+   },
+   "settings": {
+      "message": "הגדרות"
+   },
+   "showTooltips": {
+      "message": "הצגת טיפי המרה"
+   },
+   "sidePanelPosition": {
+      "message": "מיקום הפאנל הצדדי"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "איטי"
+   },
+   "smartConverterDescription": {
+      "message": "זיהוי אוטומטי של ערכי מטבע בדפי אינטרנט והצגת המרות במעבר עכבר. פועל בכל אתר אינטרנט עם מידע מחירים."
+   },
+   "smartConverterDisabled": {
+      "message": "ממיר יחידות חכם הושבת"
+   },
+   "smartConverterEnabled": {
+      "message": "ממיר יחידות חכם הופעל"
+   },
+   "smartUnitConverter": {
+      "message": "💱‎ ממיר יחידות חכם"
+   },
+   "snakeDescription": {
+      "message": "משחק נחש קלאסי עם תכונות מודרניות"
+   },
+   "social": {
+      "message": "מדיה חברתית"
+   },
+   "solitaireDescription": {
+      "message": "משחק קלונדייק הקלאסי"
+   },
+   "soundCues": {
+      "message": "רמזים קוליים"
+   },
+   "soundNotifications": {
+      "message": "התראות קול"
+   },
+   "spaceInstruction": {
+      "message": "רווח: השהיה/חידוש משחק"
+   },
+   "speed": {
+      "message": "מהירות"
+   },
+   "speedCategory": {
+      "message": "מהירות"
+   },
+   "sponsored": {
+      "message": "ממומן"
+   },
+   "sports": {
+      "message": "ספורט"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "סנטימטר רבוע"
+   },
+   "squareFoot": {
+      "message": "רגל רבועה"
+   },
+   "squareInch": {
+      "message": "אינץ' רבוע"
+   },
+   "squareKilometer": {
+      "message": "קילומטר רבוע"
+   },
+   "squareMeter": {
+      "message": "מטר רבוע"
+   },
+   "standardTime": {
+      "message": "שעון רגיל"
+   },
+   "start": {
+      "message": "התחלה"
+   },
+   "statistics": {
+      "message": "סטטיסטיקות"
+   },
+   "statisticsReset": {
+      "message": "הסטטיסטיקות אופסו"
+   },
+   "step1": {
+      "message": "1. הפעלת הממיר החכם באמצעות החליף למעלה"
+   },
+   "step2": {
+      "message": "2. ביקור בכל אתר אינטרנט עם ערכי מטבע (למשל, אתרי קנייה, מאמרי חדשות)"
+   },
+   "step3": {
+      "message": "3. מעבר עכבר מעל ערכי מטבע מזוהים לצפייה בהמרות למטבע הבסיס שלכם"
+   },
+   "step4": {
+      "message": "4. ערכי מטבע יודגשו בגבול מקווקו כשיזוהו"
+   },
+   "stone": {
+      "message": "סטון"
+   },
+   "stopwatchMode": {
+      "message": "שעון עצר"
+   },
+   "supportsFormats": {
+      "message": "תמיכה בפורמטים רבים של מספרים"
+   },
+   "swap": {
+      "message": "החלפה"
+   },
+   "switchUnits": {
+      "message": "החלפת יחידות"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "טמפרטורה"
+   },
+   "testConversionTriggered": {
+      "message": "המרת בדיקה הופעלה - בדקו כל דף אינטרנט עם ערכי מטבע!"
+   },
+   "testConverter": {
+      "message": "בדיקת ממיר"
+   },
+   "tetrisDescription": {
+      "message": "משחק פאזל קלאסי של ערימת בלוקים"
+   },
+   "time": {
+      "message": "זמן"
+   },
+   "timeDuration": {
+      "message": "זמן"
+   },
+   "timerRootNotFound": {
+      "message": "נכשל במציאת האלמנט הראשי עבור הטיימר. ודאו שקיים אלמנט עם ID 'root' ב-timer.html."
+   },
+   "to": {
+      "message": "אל"
+   },
+   "toggleMode": {
+      "message": "החלפת מצב כהה/בהיר"
+   },
+   "ton": {
+      "message": "טון"
+   },
+   "tooltipsDisabled": {
+      "message": "טיפים הושבתו"
+   },
+   "tooltipsEnabled": {
+      "message": "טיפים הופעלו"
+   },
+   "topNews": {
+      "message": "החדשות המובילות"
+   },
+   "totalConversions": {
+      "message": "סך המרות"
+   },
+   "travel": {
+      "message": "טיולים"
+   },
+   "typeMessage": {
+      "message": "הקלדת הודעה..."
+   },
+   "undo": {
+      "message": "ביטול פעולה"
+   },
+   "undoDisabled": {
+      "message": "הביטול מושבת."
+   },
+   "undoInstruction": {
+      "message": "ביטול: ביטול המהלך האחרון"
+   },
+   "unitConverter": {
+      "message": "ממיר יחידות"
+   },
+   "unitConverterDescription": {
+      "message": "ממיר יחידות כל-תכליתי המותאם לפריסה אנכית קומפקטית ושימוש לא מקוון"
+   },
+   "unitConverterRootNotFound": {
+      "message": "נכשל במציאת האלמנט הראשי עבור ממיר היחידות. ודאו שקיים אלמנט עם ID 'root' ב-unit-converter.html."
+   },
+   "unknown": {
+      "message": "לא ידוע"
+   },
+   "unpinItem": {
+      "message": "ביטול נעיצת פריט"
+   },
+   "unpinnedItemsCleared": {
+      "message": "פריטים לא נעוצים נוקו"
+   },
+   "useAsPalette": {
+      "message": "שימוש כפלטה"
+   },
+   "useClipboardPaste": {
+      "message": "השתמשו ב'הדבקה מהלוח' להוספת פריטים להיסטוריה שלכם."
+   },
+   "utcOffset": {
+      "message": "הסטת UTC"
+   },
+   "utilities": {
+      "message": "כלים"
+   },
+   "utilitiesDescription": {
+      "message": "גישה מהירה לכלים מעשיים המפשטים משימות ומשפרים פרודוקטיביות."
+   },
+   "utility": {
+      "message": "כלי"
+   },
+   "video": {
+      "message": "וידאו"
+   },
+   "volume": {
+      "message": "נפח"
+   },
+   "wallCollision": {
+      "message": "התנגשות בקיר"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: בקרות חלופיות"
+   },
+   "weather": {
+      "message": "מזג אוויר"
+   },
+   "week": {
+      "message": "שבוע"
+   },
+   "weight": {
+      "message": "משקל"
+   },
+   "welcomeToChat": {
+      "message": "ברוכים הבאים לצ'אט!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "ניחוש מילה בת 5 אותיות ב-6 ניסיונות"
+   },
+   "worksOnAllSites": {
+      "message": "פועל בכל אתרי האינטרנט"
+   },
+   "worldClock": {
+      "message": "שעון עולמי"
+   },
+   "worldClockDescription": {
+      "message": "צפייה בזמנים באזורי זמן שונים"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "יארד"
+   },
+   "year": {
+      "message": "שנה"
+   },
+   "youWin": {
+      "message": "ניצחת!"
+   },
+   "youWon": {
+      "message": "ניצחת!"
+   },
+   "youWonHeart": {
+      "message": "ניצחת! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

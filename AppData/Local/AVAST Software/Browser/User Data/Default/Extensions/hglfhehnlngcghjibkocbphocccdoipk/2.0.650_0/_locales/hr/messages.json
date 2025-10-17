@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Spajajte pločice da biste došli do pločice 2048"
+   },
+   "acre": {
+      "message": "Aker"
+   },
+   "addNewNote": {
+      "message": "Dodaj novu bilješku"
+   },
+   "addTimezone": {
+      "message": "Dodaj vremensku zonu"
+   },
+   "addToPalette": {
+      "message": "Dodaj u paletu boja"
+   },
+   "addWebsiteLink": {
+      "message": "Dodaj vezu za web-mjesto"
+   },
+   "allItemsCleared": {
+      "message": "Sve su stavke obrisane"
+   },
+   "alreadyAdded": {
+      "message": "Već dodano"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Područje"
+   },
+   "arrowKeysInstruction": {
+      "message": "Tipka sa strelicom: Kontrola smjera zmije"
+   },
+   "autos": {
+      "message": "Automobili"
+   },
+   "back": {
+      "message": "Natrag"
+   },
+   "base64DataPlaceholder": {
+      "message": "Podatci šifrirani s Base64 prikazat će se ovdje..."
+   },
+   "base64EncodedData": {
+      "message": "Podatci šifrirani s Base64:"
+   },
+   "baseCurrency": {
+      "message": "Početna valuta"
+   },
+   "baseCurrencyChanged": {
+      "message": "Početna valuta promijenjena u {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Klasična arkadna igra razbijanja cigli"
+   },
+   "breathingMode": {
+      "message": "Disanje"
+   },
+   "browser2048": {
+      "message": "2048 u pregledniku"
+   },
+   "browserBrickBreaker": {
+      "message": "Brick Breaker u pregledniku"
+   },
+   "browserFlappyBird": {
+      "message": "Flappy Bird u pregledniku"
+   },
+   "browserMinesweeper": {
+      "message": "Minesweeper u pregledniku"
+   },
+   "browserSnake": {
+      "message": "Snake u pregledniku"
+   },
+   "browserSolitaire": {
+      "message": "Solitaire u pregledniku"
+   },
+   "browserTetris": {
+      "message": "Tetris u pregledniku"
+   },
+   "browserWordle": {
+      "message": "Wordle u pregledniku"
+   },
+   "by": {
+      "message": "Autor"
+   },
+   "bytes": {
+      "message": "Bajtovi"
+   },
+   "calculator": {
+      "message": "Kalkulator"
+   },
+   "calculatorDescription": {
+      "message": "Jednostavni kalkulator s osnovnim aritmetičkim operacijama i značajkama memoriranja "
+   },
+   "calculatorRootNotFound": {
+      "message": "Nije pronađen korijenski element za Kalkulator. Uvjerite se da u calculator.html postoji element s ID-om „root“."
+   },
+   "cancel": {
+      "message": "Odustani"
+   },
+   "celsius": {
+      "message": "Celzijevi stupnjevi"
+   },
+   "centimeter": {
+      "message": "Centimetar"
+   },
+   "chat": {
+      "message": "Chat"
+   },
+   "clear": {
+      "message": "Očisti"
+   },
+   "clearAllItems": {
+      "message": "Obriši sve stavke"
+   },
+   "clearHistory": {
+      "message": "Očisti povijest"
+   },
+   "clearUnpinnedItems": {
+      "message": "Obriši otkvačene stavke"
+   },
+   "clickInstruction": {
+      "message": "Klik: Odabir i pomjeranje karata"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Kliknite ili dodirnite razmaknicu za letenje"
+   },
+   "clickStartToPlay": {
+      "message": "Kliknite na POKRETANJE kako biste igrali"
+   },
+   "clickToSelectFile": {
+      "message": "Kliknite za odabir datoteke"
+   },
+   "clipboardManager": {
+      "message": "Upravitelj međuspremnikom"
+   },
+   "clipboardManagerDescription": {
+      "message": "Alat za korištenje međuspremnika izvan mreže koji lokalno pohranjuje nedavno kopirane isječke teksta"
+   },
+   "clipboardNote": {
+      "message": "Napomena:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Kako bi ovaj upravitelj međuspremnika ispravno funkcionirao, potrebna su mu dopuštenja za međuspremnik."
+   },
+   "close": {
+      "message": "Zatvori"
+   },
+   "collapse": {
+      "message": "Sažmi"
+   },
+   "colorPicker": {
+      "message": "Birač boje"
+   },
+   "colorPickerDescription": {
+      "message": "Odaberite boje i stvarajte palete boja"
+   },
+   "colorPickerTitle": {
+      "message": "Birač boje i alat za stvaranje palete boja"
+   },
+   "colorSchemes": {
+      "message": "Shema boja"
+   },
+   "communication": {
+      "message": "Komunikacija"
+   },
+   "confirmDelete": {
+      "message": "Potvrdi brisanje"
+   },
+   "confirmDeleteMessage": {
+      "message": "Jeste li sigurni da želite obrisati ovu stavku iz međuspremnika?"
+   },
+   "congratulations": {
+      "message": "Čestitamo!"
+   },
+   "conversionLoaded": {
+      "message": "Pretvaranje učitano iz povijesti"
+   },
+   "convert": {
+      "message": "Pretvaranje"
+   },
+   "copied": {
+      "message": "Kopirano!"
+   },
+   "copiedToClipboard": {
+      "message": "Kopirano u međuspremnik!"
+   },
+   "copiedToClipboardValue": {
+      "message": "Stavka {0} kopirana u međuspremnik!"
+   },
+   "copyBase64": {
+      "message": "Kopiraj Base64"
+   },
+   "copyDataOnly": {
+      "message": "Kopiraj samo podatke"
+   },
+   "copyHex": {
+      "message": "Kopiraj HEX"
+   },
+   "copyHsl": {
+      "message": "Kopiraj HSL"
+   },
+   "copyRgb": {
+      "message": "Kopiraj RGB"
+   },
+   "copyToClipboard": {
+      "message": "Kopiraj u međuspremnik"
+   },
+   "copyToClipboardAction": {
+      "message": "Kopiraj u međuspremnik"
+   },
+   "cup": {
+      "message": "Šalica"
+   },
+   "currenciesFound": {
+      "message": "Pronađene valute"
+   },
+   "currentPalette": {
+      "message": "Trenutačna paleta boja"
+   },
+   "currentTime": {
+      "message": "Trenutno vrijeme"
+   },
+   "custom": {
+      "message": "Prilagođeno:"
+   },
+   "customize": {
+      "message": "Prilagodi"
+   },
+   "customizeDescription": {
+      "message": "Personalizirajte svoj preglednik – prilagodite bočnu ploču tako da odgovara vašem stilu."
+   },
+   "day": {
+      "message": "Dan"
+   },
+   "daysAgo": {
+      "message": "prije {0} d"
+   },
+   "deals": {
+      "message": "Ponude"
+   },
+   "dealsDescription": {
+      "message": "Iskoristite najbolje današnje ponude i ostvarite velike uštede – pogledajte nove ponude svakodnevno."
+   },
+   "delete": {
+      "message": "Izbriši"
+   },
+   "deleteItem": {
+      "message": "Obriši stavku"
+   },
+   "deleteNote": {
+      "message": "Obriši bilješku"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Otkriva preko 50 valuta i simbola"
+   },
+   "disabled": {
+      "message": "Onemogućeno"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Dupli klik: Automatsko pomjeranje karte do osnove"
+   },
+   "dragInstruction": {
+      "message": "Povlačenje: Pomjeranje karata među stupcima"
+   },
+   "dstActive": {
+      "message": "Aktivno ljetno računanje vremena (DST)"
+   },
+   "edit": {
+      "message": "Uredi"
+   },
+   "enabled": {
+      "message": "Omogućeno"
+   },
+   "energy": {
+      "message": "Energija"
+   },
+   "enterClickInstruction": {
+      "message": "Gumb Enter/klik: Pokretanje loptice"
+   },
+   "entertainment": {
+      "message": "Zabava"
+   },
+   "error": {
+      "message": "Pogreška"
+   },
+   "errorLoadingNews": {
+      "message": "Pogreška pri učitavanju vijesti"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Izdisanje:"
+   },
+   "extShortDesc": {
+      "message": "Proširenje bočne ploče preglednika"
+   },
+   "extTitle": {
+      "message": "Proširenje bočne ploče"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Stupnjevi Fahrenheita"
+   },
+   "failedToCopy": {
+      "message": "Kopiranje u međuspremnik nije uspjelo"
+   },
+   "failedToLoadNews": {
+      "message": "Učitavanje vijesti nije uspjelo"
+   },
+   "failedToLoadSettings": {
+      "message": "Učitavanje postavki nije uspjelo"
+   },
+   "failedToReadClipboard": {
+      "message": "Čitanje međuspremnika nije uspjelo. Provjerite dopuštenja."
+   },
+   "failedToResetStats": {
+      "message": "Ponovno postavljanje statistike nije uspjelo"
+   },
+   "failedToSaveSettings": {
+      "message": "Spremanje postavki nije uspjelo"
+   },
+   "failedToUpdateConverter": {
+      "message": "Ažuriranje stanja pretvarača nije uspjelo"
+   },
+   "fast": {
+      "message": "Brzo"
+   },
+   "featured": {
+      "message": "Istaknuto"
+   },
+   "features": {
+      "message": "Značajke"
+   },
+   "feetPerSecond": {
+      "message": "Stopa/sekunda"
+   },
+   "fileName": {
+      "message": "Naziv datoteke:"
+   },
+   "fileSize": {
+      "message": "Veličina datoteke:"
+   },
+   "fileSizeBase64": {
+      "message": "Veličina datoteke i Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Pretvorite tekst i slike u base64 i izračunajte veličine datoteka"
+   },
+   "fileType": {
+      "message": "Vrsta datoteke:"
+   },
+   "finalScore": {
+      "message": "Konačni rezultat"
+   },
+   "finance": {
+      "message": "Financije"
+   },
+   "flappyBirdDescription": {
+      "message": "Provedite pticu kroz uske otvore između cijevi"
+   },
+   "fluidOunce": {
+      "message": "Unca tekućine"
+   },
+   "focusTimer": {
+      "message": "Brojač vremena za fokusiranje"
+   },
+   "focusTimerDescription": {
+      "message": "Pomodoro brojač vremena, vodič za disanje i alat štoperice za produktivnost i pažljivost"
+   },
+   "foot": {
+      "message": "Stopa"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Besplatna dostava na Amazonu"
+   },
+   "from": {
+      "message": "Iz"
+   },
+   "gallon": {
+      "message": "Galon (SAD)"
+   },
+   "gameControls": {
+      "message": "Kontrole igre"
+   },
+   "gameOver": {
+      "message": "Igra završena"
+   },
+   "gameOverExclamation": {
+      "message": "Igra završena!"
+   },
+   "gameOverExclamationMark": {
+      "message": "IGRA ZAVRŠENA"
+   },
+   "gameOverMessage": {
+      "message": "Igra završena"
+   },
+   "gameOverStatus": {
+      "message": "Igra završena"
+   },
+   "gameOverWordWas": {
+      "message": "Igra završena! Riječ je "
+   },
+   "gamePaused": {
+      "message": "Igra pauzirana"
+   },
+   "gameReset": {
+      "message": "Ponovno postavljanje igre"
+   },
+   "gameStats": {
+      "message": "Statistika igre"
+   },
+   "games": {
+      "message": "Igre"
+   },
+   "gamesDescription": {
+      "message": "Potrebna vam je pauza? Isprobajte naše mini igre tijekom kratke, opuštajuće pauze."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gram"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Zdravlje"
+   },
+   "hectare": {
+      "message": "Hektar"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Najviši rezultat"
+   },
+   "highScoreLabel": {
+      "message": "Najviši rezultat: "
+   },
+   "history": {
+      "message": "Povijest"
+   },
+   "historyCleared": {
+      "message": "Povijest obrisana"
+   },
+   "hold": {
+      "message": "Zadržavanje:"
+   },
+   "home": {
+      "message": "Početna stranica"
+   },
+   "homeDescription": {
+      "message": "Pretražujte pametnije s bočne ploče — brzo i lako usporedite rezultate pretrage i istražujte web."
+   },
+   "hour": {
+      "message": "Sat"
+   },
+   "hoursAgo": {
+      "message": "prije {0} h"
+   },
+   "howToUse": {
+      "message": "Kako koristiti"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Inč"
+   },
+   "info": {
+      "message": "Informacije"
+   },
+   "inhale": {
+      "message": "Udisanje:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Stavka dodana u povijest međuspremnika"
+   },
+   "itemAlreadyExists": {
+      "message": "Stavka već postoji u međuspremniku"
+   },
+   "itemDeleted": {
+      "message": "Stavka obrisana"
+   },
+   "itemPinUpdated": {
+      "message": "Status kvačenja stavke ažuriran"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} stavke(i)"
+   },
+   "justNow": {
+      "message": "Upravo sada"
+   },
+   "kelvin": {
+      "message": "Kelvin"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilogram"
+   },
+   "kilometer": {
+      "message": "Kilometar"
+   },
+   "kilometersPerHour": {
+      "message": "Kilometar/sat"
+   },
+   "knot": {
+      "message": "Čvor"
+   },
+   "lap": {
+      "message": "Krug"
+   },
+   "lapNumber": {
+      "message": "Krug {0}"
+   },
+   "lastActivity": {
+      "message": "Posljednja aktivnost"
+   },
+   "lastModified": {
+      "message": "Zadnje izmijenjeno:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Strelice lijevo/desno: Pomjeranje poluge"
+   },
+   "length": {
+      "message": "Duljina"
+   },
+   "level": {
+      "message": "Razina"
+   },
+   "levelComplete": {
+      "message": "Dovršeno!"
+   },
+   "levelCompleteStatus": {
+      "message": "Razina prijeđena!"
+   },
+   "levelReady": {
+      "message": "Spremno!"
+   },
+   "lifestyle": {
+      "message": "Stil života"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Ne zauzima puno prostora i radi brzo"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Litar"
+   },
+   "lives": {
+      "message": "Životi"
+   },
+   "loading": {
+      "message": "Učitavanje..."
+   },
+   "loadingNews": {
+      "message": "Učitavanje vijesti..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Ponavljanje brojača vremena (fokus → pauza)"
+   },
+   "loopTimer": {
+      "message": "Ponavljanje brojača vremena (fokus → pauza)"
+   },
+   "mainMenu": {
+      "message": "Glavni izbornik"
+   },
+   "maxFileSize": {
+      "message": "Maksimalna veličina datoteke: 10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Metar"
+   },
+   "metersPerSecond": {
+      "message": "Metar/sekunda"
+   },
+   "mile": {
+      "message": "Milja"
+   },
+   "milesPerHour": {
+      "message": "Milja/sat"
+   },
+   "milliliter": {
+      "message": "Mililitar"
+   },
+   "millimeter": {
+      "message": "Milimetar"
+   },
+   "minesweeperDescription": {
+      "message": "Klasična mozgalica u kojoj izbjegavate skrivene mine"
+   },
+   "minute": {
+      "message": "Minuta"
+   },
+   "minutes": {
+      "message": "minute(a)"
+   },
+   "minutesAgo": {
+      "message": "prije {0} min"
+   },
+   "month": {
+      "message": "Mjesec"
+   },
+   "moreDeals": {
+      "message": "Više ponuda"
+   },
+   "moreNews": {
+      "message": "Više vijesti"
+   },
+   "moves": {
+      "message": "Potezi"
+   },
+   "music": {
+      "message": "Glazba"
+   },
+   "myWebsites": {
+      "message": "MOJE WEB-STRANICE"
+   },
+   "never": {
+      "message": "Nikad"
+   },
+   "newBestTime": {
+      "message": "NOVO NAJBOLJE VRIJEME!"
+   },
+   "newNote": {
+      "message": "Nova bilješka"
+   },
+   "news": {
+      "message": "Vijesti"
+   },
+   "newsDescription": {
+      "message": "Dobijte najnovije vijesti i aktualne priče iz cijelog svijeta."
+   },
+   "nextLevel": {
+      "message": "Sljedeća razina"
+   },
+   "noClipboardItems": {
+      "message": "Nije pronađena nijedna stavka u međuspremniku."
+   },
+   "noMoveToUndo": {
+      "message": "Ne postoji potez koji možete poništiti."
+   },
+   "noNotesFound": {
+      "message": "Nije pronađena nijedna odgovarajuća bilješka"
+   },
+   "noNotesYet": {
+      "message": "Još nemate nijednu bilješku"
+   },
+   "noTimezonesFound": {
+      "message": "Nije pronađena nijedna vremenska zona za"
+   },
+   "normal": {
+      "message": "Normalno"
+   },
+   "notEnoughLetters": {
+      "message": "Nema dovoljno slova"
+   },
+   "notes": {
+      "message": "Bilješke"
+   },
+   "notesDescription": {
+      "message": "Zabilježite svoje misli u trenu! Jednostavno zapisujte ideje i stvarajte popise."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "S lijeve strane"
+   },
+   "onTheRight": {
+      "message": "S desne strane"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Unca"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: Pauziranje/nastavak igre"
+   },
+   "paletteName": {
+      "message": "Naziv palete boja"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Nalijepi iz međuspremnika"
+   },
+   "pause": {
+      "message": "Pauziraj"
+   },
+   "paused": {
+      "message": "PAUZIRANO"
+   },
+   "pausedStatus": {
+      "message": "PAUZIRANO"
+   },
+   "pinItem": {
+      "message": "Zakvači stavku"
+   },
+   "pint": {
+      "message": "Pinta"
+   },
+   "playAgain": {
+      "message": "Igraj ponovno"
+   },
+   "playing": {
+      "message": "Igranje"
+   },
+   "pound": {
+      "message": "Funta"
+   },
+   "powerUps": {
+      "message": "Pojačanja"
+   },
+   "precision": {
+      "message": "Preciznost"
+   },
+   "pressSpaceToResume": {
+      "message": "Pritisnite Razmaknicu ili kliknite na Nastavi kako biste nastavili"
+   },
+   "pressure": {
+      "message": "Tlak"
+   },
+   "preview": {
+      "message": "Pretpregled"
+   },
+   "published": {
+      "message": "Objavljeno"
+   },
+   "quart": {
+      "message": "Kvart"
+   },
+   "ready": {
+      "message": "Spremno za igru"
+   },
+   "realtimeConversion": {
+      "message": "Pretvaranje u stvarnom vremenu kada prijeđete mišem preko stavke"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Ukloni"
+   },
+   "removeTimezone": {
+      "message": "Ukloni"
+   },
+   "reset": {
+      "message": "Ponovno postavljanje"
+   },
+   "resetGame": {
+      "message": "Ponovno postavi igru"
+   },
+   "resetStatistics": {
+      "message": "Ponovno postavljanje statistike"
+   },
+   "restart": {
+      "message": "Ponovno pokreni"
+   },
+   "restartInstruction": {
+      "message": "Ponovno pokretanje: Pokretanje nove igre"
+   },
+   "resume": {
+      "message": "Nastavi"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Spremi paletu boja"
+   },
+   "savedPalettes": {
+      "message": "Spremljena paleta boja"
+   },
+   "score": {
+      "message": "Rezultat"
+   },
+   "search": {
+      "message": "Pretraživanje"
+   },
+   "searchClipboardItems": {
+      "message": "Pretraživanje stavki međuspremnika..."
+   },
+   "searchForCity": {
+      "message": "Tražite grad"
+   },
+   "searchForNote": {
+      "message": "Pretraživanje"
+   },
+   "searchTimezone": {
+      "message": "Pretraživanje vremenskih zona..."
+   },
+   "second": {
+      "message": "Sekunda"
+   },
+   "send": {
+      "message": "Pošalji"
+   },
+   "settings": {
+      "message": "Postavke"
+   },
+   "showTooltips": {
+      "message": "Prikaži opise alata za pretvaranje"
+   },
+   "sidePanelPosition": {
+      "message": "POLOŽAJ BOČNE PLOČE"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Sporo"
+   },
+   "smartConverterDescription": {
+      "message": "Automatski otkriva vrijednosti valuta na web-stranicama i prikazuje pretvorene vrijednosti kada prijeđete mišem preko njih. Radi na bilo kojoj web-stranici s informacijama o cijeni."
+   },
+   "smartConverterDisabled": {
+      "message": "Onemogućen pametni pretvarač jedinica"
+   },
+   "smartConverterEnabled": {
+      "message": "Omogućen pametni pretvarač jedinica"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Pametni pretvarač jedinica"
+   },
+   "snakeDescription": {
+      "message": "Klasična igra zmije s modernim značajkama"
+   },
+   "social": {
+      "message": "Društvene mreže"
+   },
+   "solitaireDescription": {
+      "message": "Klasična kartaška igra Klondike"
+   },
+   "soundCues": {
+      "message": "Zvučni znakovi"
+   },
+   "soundNotifications": {
+      "message": "Zvučne obavijesti"
+   },
+   "spaceInstruction": {
+      "message": "Razmaknica: Pauziranje/nastavak igre"
+   },
+   "speed": {
+      "message": "Brzina"
+   },
+   "speedCategory": {
+      "message": "Brzina"
+   },
+   "sponsored": {
+      "message": "Sponzorirano"
+   },
+   "sports": {
+      "message": "Sport"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Kvadratni centimetar"
+   },
+   "squareFoot": {
+      "message": "Kvadratna stopa"
+   },
+   "squareInch": {
+      "message": "Kvadratni inč"
+   },
+   "squareKilometer": {
+      "message": "Kvadratni kilometar"
+   },
+   "squareMeter": {
+      "message": "Kvadratni metar"
+   },
+   "standardTime": {
+      "message": "Standardno vrijeme"
+   },
+   "start": {
+      "message": "Pokretanje"
+   },
+   "statistics": {
+      "message": "Statistika"
+   },
+   "statisticsReset": {
+      "message": "Ponovno postavljanje statistike"
+   },
+   "step1": {
+      "message": "1. Omogućite Pametni pretvarač jedinica pomoću polja iznad"
+   },
+   "step2": {
+      "message": "2. Posjetite bilo koju web-stranicu s vrijednostima valuta (npr. stranice za kupnju, vijesti)"
+   },
+   "step3": {
+      "message": "3. Prijeđite mišem preko otkrivenih vrijednosti valuta kako biste vidjeli pretvaranje u početnu valutu"
+   },
+   "step4": {
+      "message": "4. Vrijednosti valuta bit će označene isprekidanim rubom kada se otkriju"
+   },
+   "stone": {
+      "message": "Kamen"
+   },
+   "stopwatchMode": {
+      "message": "Štoperica"
+   },
+   "supportsFormats": {
+      "message": "Podržava više formata brojeva"
+   },
+   "swap": {
+      "message": "Zamjena"
+   },
+   "switchUnits": {
+      "message": "Zamijeni jedinice"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Temperatura"
+   },
+   "testConversionTriggered": {
+      "message": "Pokrenuto probno pretvaranje – provjerite bilo koju web-stranicu s vrijednostima valuta!"
+   },
+   "testConverter": {
+      "message": "Probni pretvarač"
+   },
+   "tetrisDescription": {
+      "message": "Klasična igra slaganja blokova"
+   },
+   "time": {
+      "message": "Vrijeme"
+   },
+   "timeDuration": {
+      "message": "Vrijeme"
+   },
+   "timerRootNotFound": {
+      "message": "Nije pronađen korijenski element za Brojač vremena. Uvjerite se da u timer.html postoji element s ID-om „root“."
+   },
+   "to": {
+      "message": "U"
+   },
+   "toggleMode": {
+      "message": "Omogući/onemogući tamni/svijetli način rada"
+   },
+   "ton": {
+      "message": "Tona"
+   },
+   "tooltipsDisabled": {
+      "message": "Onemogućeni opisi alata"
+   },
+   "tooltipsEnabled": {
+      "message": "Omogućeni opisi alata"
+   },
+   "topNews": {
+      "message": "Najvažnije vijesti"
+   },
+   "totalConversions": {
+      "message": "Ukupan broj pretvaranja"
+   },
+   "travel": {
+      "message": "Putovanje"
+   },
+   "typeMessage": {
+      "message": "Napišite poruku..."
+   },
+   "undo": {
+      "message": "Poništi"
+   },
+   "undoDisabled": {
+      "message": "Poništavanje je onemogućeno."
+   },
+   "undoInstruction": {
+      "message": "Poništavanje: Poništavanje posljednjeg koraka"
+   },
+   "unitConverter": {
+      "message": "Pretvarač jedinica"
+   },
+   "unitConverterDescription": {
+      "message": "Višenamjenski pretvarač jedinica optimiziran za kompaktan vertikalni raspored i korištenje izvan mreže"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Nije pronađen korijenski element za Pretvarač jedinica. Uvjerite se da u unit-converter.html postoji element s ID-om „root“."
+   },
+   "unknown": {
+      "message": "Nepoznato"
+   },
+   "unpinItem": {
+      "message": "Otkvači stavku"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Otkvačene stavke su obrisane"
+   },
+   "useAsPalette": {
+      "message": "Koristi kao paletu boja"
+   },
+   "useClipboardPaste": {
+      "message": "Koristite „Nalijepi iz međuspremnika“ kako biste dodali stavke u povijest."
+   },
+   "utcOffset": {
+      "message": "Vremenski pomak od koordiniranog svjetskog vremena (UTC)"
+   },
+   "utilities": {
+      "message": "Alati"
+   },
+   "utilitiesDescription": {
+      "message": "Brzo pristupite praktičnim alatima koji pojednostavljuju zadatke i povećavaju produktivnost."
+   },
+   "utility": {
+      "message": "Alat"
+   },
+   "video": {
+      "message": "Videozapisi"
+   },
+   "volume": {
+      "message": "Glasnoća"
+   },
+   "wallCollision": {
+      "message": "Sudar sa zidom"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Alternativne kontrole"
+   },
+   "weather": {
+      "message": "Vrijeme"
+   },
+   "week": {
+      "message": "Tjedan"
+   },
+   "weight": {
+      "message": "Težina"
+   },
+   "welcomeToChat": {
+      "message": "Dobro došli u chat!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Pogodite riječ od 5 slova u 6 pokušaja"
+   },
+   "worksOnAllSites": {
+      "message": "Radi na svim web-stranicama"
+   },
+   "worldClock": {
+      "message": "Svjetski sat"
+   },
+   "worldClockDescription": {
+      "message": "Pogledajte vrijeme u različitim vremenskim zonama"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Jard"
+   },
+   "year": {
+      "message": "Godina"
+   },
+   "youWin": {
+      "message": "POBIJEDILI STE!"
+   },
+   "youWon": {
+      "message": "Pobijedili ste!"
+   },
+   "youWonHeart": {
+      "message": "Pobijedili ste! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

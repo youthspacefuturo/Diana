@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Csempék összeolvasztásával érje el a 2048-as csempét"
+   },
+   "acre": {
+      "message": "Angol hold"
+   },
+   "addNewNote": {
+      "message": "Új jegyzet hozzáadása"
+   },
+   "addTimezone": {
+      "message": "Időzóna hozzáadása"
+   },
+   "addToPalette": {
+      "message": "Hozzáadás a palettához"
+   },
+   "addWebsiteLink": {
+      "message": "Adjon hozzá webhely hivatkozást"
+   },
+   "allItemsCleared": {
+      "message": "Minden elem törölve"
+   },
+   "alreadyAdded": {
+      "message": "Már hozzáadva"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Terület"
+   },
+   "arrowKeysInstruction": {
+      "message": "Nyílbillentyűk: A kígyó mozgásának vezérlése"
+   },
+   "autos": {
+      "message": "Autók"
+   },
+   "back": {
+      "message": "Vissza"
+   },
+   "base64DataPlaceholder": {
+      "message": "A Base64 kódolású adatok itt jelennek majd meg…"
+   },
+   "base64EncodedData": {
+      "message": "Base64 kódolású adatok:"
+   },
+   "baseCurrency": {
+      "message": "Alappénznem"
+   },
+   "baseCurrencyChanged": {
+      "message": "Alappénznem módosítva a következőre: {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Klasszikus téglatörős árkádjáték"
+   },
+   "breathingMode": {
+      "message": "Lélegzés"
+   },
+   "browser2048": {
+      "message": "Böngészős 2048"
+   },
+   "browserBrickBreaker": {
+      "message": "Böngészős téglatörő"
+   },
+   "browserFlappyBird": {
+      "message": "Böngészős Flappy Bird"
+   },
+   "browserMinesweeper": {
+      "message": "Böngészős Aknakereső"
+   },
+   "browserSnake": {
+      "message": "Böngészős kígyó"
+   },
+   "browserSolitaire": {
+      "message": "Böngészős pasziánsz"
+   },
+   "browserTetris": {
+      "message": "Böngészős Tetris"
+   },
+   "browserWordle": {
+      "message": "Böngészős Wordle"
+   },
+   "by": {
+      "message": "Innen:"
+   },
+   "bytes": {
+      "message": "Bájt"
+   },
+   "calculator": {
+      "message": "Számológép"
+   },
+   "calculatorDescription": {
+      "message": "Egyszerű számológép alapvető matematikai műveletekhez memóriafunkciókkal"
+   },
+   "calculatorRootNotFound": {
+      "message": "Nem sikerült megtalálni a Számológép gyökérelemét. Győződjön meg róla, hogy a calculator.html fájlban van „root” azonosítójú elem."
+   },
+   "cancel": {
+      "message": "Mégse"
+   },
+   "celsius": {
+      "message": "Celsius"
+   },
+   "centimeter": {
+      "message": "Centiméter"
+   },
+   "chat": {
+      "message": "Csevegés"
+   },
+   "clear": {
+      "message": "Törlés"
+   },
+   "clearAllItems": {
+      "message": "Minden elem törlése"
+   },
+   "clearHistory": {
+      "message": "Előzmények törlése"
+   },
+   "clearUnpinnedItems": {
+      "message": "Nem rögzített elemek törlése"
+   },
+   "clickInstruction": {
+      "message": "Kattintás: Kártyák kiválasztása és mozgatása"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Kattintson vagy nyomja meg a Space billentyűt a szárnyaláshoz"
+   },
+   "clickStartToPlay": {
+      "message": "Kattintson a START gombra a játék elkezdéséhez"
+   },
+   "clickToSelectFile": {
+      "message": "Kattintással válasszon ki egy fájlt"
+   },
+   "clipboardManager": {
+      "message": "Vágólapkezelő"
+   },
+   "clipboardManagerDescription": {
+      "message": "Egy offline vágólapi eszköz, amely helyileg tárolja a legutóbb másolt szövegrészleteket"
+   },
+   "clipboardNote": {
+      "message": "Megjegyzés:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "A vágólapkezelőnek a vágólaphoz kapcsolódó engedélyekre van szüksége a megfelelő működéshez."
+   },
+   "close": {
+      "message": "Bezárás"
+   },
+   "collapse": {
+      "message": "Bezár"
+   },
+   "colorPicker": {
+      "message": "Színválasztó"
+   },
+   "colorPickerDescription": {
+      "message": "Színeket választhat és palettákat hozhat létre"
+   },
+   "colorPickerTitle": {
+      "message": "Színválasztó és palettalétrehozó"
+   },
+   "colorSchemes": {
+      "message": "Színsémák"
+   },
+   "communication": {
+      "message": "Kommunikáció"
+   },
+   "confirmDelete": {
+      "message": "Törlés megerősítése"
+   },
+   "confirmDeleteMessage": {
+      "message": "Biztosan törölni szeretné ezt a vágólapi elemet?"
+   },
+   "congratulations": {
+      "message": "Gratulálunk!"
+   },
+   "conversionLoaded": {
+      "message": "Átalakítás betöltve az előzményekből"
+   },
+   "convert": {
+      "message": "Konvertálás"
+   },
+   "copied": {
+      "message": "Másolva!"
+   },
+   "copiedToClipboard": {
+      "message": "Vágólapra másolva!"
+   },
+   "copiedToClipboardValue": {
+      "message": "{0} a vágólapra másolva!"
+   },
+   "copyBase64": {
+      "message": "Base64 másolása"
+   },
+   "copyDataOnly": {
+      "message": "Csak adatok másolása"
+   },
+   "copyHex": {
+      "message": "HEX másolása"
+   },
+   "copyHsl": {
+      "message": "HSL másolása"
+   },
+   "copyRgb": {
+      "message": "RGB másolása"
+   },
+   "copyToClipboard": {
+      "message": "Másolás a vágólapra"
+   },
+   "copyToClipboardAction": {
+      "message": "Másolás a vágólapra"
+   },
+   "cup": {
+      "message": "Csésze"
+   },
+   "currenciesFound": {
+      "message": "Észlelt pénznemek"
+   },
+   "currentPalette": {
+      "message": "Jelenlegi paletta"
+   },
+   "currentTime": {
+      "message": "Jelenlegi idő"
+   },
+   "custom": {
+      "message": "Egyéni:"
+   },
+   "customize": {
+      "message": "Testreszabás"
+   },
+   "customizeDescription": {
+      "message": "Tegye a sajátjává a böngészőjét – szabja személyre az Oldalsó panelt a stílusának megfelelően."
+   },
+   "day": {
+      "message": "Nap"
+   },
+   "daysAgo": {
+      "message": "{0} napja"
+   },
+   "deals": {
+      "message": "Kedvezmények"
+   },
+   "dealsDescription": {
+      "message": "Csapjon le a mai legjobb akciókra a nagy kedvezményekért – minden nap tekintse meg az új ajánlatokat."
+   },
+   "delete": {
+      "message": "Törlés"
+   },
+   "deleteItem": {
+      "message": "Elem törlése"
+   },
+   "deleteNote": {
+      "message": "Jegyzet törlése"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "50+ pénznemet és szimbólumot észlel"
+   },
+   "disabled": {
+      "message": "Letiltva"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Dupla kattintás: Kártya automatikus áthelyezése az alapba"
+   },
+   "dragInstruction": {
+      "message": "Húzás: Kártyák mozgatása az oszlopok között"
+   },
+   "dstActive": {
+      "message": "Nyári időszámítás aktív"
+   },
+   "edit": {
+      "message": "Szerkesztés"
+   },
+   "enabled": {
+      "message": "Engedélyezve"
+   },
+   "energy": {
+      "message": "Energia"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/Kattintás: Labda elindítása"
+   },
+   "entertainment": {
+      "message": "Szórakozás"
+   },
+   "error": {
+      "message": "Hiba"
+   },
+   "errorLoadingNews": {
+      "message": "Hiba a hírek betöltése közben"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Kilégzés:"
+   },
+   "extShortDesc": {
+      "message": "Böngésző oldalsó panelének kiterjesztése"
+   },
+   "extTitle": {
+      "message": "Oldalsó panel kiterjesztése"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Fahrenheit"
+   },
+   "failedToCopy": {
+      "message": "Nem sikerült a vágólapra másolás"
+   },
+   "failedToLoadNews": {
+      "message": "Nem sikerült betölteni a híreket"
+   },
+   "failedToLoadSettings": {
+      "message": "Nem sikerült a beállítások betöltése"
+   },
+   "failedToReadClipboard": {
+      "message": "Nem sikerült a vágólap olvasása. Ellenőrizze az engedélyeket."
+   },
+   "failedToResetStats": {
+      "message": "Nem sikerült a statisztikák visszaállítása"
+   },
+   "failedToSaveSettings": {
+      "message": "Nem sikerült a beállítások mentése"
+   },
+   "failedToUpdateConverter": {
+      "message": "Nem sikerült frissíteni az átváltó állapotát"
+   },
+   "fast": {
+      "message": "Gyors"
+   },
+   "featured": {
+      "message": "Kiemelt"
+   },
+   "features": {
+      "message": "Funkciók"
+   },
+   "feetPerSecond": {
+      "message": "Láb/másodperc"
+   },
+   "fileName": {
+      "message": "Fájl neve:"
+   },
+   "fileSize": {
+      "message": "Fájl mérete:"
+   },
+   "fileSizeBase64": {
+      "message": "Fájlméret és Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Base64 formátumra konvertálhat szövegeket és képeket, valamint kiszámíthatja a fájlméreteket"
+   },
+   "fileType": {
+      "message": "Fájl típusa:"
+   },
+   "finalScore": {
+      "message": "Végső pontszám"
+   },
+   "finance": {
+      "message": "Pénzügyek"
+   },
+   "flappyBirdDescription": {
+      "message": "Navigálja át a madarat a csövek közötti keskeny réseken"
+   },
+   "fluidOunce": {
+      "message": "Fluid Ounce"
+   },
+   "focusTimer": {
+      "message": "Fókuszidőzítő"
+   },
+   "focusTimerDescription": {
+      "message": "Pomodoro-időzítő, légzési útmutató és stopperóra a produktivitásért és a tudatos jelenlétért"
+   },
+   "foot": {
+      "message": "Láb"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Ingyenes szállítás az Amazonnál"
+   },
+   "from": {
+      "message": "Ebből:"
+   },
+   "gallon": {
+      "message": "Gallon (USA)"
+   },
+   "gameControls": {
+      "message": "Játékvezérlők"
+   },
+   "gameOver": {
+      "message": "Vége a játéknak"
+   },
+   "gameOverExclamation": {
+      "message": "Vége a játéknak!"
+   },
+   "gameOverExclamationMark": {
+      "message": "VÉGE A JÁTÉKNAK"
+   },
+   "gameOverMessage": {
+      "message": "Vége a játéknak"
+   },
+   "gameOverStatus": {
+      "message": "Vége a játéknak"
+   },
+   "gameOverWordWas": {
+      "message": "Vége a játéknak! A szó a következő volt: "
+   },
+   "gamePaused": {
+      "message": "Játék szüneteltetve"
+   },
+   "gameReset": {
+      "message": "Játék visszaállítása"
+   },
+   "gameStats": {
+      "message": "Játékstatisztikák"
+   },
+   "games": {
+      "message": "Játékok"
+   },
+   "gamesDescription": {
+      "message": "Szünetet tartana? Próbálja ki minijátékainkat egy kis lazításért."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gramm"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Egészség"
+   },
+   "hectare": {
+      "message": "Hektár"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Rekord"
+   },
+   "highScoreLabel": {
+      "message": "Rekord: "
+   },
+   "history": {
+      "message": "Előzmények"
+   },
+   "historyCleared": {
+      "message": "Előzmények törölve"
+   },
+   "hold": {
+      "message": "Benntartás:"
+   },
+   "home": {
+      "message": "Kezdőlap"
+   },
+   "homeDescription": {
+      "message": "Keressen okosabban az Oldalsó panel segítségével – gyorsan összehasonlíthatja a keresési találatokat, és egyszerűen fedezheti fel az internetet."
+   },
+   "hour": {
+      "message": "Óra"
+   },
+   "hoursAgo": {
+      "message": "{0} órája"
+   },
+   "howToUse": {
+      "message": "Használat"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Hüvelyk"
+   },
+   "info": {
+      "message": "Információ"
+   },
+   "inhale": {
+      "message": "Belégzés:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Elem hozzáadva a vágólapi előzményekhez"
+   },
+   "itemAlreadyExists": {
+      "message": "Az elem már létezik a vágólapon"
+   },
+   "itemDeleted": {
+      "message": "Elem törölve"
+   },
+   "itemPinUpdated": {
+      "message": "Elem rögzítési státusza frissítve"
+   },
+   "itemsCount": {
+      "message": "{1}/{0} elem"
+   },
+   "justNow": {
+      "message": "Éppen most"
+   },
+   "kelvin": {
+      "message": "Kelvin"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilogramm"
+   },
+   "kilometer": {
+      "message": "Kilométer"
+   },
+   "kilometersPerHour": {
+      "message": "Kilométer/óra"
+   },
+   "knot": {
+      "message": "Csomó"
+   },
+   "lap": {
+      "message": "Kör"
+   },
+   "lapNumber": {
+      "message": "{0}. kör"
+   },
+   "lastActivity": {
+      "message": "Legutóbbi tevékenység"
+   },
+   "lastModified": {
+      "message": "Utoljára módosítva:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Bal/Jobb nyíl: Ütő mozgatása"
+   },
+   "length": {
+      "message": "Hossz"
+   },
+   "level": {
+      "message": "Szint"
+   },
+   "levelComplete": {
+      "message": "Kész!"
+   },
+   "levelCompleteStatus": {
+      "message": "Szint teljesítve!"
+   },
+   "levelReady": {
+      "message": "Készen állunk!"
+   },
+   "lifestyle": {
+      "message": "Életmód"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Kicsi és gyors"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Liter"
+   },
+   "lives": {
+      "message": "Életek"
+   },
+   "loading": {
+      "message": "Betöltés..."
+   },
+   "loadingNews": {
+      "message": "Hírek betöltése…"
+   },
+   "locationSeparator": {
+      "message": " – "
+   },
+   "loop": {
+      "message": "Ismétlődő időzítő (Fókusz → Szünet)"
+   },
+   "loopTimer": {
+      "message": "Ismétlődő időzítő (Fókusz → Szünet)"
+   },
+   "mainMenu": {
+      "message": "Főmenü"
+   },
+   "maxFileSize": {
+      "message": "Maximális fájlméret: 10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Méter"
+   },
+   "metersPerSecond": {
+      "message": "Méter/másodperc"
+   },
+   "mile": {
+      "message": "Mérföld"
+   },
+   "milesPerHour": {
+      "message": "Mérföld/óra"
+   },
+   "milliliter": {
+      "message": "Milliliter"
+   },
+   "millimeter": {
+      "message": "Milliméter"
+   },
+   "minesweeperDescription": {
+      "message": "Klasszikus kirakós játék, amelyben a rejtett aknákat kell elkerülni"
+   },
+   "minute": {
+      "message": "Perc"
+   },
+   "minutes": {
+      "message": "perc"
+   },
+   "minutesAgo": {
+      "message": "{0} perce"
+   },
+   "month": {
+      "message": "Hónap"
+   },
+   "moreDeals": {
+      "message": "További ajánlatok"
+   },
+   "moreNews": {
+      "message": "További hírek"
+   },
+   "moves": {
+      "message": "Lépések"
+   },
+   "music": {
+      "message": "Zene"
+   },
+   "myWebsites": {
+      "message": "WEBHELYEIM"
+   },
+   "never": {
+      "message": "Soha"
+   },
+   "newBestTime": {
+      "message": "ÚJ REKORDIDŐ!"
+   },
+   "newNote": {
+      "message": "Új jegyzet"
+   },
+   "news": {
+      "message": "Hírek"
+   },
+   "newsDescription": {
+      "message": "Ismerje meg a legújabb híreket és a legnépszerűbb történeteket a világból."
+   },
+   "nextLevel": {
+      "message": "Következő szint"
+   },
+   "noClipboardItems": {
+      "message": "Nem találhatók vágólapi elemek."
+   },
+   "noMoveToUndo": {
+      "message": "Nincs visszavonható lépés."
+   },
+   "noNotesFound": {
+      "message": "Nem található egyező jegyzet"
+   },
+   "noNotesYet": {
+      "message": "Még nincsenek jegyzetek"
+   },
+   "noTimezonesFound": {
+      "message": "Nem találtunk időzónát a következőhöz:"
+   },
+   "normal": {
+      "message": "Normál"
+   },
+   "notEnoughLetters": {
+      "message": "Nincs elég betű"
+   },
+   "notes": {
+      "message": "Megjegyzések"
+   },
+   "notesDescription": {
+      "message": "Rögzítse azonnal a gondolatait! Írja le az ötleteit és hozzon létre listákat egyszerűen."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Bal oldalt"
+   },
+   "onTheRight": {
+      "message": "Jobb oldalt"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Uncia"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: Játék szüneteltetése/folytatása"
+   },
+   "paletteName": {
+      "message": "Paletta neve"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Beillesztés a vágólapról"
+   },
+   "pause": {
+      "message": "Felfüggesztés"
+   },
+   "paused": {
+      "message": "SZÜNETELTETVE"
+   },
+   "pausedStatus": {
+      "message": "SZÜNETELTETVE"
+   },
+   "pinItem": {
+      "message": "Elem rögzítése"
+   },
+   "pint": {
+      "message": "Pint"
+   },
+   "playAgain": {
+      "message": "Játék újra"
+   },
+   "playing": {
+      "message": "Játék"
+   },
+   "pound": {
+      "message": "Font"
+   },
+   "powerUps": {
+      "message": "Energiafeltöltők"
+   },
+   "precision": {
+      "message": "Pontosság"
+   },
+   "pressSpaceToResume": {
+      "message": "A folytatáshoz nyomja meg a Space billentyűt, vagy kattintson a Start gombra"
+   },
+   "pressure": {
+      "message": "Nyomás"
+   },
+   "preview": {
+      "message": "Előnézet"
+   },
+   "published": {
+      "message": "Közzétéve:"
+   },
+   "quart": {
+      "message": "Kvart"
+   },
+   "ready": {
+      "message": "Játékra kész"
+   },
+   "realtimeConversion": {
+      "message": "Valós idejű átváltás rámutatáskor"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Eltávolítás"
+   },
+   "removeTimezone": {
+      "message": "Eltávolítás"
+   },
+   "reset": {
+      "message": "Visszaállítás"
+   },
+   "resetGame": {
+      "message": "Játék újraindítása"
+   },
+   "resetStatistics": {
+      "message": "Statisztikák visszaállítása"
+   },
+   "restart": {
+      "message": "Újraindítás"
+   },
+   "restartInstruction": {
+      "message": "Újraindítás: Új játék indítása"
+   },
+   "resume": {
+      "message": "Folytatás"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Paletta mentése"
+   },
+   "savedPalettes": {
+      "message": "Mentett paletták"
+   },
+   "score": {
+      "message": "Pontszám"
+   },
+   "search": {
+      "message": "Keresés"
+   },
+   "searchClipboardItems": {
+      "message": "Vágólapi elemek keresése…"
+   },
+   "searchForCity": {
+      "message": "Város keresése"
+   },
+   "searchForNote": {
+      "message": "Keresés"
+   },
+   "searchTimezone": {
+      "message": "Időzóna keresése…"
+   },
+   "second": {
+      "message": "Másodperc"
+   },
+   "send": {
+      "message": "Küldés"
+   },
+   "settings": {
+      "message": "Beállítások"
+   },
+   "showTooltips": {
+      "message": "Átalakítási eszköztippek megjelenítése"
+   },
+   "sidePanelPosition": {
+      "message": "OLDALSÓ PANEL POZÍCIÓJA"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Lassú"
+   },
+   "smartConverterDescription": {
+      "message": "Automatikusan észleli a pénznemértékeket a webhelyeken, és rámutatásra megjeleníti az átváltásokat. Minden árinformációkat tartalmazó webhelyen működik."
+   },
+   "smartConverterDisabled": {
+      "message": "Okos egységátváltó letiltva"
+   },
+   "smartConverterEnabled": {
+      "message": "Okos egységátváltó engedélyezve"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Okos egységátváltó"
+   },
+   "snakeDescription": {
+      "message": "Klasszikus kígyós játék modern funkciókkal"
+   },
+   "social": {
+      "message": "Közösségi"
+   },
+   "solitaireDescription": {
+      "message": "Klasszikus Klondike-kártyajáték"
+   },
+   "soundCues": {
+      "message": "Hangjelzések"
+   },
+   "soundNotifications": {
+      "message": "Hangértesítések"
+   },
+   "spaceInstruction": {
+      "message": "Space: Játék szüneteltetése/folytatása"
+   },
+   "speed": {
+      "message": "Sebesség"
+   },
+   "speedCategory": {
+      "message": "Sebesség"
+   },
+   "sponsored": {
+      "message": "Szponzorált"
+   },
+   "sports": {
+      "message": "Sport"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Négyzetcentiméter"
+   },
+   "squareFoot": {
+      "message": "Négyzetláb"
+   },
+   "squareInch": {
+      "message": "Négyzethüvelyk"
+   },
+   "squareKilometer": {
+      "message": "Négyzetkilométer"
+   },
+   "squareMeter": {
+      "message": "Négyzetméter"
+   },
+   "standardTime": {
+      "message": "Standard idő"
+   },
+   "start": {
+      "message": "Indítás"
+   },
+   "statistics": {
+      "message": "Statisztika"
+   },
+   "statisticsReset": {
+      "message": "Statisztikák visszaállítva"
+   },
+   "step1": {
+      "message": "1. Engedélyezze a fenti váltókapcsolóval az Okos egységátváltót"
+   },
+   "step2": {
+      "message": "2. Keressen fel egy pénznemértékekkel rendelkező webhelyet (pl. áruházak, híroldalak cikkei)"
+   },
+   "step3": {
+      "message": "3. Vigye az egérmutatót az észlelt pénznemértékek felé az alappénznemre való átváltott értékük megtekintéséhez"
+   },
+   "step4": {
+      "message": "4. A program az észlelt pénznemértékeket szaggatott kerettel jelöli"
+   },
+   "stone": {
+      "message": "Stone"
+   },
+   "stopwatchMode": {
+      "message": "Stopperóra"
+   },
+   "supportsFormats": {
+      "message": "Több számformátumot is támogat"
+   },
+   "swap": {
+      "message": "Váltás"
+   },
+   "switchUnits": {
+      "message": "Egységek átváltása"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Hőmérséklet"
+   },
+   "testConversionTriggered": {
+      "message": "Tesztátalakítás elindítva – ellenőrizze a pénznemértékekkel rendelkező weboldalakat!"
+   },
+   "testConverter": {
+      "message": "Tesztátváltó"
+   },
+   "tetrisDescription": {
+      "message": "Klasszikus kockapakolós kirakós játék"
+   },
+   "time": {
+      "message": "Idő"
+   },
+   "timeDuration": {
+      "message": "Idő"
+   },
+   "timerRootNotFound": {
+      "message": "Nem sikerült megtalálni az Időzítő gyökérelemét. Győződjön meg róla, hogy a timer.html fájlban van „root” azonosítójú elem."
+   },
+   "to": {
+      "message": "Ebbe:"
+   },
+   "toggleMode": {
+      "message": "Sötét/világos mód váltása"
+   },
+   "ton": {
+      "message": "Tonna"
+   },
+   "tooltipsDisabled": {
+      "message": "Eszköztippek letiltva"
+   },
+   "tooltipsEnabled": {
+      "message": "Eszköztippek engedélyezve"
+   },
+   "topNews": {
+      "message": "Fő hírek"
+   },
+   "totalConversions": {
+      "message": "Átváltások összesen"
+   },
+   "travel": {
+      "message": "Utazás"
+   },
+   "typeMessage": {
+      "message": "Írjon be egy üzenetet…"
+   },
+   "undo": {
+      "message": "Vissza"
+   },
+   "undoDisabled": {
+      "message": "A visszavonás le van tiltva."
+   },
+   "undoInstruction": {
+      "message": "Visszavonás: Előző lépés visszavonása"
+   },
+   "unitConverter": {
+      "message": "Egységátváltó"
+   },
+   "unitConverterDescription": {
+      "message": "Minden célra megfelelő egységátváltó, amelyet a kompakt, függőleges kialakításra és az offline használatra optimalizáltunk"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Nem sikerült megtalálni az Egységátváltó gyökérelemét. Győződjön meg róla, hogy a unit-converter.html fájlban van „root” azonosítójú elem."
+   },
+   "unknown": {
+      "message": "Ismeretlen"
+   },
+   "unpinItem": {
+      "message": "Elem rögzítésének megszüntetése"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Nem rögzített elemek törölve"
+   },
+   "useAsPalette": {
+      "message": "Használat palettaként"
+   },
+   "useClipboardPaste": {
+      "message": "Használja a „Beillesztés a vágólapról” lehetőséget az elemek előzményekhez való hozzáadásához."
+   },
+   "utcOffset": {
+      "message": "UTC-eltérés"
+   },
+   "utilities": {
+      "message": "Segédprogramok"
+   },
+   "utilitiesDescription": {
+      "message": "Gyorsan hozzáférhet olyan praktikus eszközökhöz, amelyek leegyszerűsítik a feladatait, és fokozzák a produktivitását."
+   },
+   "utility": {
+      "message": "Segédprogram"
+   },
+   "video": {
+      "message": "Videó"
+   },
+   "volume": {
+      "message": "Hangerő"
+   },
+   "wallCollision": {
+      "message": "Falnak ütközés"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Alternatív vezérlők"
+   },
+   "weather": {
+      "message": "Időjárás"
+   },
+   "week": {
+      "message": "Hét"
+   },
+   "weight": {
+      "message": "Súly"
+   },
+   "welcomeToChat": {
+      "message": "Üdvözli a csevegés!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Találjon ki egy ötbetűs szót hat próbálkozás alatt"
+   },
+   "worksOnAllSites": {
+      "message": "Minden webhelyen működik"
+   },
+   "worldClock": {
+      "message": "Világóra"
+   },
+   "worldClockDescription": {
+      "message": "Megtekintheti, hogy mennyi az idő az egyes időzónákban"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Yard"
+   },
+   "year": {
+      "message": "Év"
+   },
+   "youWin": {
+      "message": "ÖN GYŐZÖTT!"
+   },
+   "youWon": {
+      "message": "Ön győzött!"
+   },
+   "youWonHeart": {
+      "message": "Ön győzött! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

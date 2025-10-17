@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "COOKIE-SAMTYCKE LÖST"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Hanterar automatiskt banderoller och popup-fönster för cookiesamtycke"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Samtyckeshanterare för cookies"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Redigera static/options.html för att ändra denna sida!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Sidan Alternativ"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Skicka feedback"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Samtyckeshanteraren för cookies är AV"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Samtyckeshanteraren för cookies är PÅ"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Lösta cookiebanderoller: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

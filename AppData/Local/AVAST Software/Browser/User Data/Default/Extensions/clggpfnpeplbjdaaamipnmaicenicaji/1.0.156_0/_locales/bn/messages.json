@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "কুকি সম্মতি সমাধান করা হয়েছে"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "স্বয়ংক্রিয়ভাবে কুকি সংক্রান্ত সম্মতির ব্যানার এবং পপআপ সামলায়"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "কুকি সংক্রান্ত সম্মতি ম্যানেজার"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "এই পেজটি পরিবর্তন করতে স্ট্যাটিক/অপশন.html এডিট করুন!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "অপশন পেজ"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "মতামত পাঠান"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "কুকি সংক্রান্ত সম্মতি ম্যানেজার বন্ধ রয়েছে"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "কুকি সংক্রান্ত সম্মতি ম্যানেজার চালু রয়েছে"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "সমাধান হওয়া কুকি ব্যানারের সংখ্যা: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

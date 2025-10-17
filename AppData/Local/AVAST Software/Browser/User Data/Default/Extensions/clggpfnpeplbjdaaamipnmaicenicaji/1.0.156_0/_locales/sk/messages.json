@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "SÚHLAS S COOKIES VYRIEŠENÝ"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Automaticky spracováva bannery na súhlas so súbormi cookie a kontextové okná"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Správa súhlasu so súbormi cookie"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Túto stránku zmeníte úpravou static/options.html!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Stránka s možnosťami"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Poslať spätnú väzbu"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Správa súhlasu so súbormi cookie je vypnutá"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Správa súhlasu so súbormi cookie je zapnutá"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Vyriešené bannery súborov cookie: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

@@ -1,0 +1,44 @@
+{
+  "extName": {
+    "message": "Менеджар згоды на выкарыстанне файлаў cookie",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "Аўтаматычна апрацоўвае банеры і ўсплывальныя вокны згоды на файлы cookie",
+    "description": "The description of the extension"
+  },
+  "toggleTotal": {
+    "message": "Апрацаваныя банеры cookie: $COUNT$",
+    "description": "Status indicating cookie banners resolved with count",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "117"
+      }
+    }
+  },
+  "toggleTitleOn": {
+    "message": "Менеджар згоды на выкарыстанне файлаў cookie ўключаны",
+    "description": "Title for the toggle switch when enabled"
+  },
+  "toggleTitleOff": {
+    "message": "Менеджар згоды на выкарыстанне файлаў cookie выключаны",
+    "description": "Title for the toggle switch when disabled"
+  },
+  "sendFeedback": {
+    "message": "Адправіць водгук",
+    "description": "Text for feedback button"
+  },
+  "optionsTitle": {
+    "message": "Старонка параметраў",
+    "description": "Title for the options page"
+  },
+  "optionsEditInstructions": {
+    "message": "Унясіце змяненні ў static/options.html, каб змяніць гэту старонку!",
+    "description": "Instructions on how to modify the options page"
+  },
+  "cookieBannerResolved": {
+    "message": "ЗГОДА НА COOKIE АТРЫМАНА",
+    "description": "Status button indicating cookie banner resolved"
+  }
+}

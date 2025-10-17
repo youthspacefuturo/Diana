@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Îmbinați plăcile pentru a ajunge la placa 2048"
+   },
+   "acre": {
+      "message": "Acru"
+   },
+   "addNewNote": {
+      "message": "Adăugați o notă nouă"
+   },
+   "addTimezone": {
+      "message": "Adăugare fus orar"
+   },
+   "addToPalette": {
+      "message": "Adăugare la paletă"
+   },
+   "addWebsiteLink": {
+      "message": "Adăugați link-ul site-ului web"
+   },
+   "allItemsCleared": {
+      "message": "Toate articolele au fost șterse"
+   },
+   "alreadyAdded": {
+      "message": "Deja adăugat"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Zonă"
+   },
+   "arrowKeysInstruction": {
+      "message": "Taste săgeată: Controlați direcția șarpelui"
+   },
+   "autos": {
+      "message": "Auto"
+   },
+   "back": {
+      "message": "Înapoi"
+   },
+   "base64DataPlaceholder": {
+      "message": "Datele dvs. codificate Base64 vor apărea aici..."
+   },
+   "base64EncodedData": {
+      "message": "Date codificate Base64:"
+   },
+   "baseCurrency": {
+      "message": "Monedă de bază"
+   },
+   "baseCurrencyChanged": {
+      "message": "Moneda de bază a fost modificată la {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Joc arcade clasic de spargere a cărămizilor"
+   },
+   "breathingMode": {
+      "message": "Respirație"
+   },
+   "browser2048": {
+      "message": "Browser 2048"
+   },
+   "browserBrickBreaker": {
+      "message": "Browser Brick Breaker"
+   },
+   "browserFlappyBird": {
+      "message": "Browser Flappy Bird"
+   },
+   "browserMinesweeper": {
+      "message": "Browser Minesweeper"
+   },
+   "browserSnake": {
+      "message": "Browser Snake"
+   },
+   "browserSolitaire": {
+      "message": "Browser Solitaire"
+   },
+   "browserTetris": {
+      "message": "Browser Tetris"
+   },
+   "browserWordle": {
+      "message": "Browser Wordle"
+   },
+   "by": {
+      "message": "De"
+   },
+   "bytes": {
+      "message": "Octeți"
+   },
+   "calculator": {
+      "message": "Calculator"
+   },
+   "calculatorDescription": {
+      "message": "Un calculator simplu cu operații aritmetice de bază și funcții de memorie"
+   },
+   "calculatorRootNotFound": {
+      "message": "Eroare la găsirea elementului rădăcină pentru Calculator. Asigurați-vă că există un element cu ID-ul „root” în calculator.html."
+   },
+   "cancel": {
+      "message": "Anulați"
+   },
+   "celsius": {
+      "message": "Celsius"
+   },
+   "centimeter": {
+      "message": "Centimetru"
+   },
+   "chat": {
+      "message": "Chat"
+   },
+   "clear": {
+      "message": "Golire"
+   },
+   "clearAllItems": {
+      "message": "Ștergeți toate articolele"
+   },
+   "clearHistory": {
+      "message": "Ștergere istoric"
+   },
+   "clearUnpinnedItems": {
+      "message": "Ștergere articole nefixate"
+   },
+   "clickInstruction": {
+      "message": "Clic: Selectați și mutați cărțile"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Dați clic sau apăsați Spațiu pentru a întoarce"
+   },
+   "clickStartToPlay": {
+      "message": "Dați clic pe START pentru a reda"
+   },
+   "clickToSelectFile": {
+      "message": "Dați clic pentru a selecta un fișier"
+   },
+   "clipboardManager": {
+      "message": "Managerul de clipboard"
+   },
+   "clipboardManagerDescription": {
+      "message": "Un instrument de clipboard offline care stochează local fragmente de text copiate recent"
+   },
+   "clipboardNote": {
+      "message": "Notă:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Acest manager de clipboard necesită permisiuni de clipboard pentru a funcționa corespunzător."
+   },
+   "close": {
+      "message": "Închidere"
+   },
+   "collapse": {
+      "message": "Restrângere"
+   },
+   "colorPicker": {
+      "message": "Selector de culori"
+   },
+   "colorPickerDescription": {
+      "message": "Alegeți culorile și creați palete"
+   },
+   "colorPickerTitle": {
+      "message": "Selector de culori și creator de palete"
+   },
+   "colorSchemes": {
+      "message": "Scheme de culori"
+   },
+   "communication": {
+      "message": "Comunicare"
+   },
+   "confirmDelete": {
+      "message": "Confirmare ștergere"
+   },
+   "confirmDeleteMessage": {
+      "message": "Sigur ștergeți acest articol de clipboard?"
+   },
+   "congratulations": {
+      "message": "Felicitări!"
+   },
+   "conversionLoaded": {
+      "message": "Conversie încărcată din istoric"
+   },
+   "convert": {
+      "message": "Convertire"
+   },
+   "copied": {
+      "message": "Copiat!"
+   },
+   "copiedToClipboard": {
+      "message": "Copiat în clipboard!"
+   },
+   "copiedToClipboardValue": {
+      "message": "{0} copiat în clipboard!"
+   },
+   "copyBase64": {
+      "message": "Copiere Base64"
+   },
+   "copyDataOnly": {
+      "message": "Copiere doar date"
+   },
+   "copyHex": {
+      "message": "Copiere HEX"
+   },
+   "copyHsl": {
+      "message": "Copiere HSL"
+   },
+   "copyRgb": {
+      "message": "Copiere RGB"
+   },
+   "copyToClipboard": {
+      "message": "Copiere în clipboard"
+   },
+   "copyToClipboardAction": {
+      "message": "Copiere în clipboard"
+   },
+   "cup": {
+      "message": "Ceașcă"
+   },
+   "currenciesFound": {
+      "message": "Monede găsite"
+   },
+   "currentPalette": {
+      "message": "Paletă curentă"
+   },
+   "currentTime": {
+      "message": "Ora curentă"
+   },
+   "custom": {
+      "message": "Personalizat:"
+   },
+   "customize": {
+      "message": "Particularizare"
+   },
+   "customizeDescription": {
+      "message": "Personalizați-vă browserul — personalizați panoul lateral pentru a se potrivi stilului dvs."
+   },
+   "day": {
+      "message": "Zi"
+   },
+   "daysAgo": {
+      "message": "Cu {0}d în urmă"
+   },
+   "deals": {
+      "message": "Oferte"
+   },
+   "dealsDescription": {
+      "message": "Profitați de cele mai bune oferte de astăzi și faceți economii mari — consultați ofertele noi în fiecare zi."
+   },
+   "delete": {
+      "message": "Şterge"
+   },
+   "deleteItem": {
+      "message": "Ștergere articol"
+   },
+   "deleteNote": {
+      "message": "Ștergere notă"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Detectează peste 50 de monede și simboluri"
+   },
+   "disabled": {
+      "message": "Dezactivat"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Dublu clic: Mutați automat cartea la bază"
+   },
+   "dragInstruction": {
+      "message": "Trageți: Mutați cărțile între coloane"
+   },
+   "dstActive": {
+      "message": "Oră de vară activă"
+   },
+   "edit": {
+      "message": "Editare"
+   },
+   "enabled": {
+      "message": "Activate"
+   },
+   "energy": {
+      "message": "Energie"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/clic: Lansare minge"
+   },
+   "entertainment": {
+      "message": "Divertisment"
+   },
+   "error": {
+      "message": "Eroare"
+   },
+   "errorLoadingNews": {
+      "message": "Eroare la încărcarea știrilor"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Expirați:"
+   },
+   "extShortDesc": {
+      "message": "Extensie pentru panoul lateral al browserului"
+   },
+   "extTitle": {
+      "message": "Extinderea panoului lateral"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Fahrenheit"
+   },
+   "failedToCopy": {
+      "message": "Eroare la copierea în clipboard"
+   },
+   "failedToLoadNews": {
+      "message": "Eroare la încărcarea știrilor"
+   },
+   "failedToLoadSettings": {
+      "message": "Eroare la încărcarea setărilor"
+   },
+   "failedToReadClipboard": {
+      "message": "Eroare la citirea clipboard-ului. Vă rugăm să verificați permisiunile."
+   },
+   "failedToResetStats": {
+      "message": "Eroare la resetarea statisticilor"
+   },
+   "failedToSaveSettings": {
+      "message": "Eroare la salvarea setărilor"
+   },
+   "failedToUpdateConverter": {
+      "message": "Eroare la actualizarea stării convertorului"
+   },
+   "fast": {
+      "message": "Rapid"
+   },
+   "featured": {
+      "message": "Recomandate"
+   },
+   "features": {
+      "message": "Caracteristici"
+   },
+   "feetPerSecond": {
+      "message": "Picioare/secundă"
+   },
+   "fileName": {
+      "message": "Nume fișier:"
+   },
+   "fileSize": {
+      "message": "Dimensiunea fișierului:"
+   },
+   "fileSizeBase64": {
+      "message": "Dimensiune fișier și Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Convertiți textul și imaginile în base64 și calculați dimensiunile fișierelor"
+   },
+   "fileType": {
+      "message": "Tip de fișier:"
+   },
+   "finalScore": {
+      "message": "Scor final"
+   },
+   "finance": {
+      "message": "Finanțe"
+   },
+   "flappyBirdDescription": {
+      "message": "Navigați cu o pasăre prin spațiile înguste ale țevilor"
+   },
+   "fluidOunce": {
+      "message": "Uncie lichidă"
+   },
+   "focusTimer": {
+      "message": "Temporizator focalizare"
+   },
+   "focusTimerDescription": {
+      "message": "Cronometru Pomodoro, ghid de respirație și instrumente de cronometru pentru productivitate și atenție susținută"
+   },
+   "foot": {
+      "message": "Picior"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Transport gratuit la Amazon"
+   },
+   "from": {
+      "message": "De la"
+   },
+   "gallon": {
+      "message": "Galon (SUA)"
+   },
+   "gameControls": {
+      "message": "Comenzile jocului"
+   },
+   "gameOver": {
+      "message": "Joc terminat"
+   },
+   "gameOverExclamation": {
+      "message": "Joc terminat!"
+   },
+   "gameOverExclamationMark": {
+      "message": "JOC TERMINAT"
+   },
+   "gameOverMessage": {
+      "message": "Joc terminat"
+   },
+   "gameOverStatus": {
+      "message": "Joc terminat"
+   },
+   "gameOverWordWas": {
+      "message": "Joc terminat! Cuvântul a fost "
+   },
+   "gamePaused": {
+      "message": "Joc întrerupt"
+   },
+   "gameReset": {
+      "message": "Joc resetat"
+   },
+   "gameStats": {
+      "message": "Statistici joc"
+   },
+   "games": {
+      "message": "Jocuri"
+   },
+   "gamesDescription": {
+      "message": "Aveți nevoie de o pauză? Încercați mini-jocurile noastre pentru o evadare rapidă și relaxantă."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Gram"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Sănătate"
+   },
+   "hectare": {
+      "message": "Hectar"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Scor mare"
+   },
+   "highScoreLabel": {
+      "message": "Scor ridicat: "
+   },
+   "history": {
+      "message": "Istoric"
+   },
+   "historyCleared": {
+      "message": "Istoric șters"
+   },
+   "hold": {
+      "message": "Menținere:"
+   },
+   "home": {
+      "message": "Acasă"
+   },
+   "homeDescription": {
+      "message": "Căutați mai inteligent din panoul lateral — comparați rapid rezultatele căutării și explorați cu ușurință internetul."
+   },
+   "hour": {
+      "message": "Oră"
+   },
+   "hoursAgo": {
+      "message": "Cu {0}h în urmă"
+   },
+   "howToUse": {
+      "message": "Modalitate de utilizare"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Inch"
+   },
+   "info": {
+      "message": "Informații"
+   },
+   "inhale": {
+      "message": "Inhalați:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Articol adăugat la istoricul clipboard-ului"
+   },
+   "itemAlreadyExists": {
+      "message": "Articolul există deja în clipboard"
+   },
+   "itemDeleted": {
+      "message": "Articol șters"
+   },
+   "itemPinUpdated": {
+      "message": "Starea fixării articolului a fost actualizată"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} articole"
+   },
+   "justNow": {
+      "message": "Chiar acum"
+   },
+   "kelvin": {
+      "message": "Kelvin"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilogram"
+   },
+   "kilometer": {
+      "message": "Kilometru"
+   },
+   "kilometersPerHour": {
+      "message": "Kilometri/oră"
+   },
+   "knot": {
+      "message": "Nod"
+   },
+   "lap": {
+      "message": "Tură"
+   },
+   "lapNumber": {
+      "message": "Tura {0}"
+   },
+   "lastActivity": {
+      "message": "Ultima activitate"
+   },
+   "lastModified": {
+      "message": "Ultima modificare:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Săgeți stânga/dreapta: Mutare padelă"
+   },
+   "length": {
+      "message": "Lungime"
+   },
+   "level": {
+      "message": "Nivel"
+   },
+   "levelComplete": {
+      "message": "Finalizat!"
+   },
+   "levelCompleteStatus": {
+      "message": "Nivel finalizat!"
+   },
+   "levelReady": {
+      "message": "Gata!"
+   },
+   "lifestyle": {
+      "message": "Stil de viață"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Ușor și rapid"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Litru"
+   },
+   "lives": {
+      "message": "Vieți"
+   },
+   "loading": {
+      "message": "Se încarcă..."
+   },
+   "loadingNews": {
+      "message": "Se încarcă știrile..."
+   },
+   "locationSeparator": {
+      "message": " – "
+   },
+   "loop": {
+      "message": "Temporizator în buclă (Focalizare → Pauză)"
+   },
+   "loopTimer": {
+      "message": "Temporizator în buclă (Focalizare → Pauză)"
+   },
+   "mainMenu": {
+      "message": "Meniu principal"
+   },
+   "maxFileSize": {
+      "message": "Dimensiunea maximă a fișierului: 10 MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Metru"
+   },
+   "metersPerSecond": {
+      "message": "Metri/secundă"
+   },
+   "mile": {
+      "message": "Milă"
+   },
+   "milesPerHour": {
+      "message": "Mile/oră"
+   },
+   "milliliter": {
+      "message": "Mililitru"
+   },
+   "millimeter": {
+      "message": "Milimetru"
+   },
+   "minesweeperDescription": {
+      "message": "Joc clasic de puzzle în care evitați minele ascunse"
+   },
+   "minute": {
+      "message": "Minut"
+   },
+   "minutes": {
+      "message": "minute"
+   },
+   "minutesAgo": {
+      "message": "Cu {0}m în urmă"
+   },
+   "month": {
+      "message": "Lună"
+   },
+   "moreDeals": {
+      "message": "Mai multe oferte"
+   },
+   "moreNews": {
+      "message": "Mai multe știri"
+   },
+   "moves": {
+      "message": "Mutări"
+   },
+   "music": {
+      "message": "Muzică"
+   },
+   "myWebsites": {
+      "message": "SITE-URILE MELE WEB"
+   },
+   "never": {
+      "message": "Niciodată"
+   },
+   "newBestTime": {
+      "message": "NOU - CEL MAI BUN TIMP!"
+   },
+   "newNote": {
+      "message": "Notă nouă"
+   },
+   "news": {
+      "message": "Știri"
+   },
+   "newsDescription": {
+      "message": "Primiți cele mai recente știri și articole în tendințe din întreaga lume."
+   },
+   "nextLevel": {
+      "message": "Nivelul următor"
+   },
+   "noClipboardItems": {
+      "message": "Nu s-a găsit niciun articol de clipboard."
+   },
+   "noMoveToUndo": {
+      "message": "Nicio mutare de anulat."
+   },
+   "noNotesFound": {
+      "message": "Nu s-au găsit note care să se potrivească"
+   },
+   "noNotesYet": {
+      "message": "Încă nu există nicio notă"
+   },
+   "noTimezonesFound": {
+      "message": "Nu s-au găsit fusuri orare pentru"
+   },
+   "normal": {
+      "message": "Normal"
+   },
+   "notEnoughLetters": {
+      "message": "Număr insuficient de litere"
+   },
+   "notes": {
+      "message": "Note"
+   },
+   "notesDescription": {
+      "message": "Surprindeți-vă gândurile instantaneu! Notați ideile și creați liste cu ușurință."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "În stânga"
+   },
+   "onTheRight": {
+      "message": "În dreapta"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Uncie"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: Pauză/reluare joc"
+   },
+   "paletteName": {
+      "message": "Numele paletei"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Lipire din clipboard"
+   },
+   "pause": {
+      "message": "Pauză"
+   },
+   "paused": {
+      "message": "ÎNTRERUPT"
+   },
+   "pausedStatus": {
+      "message": "ÎNTRERUPT"
+   },
+   "pinItem": {
+      "message": "Fixare articol"
+   },
+   "pint": {
+      "message": "Pintă"
+   },
+   "playAgain": {
+      "message": "Jucați din nou"
+   },
+   "playing": {
+      "message": "Redare în curs"
+   },
+   "pound": {
+      "message": "Livră"
+   },
+   "powerUps": {
+      "message": "Amplificări"
+   },
+   "precision": {
+      "message": "Precizie"
+   },
+   "pressSpaceToResume": {
+      "message": "Apăsați Spațiu sau dați clic pe Start pentru a relua"
+   },
+   "pressure": {
+      "message": "Presiune"
+   },
+   "preview": {
+      "message": "Previzualizare"
+   },
+   "published": {
+      "message": "Publicat"
+   },
+   "quart": {
+      "message": "Sfert de galon"
+   },
+   "ready": {
+      "message": "Pregătit de redare"
+   },
+   "realtimeConversion": {
+      "message": "Conversie în timp real la trecerea mouse-ului peste"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Eliminare"
+   },
+   "removeTimezone": {
+      "message": "Eliminare"
+   },
+   "reset": {
+      "message": "Reinițializare"
+   },
+   "resetGame": {
+      "message": "Resetare joc"
+   },
+   "resetStatistics": {
+      "message": "Resetare statistică"
+   },
+   "restart": {
+      "message": "Repornire"
+   },
+   "restartInstruction": {
+      "message": "Repornire: Începeți un joc nou"
+   },
+   "resume": {
+      "message": "Reluare"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "Salvare paletă"
+   },
+   "savedPalettes": {
+      "message": "Palete salvate"
+   },
+   "score": {
+      "message": "Scor"
+   },
+   "search": {
+      "message": "Căutare"
+   },
+   "searchClipboardItems": {
+      "message": "Căutare articole clipboard..."
+   },
+   "searchForCity": {
+      "message": "Căutarea unui oraș"
+   },
+   "searchForNote": {
+      "message": "Căutare"
+   },
+   "searchTimezone": {
+      "message": "Căutare fus orar..."
+   },
+   "second": {
+      "message": "Secundă"
+   },
+   "send": {
+      "message": "Trimitere"
+   },
+   "settings": {
+      "message": "Setări"
+   },
+   "showTooltips": {
+      "message": "Afișare sugestii de conversie"
+   },
+   "sidePanelPosition": {
+      "message": "POZIȚIA PANOULUI LATERAL"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Încet"
+   },
+   "smartConverterDescription": {
+      "message": "Detectează automat valorile de monedă pe paginile web și afișează conversiile la trecerea cu mouse-ul. Funcționează pe orice site Web cu informații despre preț."
+   },
+   "smartConverterDisabled": {
+      "message": "Convertor inteligent unitate dezactivat"
+   },
+   "smartConverterEnabled": {
+      "message": "Convertor inteligent unitate activat"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Convertor inteligent unitate"
+   },
+   "snakeDescription": {
+      "message": "Joc clasic cu șarpe cu caracteristici moderne"
+   },
+   "social": {
+      "message": "Social"
+   },
+   "solitaireDescription": {
+      "message": "Joc de cărți Classic Klondike"
+   },
+   "soundCues": {
+      "message": "Sugestii de sunet"
+   },
+   "soundNotifications": {
+      "message": "Notificări sunet"
+   },
+   "spaceInstruction": {
+      "message": "Spațiu: Pauză/reluare joc"
+   },
+   "speed": {
+      "message": "Viteză"
+   },
+   "speedCategory": {
+      "message": "Viteză"
+   },
+   "sponsored": {
+      "message": "Sponsorizat"
+   },
+   "sports": {
+      "message": "Sport"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Centimetru pătrat"
+   },
+   "squareFoot": {
+      "message": "Picior pătrat"
+   },
+   "squareInch": {
+      "message": "Inch pătrat"
+   },
+   "squareKilometer": {
+      "message": "Kilometru pătrat"
+   },
+   "squareMeter": {
+      "message": "Metru pătrat"
+   },
+   "standardTime": {
+      "message": "Ora standard"
+   },
+   "start": {
+      "message": "Pornire"
+   },
+   "statistics": {
+      "message": "Statistici"
+   },
+   "statisticsReset": {
+      "message": "Statistici resetate"
+   },
+   "step1": {
+      "message": "1. Activați convertorul inteligent al unității utilizând comutatorul de mai sus"
+   },
+   "step2": {
+      "message": "2. Accesați orice site Web cu valori de monedă (de ex., site-uri de cumpărături, articole de știri)"
+   },
+   "step3": {
+      "message": "3. Treceți cu mouse-ul peste valorile de monedă detectate pentru a vedea conversiile în moneda dvs. de bază"
+   },
+   "step4": {
+      "message": "4. Valorile de monedă vor fi evidențiate cu o margine întreruptă atunci când sunt detectate"
+   },
+   "stone": {
+      "message": "Stone"
+   },
+   "stopwatchMode": {
+      "message": "Cronometru"
+   },
+   "supportsFormats": {
+      "message": "Acceptă mai multe formate de numere"
+   },
+   "swap": {
+      "message": "Comutare"
+   },
+   "switchUnits": {
+      "message": "Comutare unități"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "Temperatură"
+   },
+   "testConversionTriggered": {
+      "message": "Conversia testului a fost declanșată - verificați orice pagină web cu valori de monedă!"
+   },
+   "testConverter": {
+      "message": "Convertor test"
+   },
+   "tetrisDescription": {
+      "message": "Joc de puzzle clasic de stivuire a blocurilor"
+   },
+   "time": {
+      "message": "Oră"
+   },
+   "timeDuration": {
+      "message": "Oră"
+   },
+   "timerRootNotFound": {
+      "message": "Eroare la găsirea elementului rădăcină pentru Temporizator. Asigurați-vă că există un element cu ID-ul „root” în timer.html."
+   },
+   "to": {
+      "message": "Până la"
+   },
+   "toggleMode": {
+      "message": "Comutare mod întunecat/luminos"
+   },
+   "ton": {
+      "message": "Tonă"
+   },
+   "tooltipsDisabled": {
+      "message": "Sugestii dezactivate"
+   },
+   "tooltipsEnabled": {
+      "message": "Sugestii activate"
+   },
+   "topNews": {
+      "message": "Știri principale"
+   },
+   "totalConversions": {
+      "message": "Total conversii"
+   },
+   "travel": {
+      "message": "Călătorie"
+   },
+   "typeMessage": {
+      "message": "Tastați un mesaj..."
+   },
+   "undo": {
+      "message": "Anulare modificări"
+   },
+   "undoDisabled": {
+      "message": "Anularea este dezactivată."
+   },
+   "undoInstruction": {
+      "message": "Anulare: Anulați ultima mutare"
+   },
+   "unitConverter": {
+      "message": "Convertor unitate"
+   },
+   "unitConverterDescription": {
+      "message": "Un convertor de unități universale optimizat pentru o dispunere verticală compactă și utilizare offline"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Eroare la găsirea elementului rădăcină pentru convertorul de unități. Asigurați-vă că există un element cu ID-ul „root” în unit-converter.html."
+   },
+   "unknown": {
+      "message": "Necunoscut"
+   },
+   "unpinItem": {
+      "message": "Anulare fixare articol"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Articole nefixate șterse"
+   },
+   "useAsPalette": {
+      "message": "Utilizare ca paletă"
+   },
+   "useClipboardPaste": {
+      "message": "Utilizați \"Lipire din clipboard\" pentru a adăuga elemente în istoric."
+   },
+   "utcOffset": {
+      "message": "Decalaj UTC"
+   },
+   "utilities": {
+      "message": "Utilitare"
+   },
+   "utilitiesDescription": {
+      "message": "Obțineți acces rapid la instrumente practice care vă simplifică sarcinile și sporesc productivitatea."
+   },
+   "utility": {
+      "message": "Utilitar"
+   },
+   "video": {
+      "message": "Videoclip"
+   },
+   "volume": {
+      "message": "Volum"
+   },
+   "wallCollision": {
+      "message": "Coliziune cu peretele"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Comenzi alternative"
+   },
+   "weather": {
+      "message": "Vremea"
+   },
+   "week": {
+      "message": "Săptămână"
+   },
+   "weight": {
+      "message": "Greutate"
+   },
+   "welcomeToChat": {
+      "message": "Bun venit la chat!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Ghiciți un cuvânt din 5 litere din 6 încercări"
+   },
+   "worksOnAllSites": {
+      "message": "Funcționează pe toate site-urile Web"
+   },
+   "worldClock": {
+      "message": "Ceas global"
+   },
+   "worldClockDescription": {
+      "message": "Vizualizați orele pe diferite fusuri orare"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Yard"
+   },
+   "year": {
+      "message": "An"
+   },
+   "youWin": {
+      "message": "AȚI CÂȘTIGAT!"
+   },
+   "youWon": {
+      "message": "Ați câștigat!"
+   },
+   "youWonHeart": {
+      "message": "Ați câștigat! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

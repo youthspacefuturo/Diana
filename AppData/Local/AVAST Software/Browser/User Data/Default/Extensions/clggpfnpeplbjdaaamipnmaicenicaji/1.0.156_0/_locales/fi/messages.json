@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "EVÄSTEIDEN SUOSTUMUS RATKAISTU"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Käsittelee automaattisesti evästesuostumuspalkit ja -ponnahdusikkunat"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Evästesuostumusten hallinta"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Muokkaa static/options.html-tiedostoa, jos haluat muuttaa tätä sivua."
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Asetussivu"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Lähetä palautetta"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Evästesuostumusten hallinta on POISSA PÄÄLTÄ"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Evästesuostumusten hallinta on PÄÄLLÄ"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Ratkaistut evästesuostumuspalkit: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "ดาวน์โหลดวิดีโอเพื่อดูแบบออฟไลน์"
+   },
+   "appName": {
+      "message": "โปรแกรมดาวน์โหลดวิดีโอ"
+   },
+   "cancelDownloadText": {
+      "message": "ยกเลิกการดาวน์โหลด"
+   },
+   "cancellingText": {
+      "message": "กำลังยกเลิก..."
+   },
+   "closeText": {
+      "message": "ปิด"
+   },
+   "continue": {
+      "message": "ดำเนินการต่อ"
+   },
+   "copyright": {
+      "message": "© 2025 Gen Digital Inc. สงวนลิขสิทธิ์"
+   },
+   "download": {
+      "message": "ดาวน์โหลด"
+   },
+   "downloadAudioOnly": {
+      "message": "ดาวน์โหลดเสียงอย่างเดียว:"
+   },
+   "downloadComplete": {
+      "message": "ดาวน์โหลดเสร็จสิ้นแล้ว!"
+   },
+   "downloadFailed": {
+      "message": "การดาวน์โหลดล้มเหลว"
+   },
+   "downloadVideo": {
+      "message": "ดาวน์โหลดวิดีโอ:"
+   },
+   "eulaConfirmation": {
+      "message": "ฉันเข้าใจและยอมรับ EULA"
+   },
+   "eulaDescription": {
+      "message": "การยอมรับ \u003Cdiv>\u003Ca target='blank' href='$link$'>ข้อตกลงสิทธิการใช้งานสำหรับผู้ใช้ (EULA)\u003C/a>\u003C/div>ของเรา หมายความว่าคุณรับทราบและตกลงว่า คุณมีหน้าที่รับผิดชอบในการใช้โปรแกรมดาวน์โหลดวิดีโอโดยสอดคล้องกับกฎหมายลิขสิทธิ์ที่เกี่ยวข้องและข้อกำหนดการใช้งานของเว็บไซต์ใดๆ",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "ตรวจสอบและยอมรับข้อกำหนดก่อนดาวน์โหลดวิดีโอแรกของคุณ"
+   },
+   "extnInfoDescription": {
+      "message": "ดาวน์โหลดวิดีโอโปรดของคุณได้อย่างง่ายดายในรูปแบบ HD และรูปแบบเสียงคุณภาพสูง"
+   },
+   "learnMore": {
+      "message": "เรียนรู้เพิ่มเติม"
+   },
+   "moreInformation": {
+      "message": "ข้อมูลเพิ่มเติม"
+   },
+   "noVideosFound": {
+      "message": "ไม่มีวิดีโอพร้อมให้ดาวน์โหลด"
+   },
+   "noVideosFoundDesc": {
+      "message": "อาจเป็นเพราะไม่มีวิดีโออยู่บนหน้าหรือมีความละเอียดหรือรูปแบบวิดีโอที่ไม่รองรับ"
+   },
+   "queued": {
+      "message": "อยู่ในคิว"
+   },
+   "showInFinder": {
+      "message": "แสดงใน Finder"
+   },
+   "showInFolder": {
+      "message": "แสดงในโฟลเดอร์"
+   },
+   "tryAgain": {
+      "message": "ลองอีกครั้ง"
+   },
+   "ver": {
+      "message": "เวอร์ชัน"
+   }
+}

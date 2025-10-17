@@ -1,0 +1,19 @@
+{
+	"visited_tld" : 
+	[
+		{
+			"lastUse" : 1760717919,
+			"tld" : "com",
+			"wlDownload" : 1760717919,
+			"wlETag" : "\"68f24554-fce65\"",
+			"wlStatus" : 0
+		},
+		{
+			"lastUse" : 1760717919,
+			"tld" : "net",
+			"wlDownload" : 1760717919,
+			"wlETag" : "\"68f24554-15f4c\"",
+			"wlStatus" : 0
+		}
+	]
+}

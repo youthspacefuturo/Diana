@@ -1,0 +1,13 @@
+{
+    "1.0": [
+        "pt-br\\_ms_office_sdx_start_common\\strings.resjson",
+        "pt-br\\_ms_office_sdx_start_copilothome\\strings.resjson",
+        "pt-br\\_ms_office_sdx_start_word_ui\\strings.resjson",
+        "pt-br\\_ms_office_sdx_summarybackstage\\strings.resjson",
+        "pt-br\\_office_iss_canvas_contextual\\CommonStrings.resjson",
+        "pt-br\\_office_iss_canvas_contextual\\CritiqueExplanationStrings.resjson",
+        "pt-br\\_office_iss_canvas_contextual\\CritiqueStrings.resjson",
+        "pt-br\\_office_iss_canvas_contextual\\InlineSuggestionsStrings.resjson",
+        "pt-br\\_office_iss_canvas_contextual\\TextFormattingStrings.resjson"
+    ]
+}

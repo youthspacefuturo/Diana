@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "Pobieraj filmy do odtwarzania bez połączenia z Internetem"
+   },
+   "appName": {
+      "message": "Pobieranie filmów"
+   },
+   "cancelDownloadText": {
+      "message": "Anuluj pobieranie"
+   },
+   "cancellingText": {
+      "message": "Anulowanie..."
+   },
+   "closeText": {
+      "message": "Zamknij"
+   },
+   "continue": {
+      "message": "Kontynuuj"
+   },
+   "copyright": {
+      "message": "© 2025 Gen Digital Inc. Wszelkie prawa zastrzeżone."
+   },
+   "download": {
+      "message": "Pobierz"
+   },
+   "downloadAudioOnly": {
+      "message": "Pobierz tylko dźwięk:"
+   },
+   "downloadComplete": {
+      "message": "Ukończono pobieranie!"
+   },
+   "downloadFailed": {
+      "message": "Pobieranie nie powiodło się"
+   },
+   "downloadVideo": {
+      "message": "Pobierz film:"
+   },
+   "eulaConfirmation": {
+      "message": "Rozumiem i akceptuję warunki umowy EULA"
+   },
+   "eulaDescription": {
+      "message": "Akceptując naszą \u003Cdiv>\u003Ca target='blank' href='$link$'>Umowę licencyjną użytkownika końcowego (EULA)\u003C/a>\u003C/div>, potwierdzasz, że ponosisz odpowiedzialność za korzystanie z pobierania filmów zgodnie z obowiązującymi przepisami prawa autorskiego i warunkami korzystania danej witryny.",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "Sprawdź i zaakceptuj warunki przed pobraniem pierwszego filmu"
+   },
+   "extnInfoDescription": {
+      "message": "Pobieraj łatwo ulubione filmy w jakości HD i wysokiej jakości formacie audio."
+   },
+   "learnMore": {
+      "message": "Dowiedz się więcej"
+   },
+   "moreInformation": {
+      "message": "Więcej informacji"
+   },
+   "noVideosFound": {
+      "message": "Brak filmów dostępnych do pobrania"
+   },
+   "noVideosFoundDesc": {
+      "message": "Może to być spowodowane brakiem filmów na stronie albo nieobsługiwaną rozdzielczością lub formatem filmu."
+   },
+   "queued": {
+      "message": "Przekazane do kolejki"
+   },
+   "showInFinder": {
+      "message": "Pokaż w wyszukiwarce"
+   },
+   "showInFolder": {
+      "message": "Pokaż w folderze"
+   },
+   "tryAgain": {
+      "message": "Spróbuj ponownie"
+   },
+   "ver": {
+      "message": "wersja"
+   }
+}

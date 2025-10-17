@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "PERSETUJUAN COOKIE TERATASI"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Mengelola banner dan popup persetujuan cookie secara otomatis"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Pengelola Persetujuan Cookie"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Edit static/options.html untuk mengubah halaman ini!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Halaman opsi"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Kirim masukan"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Pengelola Persetujuan Cookie NONAKTIF"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Pengelola Persetujuan Cookie AKTIF"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Banner cookie yang diatasi: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

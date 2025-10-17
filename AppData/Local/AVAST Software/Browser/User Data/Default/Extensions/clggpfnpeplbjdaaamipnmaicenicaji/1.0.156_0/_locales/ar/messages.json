@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "تم حل موافقة ملفات تعريف الارتباط"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "يتعامل تلقائيًا مع لافتات ونوافذ الموافقة على ملفات تعريف الارتباط المنبثقة"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "مدير الموافقة على ملفات تعريف الارتباط"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "عدِّل static/options.html لتغيير هذه الصفحة!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "صفحة الخيارات"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "إرسال الملاحظات"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "مدير الموافقة على ملفات تعريف الارتباط قيد إيقاف التشغيل"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "مدير الموافقة على ملفات تعريف الارتباط قيد التشغيل"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "لافتات ملفات تعريف الارتباط التي تم حلها: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

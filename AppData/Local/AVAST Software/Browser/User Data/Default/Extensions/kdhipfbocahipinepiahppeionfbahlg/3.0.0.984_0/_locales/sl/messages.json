@@ -1,0 +1,82 @@
+{
+   "appDesc": {
+      "message": "Prenesite videoposnetke za ogled brez povezave"
+   },
+   "appName": {
+      "message": "Orodje za prenos videoposnetkov"
+   },
+   "cancelDownloadText": {
+      "message": "Prekliči prenos"
+   },
+   "cancellingText": {
+      "message": "Poteka preklic …"
+   },
+   "closeText": {
+      "message": "Zapri"
+   },
+   "continue": {
+      "message": "Nadaljuj"
+   },
+   "copyright": {
+      "message": "© 2025 Gen Digital Inc. Vse pravice pridržane."
+   },
+   "download": {
+      "message": "Prenesi"
+   },
+   "downloadAudioOnly": {
+      "message": "Prenos samo zvoka:"
+   },
+   "downloadComplete": {
+      "message": "Prenos je končan"
+   },
+   "downloadFailed": {
+      "message": "Prenos ni uspel"
+   },
+   "downloadVideo": {
+      "message": "Prenos videa:"
+   },
+   "eulaConfirmation": {
+      "message": "Razumem in sprejemam licenčno pogodbo za končnega uporabnika"
+   },
+   "eulaDescription": {
+      "message": "S sprejemom naše \u003Cdiv>\u003Ca target='blank' href='$link$'>licenčne pogodbe za končnega uporabnika\u003C/a>\u003C/div>potrjujete in se strinjate, da ste odgovorni za uporabo orodja za prenos videoposnetkov v skladu z veljavnimi zakoni o avtorskih pravicah in pogoji uporabe vsakega spletnega mesta.",
+      "placeholders": {
+         "link": {
+            "content": "$1"
+         }
+      }
+   },
+   "eulaHeading": {
+      "message": "Pred prenosom prvega videoposnetka preglejte in sprejmite pogoje"
+   },
+   "extnInfoDescription": {
+      "message": "Preprosto prenesite priljubljene videoposnetke v visoki ločljivosti in obliki zvočnega zapisa visoke kakovosti."
+   },
+   "learnMore": {
+      "message": "Več o tem"
+   },
+   "moreInformation": {
+      "message": "Več informacij"
+   },
+   "noVideosFound": {
+      "message": "Ni videoposnetkov za prenos"
+   },
+   "noVideosFoundDesc": {
+      "message": "To je morda zato, ker na strani ni videoposnetkov oziroma ločljivost ali oblika zapisa videoposnetka ni podprta."
+   },
+   "queued": {
+      "message": "V čakalni vrsti"
+   },
+   "showInFinder": {
+      "message": "Pokaži v iskalniku"
+   },
+   "showInFolder": {
+      "message": "Pokaži v mapi"
+   },
+   "tryAgain": {
+      "message": "Poskusi znova"
+   },
+   "ver": {
+      "message": "različica"
+   }
+}

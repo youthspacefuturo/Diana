@@ -1,0 +1,44 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "/icons/128x.png",
+         "16": "/icons/16x.png",
+         "32": "/icons/32x.png",
+         "48": "/icons/48x.png",
+         "64": "/icons/48x.png"
+      },
+      "default_popup": "popup.html",
+      "default_title": "__MSG_extDescription__",
+      "default_width": 283
+   },
+   "background": {
+      "service_worker": "serviceWorker.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "js": [ "contentScript.js" ],
+      "match_about_blank": false,
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_idle"
+   } ],
+   "default_locale": "en",
+   "description": "__MSG_extDescription__",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "/icons/128x.png",
+      "16": "/icons/16x.png",
+      "32": "/icons/32x.png",
+      "48": "/icons/48x.png",
+      "64": "/icons/64x.png"
+   },
+   "incognito": "split",
+   "key": "MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAt3z5Onnz6B1lpnRRS8XI61dXGCh2YfFcYhNqyzo2cqWTIKbqtq6NIKFbLzo5U8t88xOjhV9zHa0PB1CbwMQdNc9DzvGiUOpYkqw+vnbrAULt3zDFsPB+05/5FsByP/7WiJGttUaS8POisgpqnzAqDwt9eprCHFZQIwRObYuAEZ6vy+gBziTAZbiJ0/CjbWG+xraHNFPwTB+9e6Ezp60ZbGwbsSm0EDNHVUh/eSNFu+erq8FVkCxtfpimjvD04PzrYOdQhOHxZv1iz9HC6THYwK2DiBORjrB8oI2SYXWqXkLzjAKYyEEoLv+hLNIBGzADXEBeywoN4lEYOkHE96SLb9CN9MJttsSxDqDYilUtAIgQiX7hwv9j7VU3eqFHJ3lODadc0zxyrBYtdW4ps796lIZ1X6KvOIWnx9z12M9eHEQBJbxhSQYpkC15BsbqOkq6wNa1Km22cAM8Hn23SzOEzIuGWPEbOLU3yeDcmFwl/bK7rI+jfjrvu3FKwXWU3nNwVBbq5mIfEH6G797sUoCy/9c1jCJ05YJgx44ZJd+q5Y1THyEkg4uHLcOToT/8vYNFElqcIrmH++F0cysfpsMNeH2EMEmMj8T/RWh5eLA8Ed1Vfw5VuvHgqKRIASrBd/sTXoaxyHvP11uoyQDlPRK1ptfQSo2o6zXpnSje8P0WwzcCAwEAAQ==",
+   "manifest_version": 3,
+   "name": "__MSG_extName__",
+   "permissions": [ "storage", "unlimitedStorage", "scripting" ],
+   "version": "1.0.156",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "contentScript.js" ]
+   } ]
+}

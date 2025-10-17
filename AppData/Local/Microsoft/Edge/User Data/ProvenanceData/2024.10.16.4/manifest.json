@@ -1,0 +1,5 @@
+﻿{
+    "description":  "Image classification model component",
+    "name":  "ImageClassificationModel",
+    "version":  "2024.10.16.4"
+}

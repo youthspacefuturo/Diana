@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "कुकी सहमति हल हो गई"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "कुकी सहमति बैनर और पॉपअप को अपने आप संभालता है"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "कुकी सहमति प्रबंधक"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "इस पेज को बदलने के लिए static/options.html एडिट करें!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "विकल्प पेज"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "फ़ीडबैक भेजें"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "कुकी सहमति प्रबंधक बंद है"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "कुकी सहमति प्रबंधक चालू है"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "हल किए गए कुकी बैनर: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

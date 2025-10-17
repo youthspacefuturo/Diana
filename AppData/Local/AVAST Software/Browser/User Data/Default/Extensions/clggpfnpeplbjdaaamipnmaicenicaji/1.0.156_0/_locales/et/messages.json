@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "KÜPSISTE NÕUSOLEK LAHENDATUD"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Haldab automaatselt küpsiste nõusoleku bännereid ja hüpikaknaid"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Küpsiste nõusoleku haldur"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Selle lehe muutmiseks redigeeri static/options.html"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Valikute leht"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Saada tagasiside"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Küpsiste nõusoleku haldur on VÄLJAS"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Küpsiste nõusoleku haldur on SEES"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Lahendatud küpsiste bännerid: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

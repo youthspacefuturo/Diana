@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "Apvieno flīzes, lai sasniegtu 2048 flīzes"
+   },
+   "acre": {
+      "message": "Akrs"
+   },
+   "addNewNote": {
+      "message": "Pievienot jaunu piezīmi"
+   },
+   "addTimezone": {
+      "message": "Pievienot laika joslu"
+   },
+   "addToPalette": {
+      "message": "Pievienot paletei"
+   },
+   "addWebsiteLink": {
+      "message": "Pievienojiet vietnes saiti"
+   },
+   "allItemsCleared": {
+      "message": "Visi vienumi notīrīti"
+   },
+   "alreadyAdded": {
+      "message": "Jau pievienots"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "Apgabals"
+   },
+   "arrowKeysInstruction": {
+      "message": "Taustiņi ar bultiņām: Kontrolēt čūskas virzienu"
+   },
+   "autos": {
+      "message": "Automobiļi"
+   },
+   "back": {
+      "message": "Atpakaļ"
+   },
+   "base64DataPlaceholder": {
+      "message": "Šeit parādīsies Base64 kodēti dati..."
+   },
+   "base64EncodedData": {
+      "message": "Base64 kodēti dati:"
+   },
+   "baseCurrency": {
+      "message": "Pamatvalūta"
+   },
+   "baseCurrencyChanged": {
+      "message": "Pamatvalūta mainīta uz {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Klasiska ķieģeļu lauzšanas arkādes spēle"
+   },
+   "breathingMode": {
+      "message": "Pulsācija"
+   },
+   "browser2048": {
+      "message": "Pārlūks 2048"
+   },
+   "browserBrickBreaker": {
+      "message": "Pārlūks Brick Breaker"
+   },
+   "browserFlappyBird": {
+      "message": "Pārlūks Flappy Bird"
+   },
+   "browserMinesweeper": {
+      "message": "Pārlūks Minesweeper"
+   },
+   "browserSnake": {
+      "message": "Pārlūks Snake"
+   },
+   "browserSolitaire": {
+      "message": "Pārlūks Solitaire"
+   },
+   "browserTetris": {
+      "message": "Pārlūks Tetris"
+   },
+   "browserWordle": {
+      "message": "Pārlūks Wordle"
+   },
+   "by": {
+      "message": "Autors:"
+   },
+   "bytes": {
+      "message": "Baiti"
+   },
+   "calculator": {
+      "message": "Kalkulators"
+   },
+   "calculatorDescription": {
+      "message": "Vienkāršs kalkulators ar pamata aritmētiskajām darbībām un atmiņas funkcijām"
+   },
+   "calculatorRootNotFound": {
+      "message": "Neizdevās atrast kalkulatora saknes elementu. Pārliecinieties, vai kalkulators.html failā pastāv elements ar ID 'root'."
+   },
+   "cancel": {
+      "message": "Atcelt"
+   },
+   "celsius": {
+      "message": "Celsija"
+   },
+   "centimeter": {
+      "message": "Centimeters"
+   },
+   "chat": {
+      "message": "Tērzēšana"
+   },
+   "clear": {
+      "message": "Notīrīt"
+   },
+   "clearAllItems": {
+      "message": "Notīrīt visus vienumus"
+   },
+   "clearHistory": {
+      "message": "Dzēst vēsturi"
+   },
+   "clearUnpinnedItems": {
+      "message": "Notīrīt nepiespraustos vienumus"
+   },
+   "clickInstruction": {
+      "message": "Klikšķis: Atlasīt un pārvietot kārtis"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "Noklikšķiniet vai nospiediet atstarpes taustiņu, lai pārslēgtu"
+   },
+   "clickStartToPlay": {
+      "message": "Noklikšķiniet uz SĀKT, lai spēlētu"
+   },
+   "clickToSelectFile": {
+      "message": "Noklikšķiniet, lai atlasītu a failu"
+   },
+   "clipboardManager": {
+      "message": "Starpliktuves pārvaldnieks"
+   },
+   "clipboardManagerDescription": {
+      "message": "Bezsaistes starpliktuves rīks, kas lokāli saglabā nesen kopētus teksta fragmentus"
+   },
+   "clipboardNote": {
+      "message": "Piezīme:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "Šim starpliktuves pārvaldniekam ir nepieciešamas starpliktuves atļaujas, lai pareizi darbotos."
+   },
+   "close": {
+      "message": "Aizvērt"
+   },
+   "collapse": {
+      "message": "Sakļaut"
+   },
+   "colorPicker": {
+      "message": "Krāsu izvēles rīks"
+   },
+   "colorPickerDescription": {
+      "message": "Izvēlēties krāsas un izveidojiet paletes"
+   },
+   "colorPickerTitle": {
+      "message": "Krāsu atlasītājs un palešu veidotājs"
+   },
+   "colorSchemes": {
+      "message": "Krāsu shēmas"
+   },
+   "communication": {
+      "message": "Saziņa"
+   },
+   "confirmDelete": {
+      "message": "Apstiprināt dzēšanu"
+   },
+   "confirmDeleteMessage": {
+      "message": "Vai tiešām vēlaties dzēst šo starpliktuves vienumu?"
+   },
+   "congratulations": {
+      "message": "Apsveicam!"
+   },
+   "conversionLoaded": {
+      "message": "Konversija ielādēta no vēstures"
+   },
+   "convert": {
+      "message": "Konvertēt"
+   },
+   "copied": {
+      "message": "Nokopēts!"
+   },
+   "copiedToClipboard": {
+      "message": "Kopēts starpliktuvē!"
+   },
+   "copiedToClipboardValue": {
+      "message": "Kopēts {0} starpliktuvē!"
+   },
+   "copyBase64": {
+      "message": "Kopēt Base64"
+   },
+   "copyDataOnly": {
+      "message": "Kopēt tikai datus"
+   },
+   "copyHex": {
+      "message": "Kopēt HEX"
+   },
+   "copyHsl": {
+      "message": "Kopēt HSL"
+   },
+   "copyRgb": {
+      "message": "Kopēt RGB"
+   },
+   "copyToClipboard": {
+      "message": "Kopēt uz starpliktuvi"
+   },
+   "copyToClipboardAction": {
+      "message": "Kopēt uz starpliktuvi"
+   },
+   "cup": {
+      "message": "Krūze"
+   },
+   "currenciesFound": {
+      "message": "Atrastās valūtas"
+   },
+   "currentPalette": {
+      "message": "Pašreizējā palete"
+   },
+   "currentTime": {
+      "message": "Pašreizējais laiks"
+   },
+   "custom": {
+      "message": "Pielāgot:"
+   },
+   "customize": {
+      "message": "Pielāgot"
+   },
+   "customizeDescription": {
+      "message": "Pielāgojiet savu pārlūkprogrammu - pielāgojiet sānu paneli savam stilam."
+   },
+   "day": {
+      "message": "Diena"
+   },
+   "daysAgo": {
+      "message": "pirms {0}d"
+   },
+   "deals": {
+      "message": "Darījumi"
+   },
+   "dealsDescription": {
+      "message": "Izmantojiet šodienas labākos piedāvājumus un ietaupiet daudz — katru dienu skatiet jaunus piedāvājumus."
+   },
+   "delete": {
+      "message": "Dzēst"
+   },
+   "deleteItem": {
+      "message": "Dzēst vienumu"
+   },
+   "deleteNote": {
+      "message": "Dzēst piezīmi"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "Atklāj vairāk nekā 50 valūtas un simbolus"
+   },
+   "disabled": {
+      "message": "Atspējots"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "Dubultklikšķis: Automātiski pārvietot kārti uz pamatni"
+   },
+   "dragInstruction": {
+      "message": "Vilkt: Pārvietot kārtis starp kolonnām"
+   },
+   "dstActive": {
+      "message": "DST aktīvs"
+   },
+   "edit": {
+      "message": "Rediģēt"
+   },
+   "enabled": {
+      "message": "Ieslēgts"
+   },
+   "energy": {
+      "message": "Enerģija"
+   },
+   "enterClickInstruction": {
+      "message": "Ievadīt/Klikšķis: Palaist bumbu"
+   },
+   "entertainment": {
+      "message": "Izklaide"
+   },
+   "error": {
+      "message": "Kļūda"
+   },
+   "errorLoadingNews": {
+      "message": "Kļūda, ielādējot ziņas"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "Izelpošana:"
+   },
+   "extShortDesc": {
+      "message": "Pārlūkprogrammas sānu paneļa paplašinājums"
+   },
+   "extTitle": {
+      "message": "Sāna paneļa paplašinājums"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "Fārenheita"
+   },
+   "failedToCopy": {
+      "message": "Neizdevās nokopēt starpliktuvē"
+   },
+   "failedToLoadNews": {
+      "message": "Neizdevās ielādēt ziņas"
+   },
+   "failedToLoadSettings": {
+      "message": "Neizdevās ielādēt iestatījumus"
+   },
+   "failedToReadClipboard": {
+      "message": "Neizdevās nolasīt starpliktuvi. Lūdzu, pārbaudiet atļaujas."
+   },
+   "failedToResetStats": {
+      "message": "Neizdevās atiestatīt statistiku"
+   },
+   "failedToSaveSettings": {
+      "message": "Neizdevās saglabāt iestatījumus"
+   },
+   "failedToUpdateConverter": {
+      "message": "Neizdevās atjaunināt pārveidotāja stāvokli"
+   },
+   "fast": {
+      "message": "Ātri"
+   },
+   "featured": {
+      "message": "Ieteicamie"
+   },
+   "features": {
+      "message": "Funkcijas"
+   },
+   "feetPerSecond": {
+      "message": "Pēdas/sekundē"
+   },
+   "fileName": {
+      "message": "Faila nosaukums:"
+   },
+   "fileSize": {
+      "message": "Faila lielums:"
+   },
+   "fileSizeBase64": {
+      "message": "Faila lielums un Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "Konvertēt tekstu un attēlus uz Base64 un aprēķināt failu lielumus"
+   },
+   "fileType": {
+      "message": "Faila tips:"
+   },
+   "finalScore": {
+      "message": "Gala rezultāts"
+   },
+   "finance": {
+      "message": "Finanses"
+   },
+   "flappyBirdDescription": {
+      "message": "Pārvieto putnu caur šaurām cauruļu spraugām"
+   },
+   "fluidOunce": {
+      "message": "Šķidruma unce"
+   },
+   "focusTimer": {
+      "message": "Fokusa taimeris"
+   },
+   "focusTimerDescription": {
+      "message": "Pomodoro taimeris, elpošanas ceļvedis un hronometra rīki produktivitātei un apzinātībai"
+   },
+   "foot": {
+      "message": "Pēda"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Bezmaksas piegāde Amazon"
+   },
+   "from": {
+      "message": "No"
+   },
+   "gallon": {
+      "message": "Galons (ASV)"
+   },
+   "gameControls": {
+      "message": "Spēļu vadīklas"
+   },
+   "gameOver": {
+      "message": "Spēle beigusies"
+   },
+   "gameOverExclamation": {
+      "message": "Spēle ir beigusies!"
+   },
+   "gameOverExclamationMark": {
+      "message": "SPĒLE BEIGUSIES"
+   },
+   "gameOverMessage": {
+      "message": "Spēle beigusies"
+   },
+   "gameOverStatus": {
+      "message": "Spēle beigusies"
+   },
+   "gameOverWordWas": {
+      "message": "Spēle ir beigusies! Vārds bija "
+   },
+   "gamePaused": {
+      "message": "Spēle apturēta"
+   },
+   "gameReset": {
+      "message": "Spēles atiestatīšana"
+   },
+   "gameStats": {
+      "message": "Spēles statistika"
+   },
+   "games": {
+      "message": "Spēles"
+   },
+   "gamesDescription": {
+      "message": "Nepieciešama atpūta? Izmēģiniet mūsu mini spēles ātrai un relaksējošai atpūtai."
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "Grams"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "Veselība"
+   },
+   "hectare": {
+      "message": "Hektārs"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "Labākie rezultāti"
+   },
+   "highScoreLabel": {
+      "message": "Labākie rezultāti: "
+   },
+   "history": {
+      "message": "Vēsture"
+   },
+   "historyCleared": {
+      "message": "Vēsture ir izdzēsta"
+   },
+   "hold": {
+      "message": "Aizture:"
+   },
+   "home": {
+      "message": "Sākums"
+   },
+   "homeDescription": {
+      "message": "Meklējiet viedāk, izmantojot sānu paneli — ātri salīdziniet meklēšanas rezultātus un ērti izpētiet tīmekli."
+   },
+   "hour": {
+      "message": "Stunda"
+   },
+   "hoursAgo": {
+      "message": "pirms {0}h"
+   },
+   "howToUse": {
+      "message": "Kā lietot"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "Collas"
+   },
+   "info": {
+      "message": "Informācija"
+   },
+   "inhale": {
+      "message": "Ieelpa:"
+   },
+   "itemAddedToClipboard": {
+      "message": "Vienums pievienots starpliktuves vēsturei"
+   },
+   "itemAlreadyExists": {
+      "message": "Vienums jau pastāv starpliktuvē"
+   },
+   "itemDeleted": {
+      "message": "Vienums izdzēsts"
+   },
+   "itemPinUpdated": {
+      "message": "Vienuma piespraušanas statuss atjaunināts"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} vienumi"
+   },
+   "justNow": {
+      "message": "Tūlīt"
+   },
+   "kelvin": {
+      "message": "Kelvins"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "Kilograms"
+   },
+   "kilometer": {
+      "message": "Kilometrs"
+   },
+   "kilometersPerHour": {
+      "message": "Kilometri/stundā"
+   },
+   "knot": {
+      "message": "Mezgls"
+   },
+   "lap": {
+      "message": "Aplis"
+   },
+   "lapNumber": {
+      "message": "Aplis {0}"
+   },
+   "lastActivity": {
+      "message": "Pēdējā aktivitāte"
+   },
+   "lastModified": {
+      "message": "Pēdējoreiz modificēts:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "Kreisās/labās puses bultiņas: Pārvietot lāpstiņu"
+   },
+   "length": {
+      "message": "Platums"
+   },
+   "level": {
+      "message": "Līmenis"
+   },
+   "levelComplete": {
+      "message": "Pabeigts!"
+   },
+   "levelCompleteStatus": {
+      "message": "Līmenis pabeigts!"
+   },
+   "levelReady": {
+      "message": "Gatavs!"
+   },
+   "lifestyle": {
+      "message": "Dzīvesstils"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "Viegla un ātra"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "Litrs"
+   },
+   "lives": {
+      "message": "Dzīvības"
+   },
+   "loading": {
+      "message": "Notiek ielāde..."
+   },
+   "loadingNews": {
+      "message": "Notiek ziņu ielāde..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "Cilpas taimeris (Fokuss → Pārtraukums)."
+   },
+   "loopTimer": {
+      "message": "Cilpas taimeris (Fokuss → Pārtraukums)."
+   },
+   "mainMenu": {
+      "message": "Galvenā izvēlne"
+   },
+   "maxFileSize": {
+      "message": "Maksimālais faila lielums: 10MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "Skaitītājs"
+   },
+   "metersPerSecond": {
+      "message": "Metri/sekundē"
+   },
+   "mile": {
+      "message": "Jūdze"
+   },
+   "milesPerHour": {
+      "message": "Jūdzes/stundā"
+   },
+   "milliliter": {
+      "message": "Millimetrs"
+   },
+   "millimeter": {
+      "message": "Milimetrs"
+   },
+   "minesweeperDescription": {
+      "message": "Klasiska mīklu spēle, kurā jāizvairās no slēptām mīnām"
+   },
+   "minute": {
+      "message": "Minūte"
+   },
+   "minutes": {
+      "message": "minūtes"
+   },
+   "minutesAgo": {
+      "message": "pirms {0}min"
+   },
+   "month": {
+      "message": "Mēnesis"
+   },
+   "moreDeals": {
+      "message": "Vairāk piedāvājumu"
+   },
+   "moreNews": {
+      "message": "Vairāk jaunumu"
+   },
+   "moves": {
+      "message": "Kustības"
+   },
+   "music": {
+      "message": "Mūzika"
+   },
+   "myWebsites": {
+      "message": "MANAS TĪMEKĻA VIETNES"
+   },
+   "never": {
+      "message": "Nekad"
+   },
+   "newBestTime": {
+      "message": "JAUNS LABĀKAIS LAIKS!"
+   },
+   "newNote": {
+      "message": "Jauna piezīme"
+   },
+   "news": {
+      "message": "Ziņas"
+   },
+   "newsDescription": {
+      "message": "Saņemiet jaunākās ziņas un aktuālos stāstus no visas pasaules."
+   },
+   "nextLevel": {
+      "message": "Nākamais līmenis"
+   },
+   "noClipboardItems": {
+      "message": "Nav atrasts neviens starpliktuves elements."
+   },
+   "noMoveToUndo": {
+      "message": "Nav gājiena, ko atsaukt."
+   },
+   "noNotesFound": {
+      "message": "Nav atrastas atbilstošas piezīmes"
+   },
+   "noNotesYet": {
+      "message": "Vēl nav piezīmju"
+   },
+   "noTimezonesFound": {
+      "message": "Nav atrastas laika joslas"
+   },
+   "normal": {
+      "message": "Parasta"
+   },
+   "notEnoughLetters": {
+      "message": "Nav pietiekami daudz burtu"
+   },
+   "notes": {
+      "message": "Piezīmes"
+   },
+   "notesDescription": {
+      "message": "Uztveriet savas domas acumirklī! Pierakstiet idejas un viegli izveidojiet sarakstus."
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "Kreisajā pusē"
+   },
+   "onTheRight": {
+      "message": "Labajā pusē"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "Unce"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: Pārtraukt/atsākt spēli"
+   },
+   "paletteName": {
+      "message": "Paletes nosaukums"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 Ielīmēt no starpliktuves"
+   },
+   "pause": {
+      "message": "Apturēt"
+   },
+   "paused": {
+      "message": "PAUZĒTS"
+   },
+   "pausedStatus": {
+      "message": "PAUZĒTS"
+   },
+   "pinItem": {
+      "message": "Piespraust vienumu"
+   },
+   "pint": {
+      "message": "Pinta"
+   },
+   "playAgain": {
+      "message": "Spēlē no jauna"
+   },
+   "playing": {
+      "message": "Tiek spēlēts"
+   },
+   "pound": {
+      "message": "Mārciņa"
+   },
+   "powerUps": {
+      "message": "Pastiprinājumi"
+   },
+   "precision": {
+      "message": "Precizitāte"
+   },
+   "pressSpaceToResume": {
+      "message": "Nospiediet atstarpes taustiņu vai noklikšķiniet uz Sākt, lai atsāktu"
+   },
+   "pressure": {
+      "message": "Spiediens"
+   },
+   "preview": {
+      "message": "Priekšskatījums"
+   },
+   "published": {
+      "message": "Publicēts"
+   },
+   "quart": {
+      "message": "Kvarts"
+   },
+   "ready": {
+      "message": "Gatavs spēlei"
+   },
+   "realtimeConversion": {
+      "message": "Reāllaika konvertēšana, virzot kursoru"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "Noņemt"
+   },
+   "removeTimezone": {
+      "message": "Noņemt"
+   },
+   "reset": {
+      "message": "Atiestatīt"
+   },
+   "resetGame": {
+      "message": "Atiestatīt spēli"
+   },
+   "resetStatistics": {
+      "message": "Atiestatīt statistiku"
+   },
+   "restart": {
+      "message": "Restartēt"
+   },
+   "restartInstruction": {
+      "message": "Restartēt: Sākt jaunu spēli"
+   },
+   "resume": {
+      "message": "Atsākt"
+   },
+   "saturation": {
+      "message": "GR"
+   },
+   "savePalette": {
+      "message": "Saglabāt paleti"
+   },
+   "savedPalettes": {
+      "message": "Saglabātās paletes"
+   },
+   "score": {
+      "message": "Rezultāts"
+   },
+   "search": {
+      "message": "Meklēt"
+   },
+   "searchClipboardItems": {
+      "message": "Meklēt starpliktuves vienumus..."
+   },
+   "searchForCity": {
+      "message": "Meklējiet pilsētu"
+   },
+   "searchForNote": {
+      "message": "Meklēt"
+   },
+   "searchTimezone": {
+      "message": "Meklēt laika joslu..."
+   },
+   "second": {
+      "message": "Sekunde"
+   },
+   "send": {
+      "message": "Nosūtīt"
+   },
+   "settings": {
+      "message": "Iestatījumi"
+   },
+   "showTooltips": {
+      "message": "Rādīt konvertēšanas rīka padomus"
+   },
+   "sidePanelPosition": {
+      "message": "SĀNU PANEĻA NOVIETOJUMS"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "Lēni"
+   },
+   "smartConverterDescription": {
+      "message": "Automātiski nosaka valūtas vērtības tīmekļa lapās un rāda konversijas, virzot kursoru virs tām. Darbojas jebkurā tīmekļa vietnē ar cenu informāciju."
+   },
+   "smartConverterDisabled": {
+      "message": "Viedais vienību pārveidotājs atspējots"
+   },
+   "smartConverterEnabled": {
+      "message": "Viedais vienību pārveidotājs iespējots"
+   },
+   "smartUnitConverter": {
+      "message": "💱 Viedais vienību pārveidotājs"
+   },
+   "snakeDescription": {
+      "message": "Klasiska čūsku spēle ar modernām funkcijām"
+   },
+   "social": {
+      "message": "Sociālās platformas"
+   },
+   "solitaireDescription": {
+      "message": "Klasiska Klondikas kāršu spēle"
+   },
+   "soundCues": {
+      "message": "Skaņas norādes."
+   },
+   "soundNotifications": {
+      "message": "Skaņas paziņojumi."
+   },
+   "spaceInstruction": {
+      "message": "Atstarpe: Pārtraukt/atsākt spēli"
+   },
+   "speed": {
+      "message": "Ātrums"
+   },
+   "speedCategory": {
+      "message": "Ātrums"
+   },
+   "sponsored": {
+      "message": "Sponsorēts"
+   },
+   "sports": {
+      "message": "Sports"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "Kvadrātcentimetrs"
+   },
+   "squareFoot": {
+      "message": "Kvadrātpēda"
+   },
+   "squareInch": {
+      "message": "Kvadrātcolla"
+   },
+   "squareKilometer": {
+      "message": "Kvadrātkilometrs"
+   },
+   "squareMeter": {
+      "message": "Kvadrātmetrs"
+   },
+   "standardTime": {
+      "message": "Standarta laiks"
+   },
+   "start": {
+      "message": "Palaist"
+   },
+   "statistics": {
+      "message": "Statistika"
+   },
+   "statisticsReset": {
+      "message": "Statistika atiestatīta"
+   },
+   "step1": {
+      "message": "1. Iespējojiet viedo vienību konvertētāju, izmantojot iepriekš minēto pārslēgšanas pogu."
+   },
+   "step2": {
+      "message": "2. Apmeklējiet jebkuru tīmekļa vietni ar valūtas vērtībām (piemēram, iepirkšanās vietnes, ziņu rakstus)."
+   },
+   "step3": {
+      "message": "3. Novietojiet kursoru virs noteiktajām valūtas vērtībām, lai redzētu konvertēšanu uz jūsu pamatvalūtu."
+   },
+   "step4": {
+      "message": "4. Valūtas vērtības tiks iezīmētas ar pārtrauktu apmali, kad tās tiks noteiktas."
+   },
+   "stone": {
+      "message": "Akmens"
+   },
+   "stopwatchMode": {
+      "message": "Hronometrs"
+   },
+   "supportsFormats": {
+      "message": "Atbalsta vairākus skaitļu formātus"
+   },
+   "swap": {
+      "message": "Apmainīt"
+   },
+   "switchUnits": {
+      "message": "Pārslēgt mērvienības"
+   },
+   "teams": {
+      "message": "Komandas"
+   },
+   "temperature": {
+      "message": "Temperatūra"
+   },
+   "testConversionTriggered": {
+      "message": "Testēta konversija — pārbaudiet jebkuru tīmekļa lapu ar valūtas vērtībām!"
+   },
+   "testConverter": {
+      "message": "Pārbaudīt konvertētāju"
+   },
+   "tetrisDescription": {
+      "message": "Klasiska bloku sakraušanas mīklu spēle"
+   },
+   "time": {
+      "message": "Laiks"
+   },
+   "timeDuration": {
+      "message": "Laiks"
+   },
+   "timerRootNotFound": {
+      "message": "Neizdevās atrast taimera saknes elementu. Pārliecinieties, vai timer.html failā ir elements ar ID 'root'."
+   },
+   "to": {
+      "message": "Kam"
+   },
+   "toggleMode": {
+      "message": "Pārslēgt tumšo/gaišo režīmu."
+   },
+   "ton": {
+      "message": "Ton"
+   },
+   "tooltipsDisabled": {
+      "message": "Rīku padomi atspējoti"
+   },
+   "tooltipsEnabled": {
+      "message": "Rīku padomi iespējoti"
+   },
+   "topNews": {
+      "message": "Svarīgākie jaunumi"
+   },
+   "totalConversions": {
+      "message": "Kopējais konvertēšanas skaits"
+   },
+   "travel": {
+      "message": "Ceļojumi"
+   },
+   "typeMessage": {
+      "message": "Ierakstiet ziņojumu..."
+   },
+   "undo": {
+      "message": "Atcelt"
+   },
+   "undoDisabled": {
+      "message": "Atcelšana ir atspējota."
+   },
+   "undoInstruction": {
+      "message": "Atsaukt: Atsaukt pēdējo gājienu"
+   },
+   "unitConverter": {
+      "message": "Vienību pārveidotājs"
+   },
+   "unitConverterDescription": {
+      "message": "Universāls vienību pārveidotājs, kas optimizēts kompaktam vertikālam izkārtojumam un lietošanai bezsaistē"
+   },
+   "unitConverterRootNotFound": {
+      "message": "Neizdevās atrast mērvienību konvertētāja saknes elementu. Pārliecinieties, vai failā unit-converter.html ir elements ar ID 'root'."
+   },
+   "unknown": {
+      "message": "Nezināms"
+   },
+   "unpinItem": {
+      "message": "Atspraust vienumu"
+   },
+   "unpinnedItemsCleared": {
+      "message": "Atspraustie vienumi notīrīti"
+   },
+   "useAsPalette": {
+      "message": "Lietot kā paleti"
+   },
+   "useClipboardPaste": {
+      "message": "Izmantojiet \"Ielīmēt no starpliktuves\", lai pievienotu vienumus vēsturei."
+   },
+   "utcOffset": {
+      "message": "UTC nobīde"
+   },
+   "utilities": {
+      "message": "Utilītprogrammas"
+   },
+   "utilitiesDescription": {
+      "message": "Iegūstiet ātru piekļuvi praktiskiem rīkiem, kas vienkāršo jūsu uzdevumus un palielina produktivitāti."
+   },
+   "utility": {
+      "message": "Utilītprogramma"
+   },
+   "video": {
+      "message": "Video"
+   },
+   "volume": {
+      "message": "Skaļums"
+   },
+   "wallCollision": {
+      "message": "Sadursme ar sienu"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: Alternatīva tālvadības pults"
+   },
+   "weather": {
+      "message": "Laika prognoze"
+   },
+   "week": {
+      "message": "Nedēļa"
+   },
+   "weight": {
+      "message": "Svars"
+   },
+   "welcomeToChat": {
+      "message": "Laipni lūdzam tērzēšanā!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "Uzminiet 5 burtu vārdu 6 mēģinājumos"
+   },
+   "worksOnAllSites": {
+      "message": "Darbojas visās tīmekļa vietnēs"
+   },
+   "worldClock": {
+      "message": "Pasaules pulkstenis"
+   },
+   "worldClockDescription": {
+      "message": "Skatīt laiku dažādās laika joslās"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "Jards"
+   },
+   "year": {
+      "message": "Gads"
+   },
+   "youWin": {
+      "message": "JŪS UZVARĒJĀT!"
+   },
+   "youWon": {
+      "message": "Jūs uzvarējāt!"
+   },
+   "youWonHeart": {
+      "message": "Jūs uzvarējāt! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

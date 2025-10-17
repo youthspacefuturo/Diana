@@ -1,0 +1,40 @@
+{
+   "action": {
+      "default_popup": "views/popup.html",
+      "default_title": "__MSG_appName__"
+   },
+   "author": "GenDigital",
+   "background": {
+      "service_worker": "js/background.bundle.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "js": [ "js/content.bundle.js" ],
+      "match_about_blank": true,
+      "matches": [ "\u003Call_urls>", "http://*/*", "https://*/*" ],
+      "run_at": "document_start"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+   },
+   "dataKeys": [ "AFPData" ],
+   "default_locale": "en",
+   "description": "__MSG_appDescription__",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "img/icon-128.png",
+      "16": "img/icon-16.png",
+      "48": "img/icon-48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArntI5upksmKmv0n224qN/D4uX1vkVhwofm2TZHI4hQ5P9te02Z1kOW6UEalITm7OqylnZKjfGOsH62CIozmM5or1rKlM2/n16DFzlrfPNWQ9SpgJCOKZXEjMzVq7CW7nHfDsfFxHIUTyyQh+1u4DCCcfi8AXOpbFBCY0T8IiygQEfgdkmt/imHDvAvG6SRyANRVbsLtY9xYDgDIS8/J5OmG5FAqGVS6CbqumyJFkm7Vn/YR1qFGgP0B+waueyZgz9/ZFV7AA5Xw00jnlaYFoHkqO1pFBfgOHS+tt5K3vwHk2rGyGe5AvXzV19tWLRN4+OTHZ1D725FkkcNpkT2MDMwIDAQAB",
+   "manifest_version": 3,
+   "minimum_chrome_version": "73",
+   "name": "__MSG_appName__",
+   "options_page": "views/options.html",
+   "permissions": [ "alarms", "fontSettings", "storage", "tabs", "notifications", "webNavigation", "webRequest", "declarativeNetRequest", "scripting", "activeTab" ],
+   "version": "2.7.325",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "img/*", "js/content.bundle.js", "content.bundle.js", "content.js" ]
+   } ]
+}

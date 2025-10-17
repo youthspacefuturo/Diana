@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "Cookie 同意已解決"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "自動處理 Cookie 同意橫幅及快顯視窗"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Cookie Consent Manager"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "編輯 static/options.html 以變更此頁面！"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "選項頁面"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "傳送意見反應"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Cookie Consent Manager 已關閉"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Cookie Consent Manager 已開啟"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "已解決的 Cookie 橫幅數量：$COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

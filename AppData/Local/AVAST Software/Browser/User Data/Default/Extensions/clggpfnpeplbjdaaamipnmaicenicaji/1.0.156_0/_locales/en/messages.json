@@ -1,0 +1,44 @@
+{
+   "cookieBannerResolved": {
+      "description": "Status button indicating cookie banner resolved",
+      "message": "COOKIE BANNER RESOLVED"
+   },
+   "extDescription": {
+      "description": "The description of the extension",
+      "message": "Automatically handles cookie consent banners and popups"
+   },
+   "extName": {
+      "description": "The name of the extension",
+      "message": "Cookie Consent Manager"
+   },
+   "optionsEditInstructions": {
+      "description": "Instructions on how to modify the options page",
+      "message": "Edit static/options.html to change this page!"
+   },
+   "optionsTitle": {
+      "description": "Title for the options page",
+      "message": "Options page"
+   },
+   "sendFeedback": {
+      "description": "Text for feedback button",
+      "message": "Send feedback"
+   },
+   "toggleTitleOff": {
+      "description": "Title for the toggle switch when disabled",
+      "message": "Cookie Consent Manager is OFF"
+   },
+   "toggleTitleOn": {
+      "description": "Title for the toggle switch when enabled",
+      "message": "Cookie Consent Manager is ON"
+   },
+   "toggleTotal": {
+      "description": "Status indicating cookie banners resolved with count",
+      "message": "Resolved cookie banners: $COUNT$",
+      "placeholders": {
+         "count": {
+            "content": "$1",
+            "example": "117"
+         }
+      }
+   }
+}

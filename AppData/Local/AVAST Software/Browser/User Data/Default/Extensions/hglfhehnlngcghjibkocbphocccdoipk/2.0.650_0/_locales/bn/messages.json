@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "2048 টিলায় পৌঁছাতে টিলাগুলো সম্পূর্ণ যুক্ত করুন"
+   },
+   "acre": {
+      "message": "একর"
+   },
+   "addNewNote": {
+      "message": "নতুন দ্রষ্টব্য যোগ করুন"
+   },
+   "addTimezone": {
+      "message": "টাইমজোন যোগ করুন"
+   },
+   "addToPalette": {
+      "message": "প্যালেটে যোগ করুন"
+   },
+   "addWebsiteLink": {
+      "message": "ওয়েবসাইটের লিঙ্ক যোগ করুন"
+   },
+   "allItemsCleared": {
+      "message": "সমস্ত আইটেম সাফ করা হয়েছে"
+   },
+   "alreadyAdded": {
+      "message": "ইতিমধ্যে যোগ করা হয়েছে"
+   },
+   "amazonMusic": {
+      "message": "Amazon Music"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "এলাকা"
+   },
+   "arrowKeysInstruction": {
+      "message": "অ্যারো কী: সাপের গতিপথ নিয়ন্ত্রণ করুন"
+   },
+   "autos": {
+      "message": "স্বয়ংক্রিয়"
+   },
+   "back": {
+      "message": "ফিরে যান"
+   },
+   "base64DataPlaceholder": {
+      "message": "Base64 এনকোড করা ডেটা এখানে দেখা যাবে..."
+   },
+   "base64EncodedData": {
+      "message": "Base64 এনকোড করা ডেটা:"
+   },
+   "baseCurrency": {
+      "message": "বেস কারেন্সি"
+   },
+   "baseCurrencyChanged": {
+      "message": "বুনিয়াদি মুদ্রা {0}-এ পরিবর্তিত হয়েছে"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "Classic brick-breaking arcade গেম"
+   },
+   "breathingMode": {
+      "message": "ব্রিদিং"
+   },
+   "browser2048": {
+      "message": "ব্রাউজার 2048"
+   },
+   "browserBrickBreaker": {
+      "message": "ব্রাউজার Brick Breaker"
+   },
+   "browserFlappyBird": {
+      "message": "Flappy Bird ব্রাউজার"
+   },
+   "browserMinesweeper": {
+      "message": "Minesweeper ব্রাউজার"
+   },
+   "browserSnake": {
+      "message": "ব্রাউজার Snake"
+   },
+   "browserSolitaire": {
+      "message": "ব্রাউজার Solitaire"
+   },
+   "browserTetris": {
+      "message": "Tetris ব্রাউজার"
+   },
+   "browserWordle": {
+      "message": "Wordle ব্রাউজার"
+   },
+   "by": {
+      "message": "কর্তৃক"
+   },
+   "bytes": {
+      "message": "বাইট"
+   },
+   "calculator": {
+      "message": "ক্যালকুলেটর"
+   },
+   "calculatorDescription": {
+      "message": "একটি সাধারণ ক্যালকুলেটর যার প্রাথমিক পাটীগণিতের কার্যকলাপ এবং মেমরি ফাংশন আছে"
+   },
+   "calculatorRootNotFound": {
+      "message": "ক্যালকুলেটরের রুট উপাদানটি খুঁজে পাওয়া যায়নি। calculator.html-এ ID 'root' দেওয়া কোনো উপাদান বিদ্যমান রয়েছে কিনা তা নিশ্চিত করুন।"
+   },
+   "cancel": {
+      "message": "বাতিল করুন"
+   },
+   "celsius": {
+      "message": "সেলসিয়াস"
+   },
+   "centimeter": {
+      "message": "সেন্টিমিটার"
+   },
+   "chat": {
+      "message": "চ্যাট"
+   },
+   "clear": {
+      "message": "সাফ করুন"
+   },
+   "clearAllItems": {
+      "message": "সমস্ত আইটেম সাফ করুন"
+   },
+   "clearHistory": {
+      "message": "ইতিহাস সাফ করুন"
+   },
+   "clearUnpinnedItems": {
+      "message": "আনপিন করা আইটেমগুলো সাফ করুন"
+   },
+   "clickInstruction": {
+      "message": "ক্লিক করুন: নির্বাচন করে কার্ড সরান"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "ক্লিক করুন বা ফ্ল্যাপ করতে স্পেস দিন"
+   },
+   "clickStartToPlay": {
+      "message": "প্লে করতে শুরু করুন-এ ক্লিক করুন"
+   },
+   "clickToSelectFile": {
+      "message": "একটি ফাইল নির্বাচন করতে ক্লিক করুন"
+   },
+   "clipboardManager": {
+      "message": "ক্লিপবোর্ড ম্যানেজার"
+   },
+   "clipboardManagerDescription": {
+      "message": "একটি অফলাইন ক্লিপবোর্ড টুল যা সম্প্রতি কপি করা টেক্সট স্নিপেট স্থানীয়ভাবে স্টোর করে"
+   },
+   "clipboardNote": {
+      "message": "দ্রষ্টব্য:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "সঠিকভাবে কাজ করার জন্য় এই ক্লিপবোর্ড ম্যানেজারের ক্লিপবোর্ডে অনুমতি প্রয়োজন।"
+   },
+   "close": {
+      "message": "বন্ধ"
+   },
+   "collapse": {
+      "message": "সংকুচিত করুন"
+   },
+   "colorPicker": {
+      "message": "কালার পিকার"
+   },
+   "colorPickerDescription": {
+      "message": "রঙ বাছুন এবং প্যালেট তৈরি করুন"
+   },
+   "colorPickerTitle": {
+      "message": "কালার পিকার ও প্যালেট ক্রিয়েটর"
+   },
+   "colorSchemes": {
+      "message": "রঙের স্কিম"
+   },
+   "communication": {
+      "message": "যোগাযোগ"
+   },
+   "confirmDelete": {
+      "message": "মুছে ফেলবেন নিশ্চিত করুন"
+   },
+   "confirmDeleteMessage": {
+      "message": "আপনি কি নিশ্চিতভাবে এই ক্লিপবোর্ডের আইটেমটি মুছে ফেলতে চান?"
+   },
+   "congratulations": {
+      "message": "অভিনন্দন!"
+   },
+   "conversionLoaded": {
+      "message": "ইতিহাস থেকে রূপান্ত লোড হয়েছে"
+   },
+   "convert": {
+      "message": "রূপান্তর করুন"
+   },
+   "copied": {
+      "message": "কপি করা হয়েছে!"
+   },
+   "copiedToClipboard": {
+      "message": "ক্লিপবোর্ডে কপি করা হয়েছে!"
+   },
+   "copiedToClipboardValue": {
+      "message": "{0}টি ক্লিপবোর্ডে কপি করা হয়েছে!"
+   },
+   "copyBase64": {
+      "message": "Base64 কপি করুন"
+   },
+   "copyDataOnly": {
+      "message": "কেবলমাত্র ডেটা কপি করুন"
+   },
+   "copyHex": {
+      "message": "HEX কপি করুন"
+   },
+   "copyHsl": {
+      "message": "HSL কপি করুন"
+   },
+   "copyRgb": {
+      "message": "RGB কপি করুন"
+   },
+   "copyToClipboard": {
+      "message": "ক্লিপবোর্ডে কপি করুন"
+   },
+   "copyToClipboardAction": {
+      "message": "ক্লিপবোর্ডে কপি করুন"
+   },
+   "cup": {
+      "message": "কাপ"
+   },
+   "currenciesFound": {
+      "message": "মুদ্রা পাওয়া গেছে"
+   },
+   "currentPalette": {
+      "message": "বর্তমান প্যালেট"
+   },
+   "currentTime": {
+      "message": "বর্তমান সময়"
+   },
+   "custom": {
+      "message": "কাস্টম:"
+   },
+   "customize": {
+      "message": "কাস্টমাইজ করুন"
+   },
+   "customizeDescription": {
+      "message": "আপনার ব্রাউজারকে আপনার নিজস্ব করে তুলুন — আপনার স্টাইলের মানানসই করতে সাইড প্যানেল কাস্টমাইজ করুন।"
+   },
+   "day": {
+      "message": "দিন"
+   },
+   "daysAgo": {
+      "message": "{0} দিন আগে"
+   },
+   "deals": {
+      "message": "ডিল"
+   },
+   "dealsDescription": {
+      "message": "আজকের সেরা ডিলগুলো হাতে নিন আর অনেকটা সাশ্রয় করুন - প্রতিদিন নতুন অফার দেখুন।"
+   },
+   "delete": {
+      "message": "মুছে ফেলুন"
+   },
+   "deleteItem": {
+      "message": "আইটেম মুছে ফেলুন"
+   },
+   "deleteNote": {
+      "message": "দ্রষ্টব্য মুছে ফেলুন"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "50+ মুদ্রা এবং প্রতীক শনাক্ত করে"
+   },
+   "disabled": {
+      "message": "নিষ্ক্রিয় করা হয়েছে"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "ডাবল-ক্লিক করুন: মূল ভিতে কার্ড স্বয়ংক্রিয়ভাবে সরান"
+   },
+   "dragInstruction": {
+      "message": "টেনে আনুন: কলামের মাঝে কার্ডগুলো সরান"
+   },
+   "dstActive": {
+      "message": "DST সক্রিয়"
+   },
+   "edit": {
+      "message": "সম্পাদনা করুন"
+   },
+   "enabled": {
+      "message": "সক্রিয় করা হয়েছে"
+   },
+   "energy": {
+      "message": "শক্তি"
+   },
+   "enterClickInstruction": {
+      "message": "এন্টার/ক্লিক: বল লঞ্চ করুন"
+   },
+   "entertainment": {
+      "message": "বিনোদন"
+   },
+   "error": {
+      "message": "ত্রুটি"
+   },
+   "errorLoadingNews": {
+      "message": "খবর লোড করার সময় ত্রুটি"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "শ্বাস ছেড়ে দিন:"
+   },
+   "extShortDesc": {
+      "message": "ব্রাউজারের সাইড প্যানেল এক্সটেনশন"
+   },
+   "extTitle": {
+      "message": "সাইড প্যানেল এক্সটেনশন"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "ফারেনহাইট"
+   },
+   "failedToCopy": {
+      "message": "ক্লিপবোর্ড কপি করা যায়নি"
+   },
+   "failedToLoadNews": {
+      "message": "খবর লোড করতে ব্যর্থ হয়েছে"
+   },
+   "failedToLoadSettings": {
+      "message": "সেটিংস লোড করতে ব্যর্থ হয়েছে"
+   },
+   "failedToReadClipboard": {
+      "message": "ক্লিপবোর্ড পড়া যায়নি। অনুগ্রহ করে অনুমতি পরীক্ষা করুন।"
+   },
+   "failedToResetStats": {
+      "message": "পরিসংখ্যান রিসেট করতে ব্যর্থ হয়েছে"
+   },
+   "failedToSaveSettings": {
+      "message": "সেটিংস সেভ করতে ব্যর্থ হয়েছে"
+   },
+   "failedToUpdateConverter": {
+      "message": "কমভার্টার স্ট্যাট আপডেট করতে ব্যর্থ হয়েছে"
+   },
+   "fast": {
+      "message": "দ্রুত"
+   },
+   "featured": {
+      "message": "ফিচার করা"
+   },
+   "features": {
+      "message": "ফিচার"
+   },
+   "feetPerSecond": {
+      "message": "ফুট/সেকেন্ড"
+   },
+   "fileName": {
+      "message": "ফাইলের নাম:"
+   },
+   "fileSize": {
+      "message": "ফাইলের আকার:"
+   },
+   "fileSizeBase64": {
+      "message": "ফাইলের আকার ও Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "টেক্সট ও ছবিকে base64-এ কনভার্ট করে ফাইলের আকার গণনা করুন"
+   },
+   "fileType": {
+      "message": "ফাইলের ধরন:"
+   },
+   "finalScore": {
+      "message": "চূড়ান্ত স্কোর"
+   },
+   "finance": {
+      "message": "ফিনান্স"
+   },
+   "flappyBirdDescription": {
+      "message": "সংকীর্ন পাইপের ফাঁকের মধ্য দিয়ে একটি পাখিকে নেভিগেট করুন"
+   },
+   "fluidOunce": {
+      "message": "ফ্লুইড আউন্স"
+   },
+   "focusTimer": {
+      "message": "ফোকাস টাইমার"
+   },
+   "focusTimerDescription": {
+      "message": "উৎপাদনশীলতা এবং সচেতনতার জন্য পোমোডোরো টাইমার, ব্রিদিং গাইড এবং স্টপওয়াচ টুল"
+   },
+   "foot": {
+      "message": "ফুট"
+   },
+   "freeShippingAmazon": {
+      "message": "+ Amazon-এ ফ্রি শিপিং"
+   },
+   "from": {
+      "message": "থেকে"
+   },
+   "gallon": {
+      "message": "গ্যালন (US)"
+   },
+   "gameControls": {
+      "message": "গেম কন্ট্রোল"
+   },
+   "gameOver": {
+      "message": "খেলা শেষ"
+   },
+   "gameOverExclamation": {
+      "message": "খেলা শেষ!"
+   },
+   "gameOverExclamationMark": {
+      "message": "খেলা শেষ"
+   },
+   "gameOverMessage": {
+      "message": "খেলা শেষ"
+   },
+   "gameOverStatus": {
+      "message": "খেলা শেষ"
+   },
+   "gameOverWordWas": {
+      "message": "খেলা শেষ! শব্দটি ছিল "
+   },
+   "gamePaused": {
+      "message": "খেলা বিরতিতে আছে"
+   },
+   "gameReset": {
+      "message": "গেম রিসেট করুন"
+   },
+   "gameStats": {
+      "message": "গেমের পরিসংখ্যান"
+   },
+   "games": {
+      "message": "গেমস"
+   },
+   "gamesDescription": {
+      "message": "একটু বিরতি দরকার? দ্রুত, আরামদায়ক মুক্তির জন্য আমাদের ছোট গেমগুলো খেলে দেখুন।"
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "গ্রাম"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "হেলথ"
+   },
+   "hectare": {
+      "message": "হেক্টর"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "বেশি স্কোর"
+   },
+   "highScoreLabel": {
+      "message": "বেশি স্কোর: "
+   },
+   "history": {
+      "message": "ইতিহাস"
+   },
+   "historyCleared": {
+      "message": "ইতিহাস সাফ করা হয়েছে"
+   },
+   "hold": {
+      "message": "ধরে রাখুন:"
+   },
+   "home": {
+      "message": "হোম"
+   },
+   "homeDescription": {
+      "message": "সাইড প্যানেল থেকে আরও স্মার্টভাবে সন্ধান করুন — দ্রুত সন্ধানের ফলাফল তুলনা করুন এবং সহজে ওয়েবটি এক্সপ্লোর করুন।"
+   },
+   "hour": {
+      "message": "ঘণ্টা"
+   },
+   "hoursAgo": {
+      "message": "{0} ঘণ্টা আগে"
+   },
+   "howToUse": {
+      "message": "কীভাবে ব্যবহার করবেন"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "ইঞ্চি"
+   },
+   "info": {
+      "message": "তথ্য"
+   },
+   "inhale": {
+      "message": "নিঃশ্বাস নিন:"
+   },
+   "itemAddedToClipboard": {
+      "message": "ক্লিপবোর্ডের ইতিহাসে আইটেম যোগ করা হয়েছে"
+   },
+   "itemAlreadyExists": {
+      "message": "আইটেমটি ইতিমধ্যে ক্লিপবোর্ডে বিদ্যমান"
+   },
+   "itemDeleted": {
+      "message": "আইটেম মুছে ফেলা হয়েছে"
+   },
+   "itemPinUpdated": {
+      "message": "আইটেম পিন স্ট্যাটাস আপডেট করা হয়েছে"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} আইটেম"
+   },
+   "justNow": {
+      "message": "এখনই"
+   },
+   "kelvin": {
+      "message": "কেলভিন"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "কিলোগ্রাম"
+   },
+   "kilometer": {
+      "message": "কিলোমিটার"
+   },
+   "kilometersPerHour": {
+      "message": "কিলোমিটার/ঘণ্টা"
+   },
+   "knot": {
+      "message": "নট"
+   },
+   "lap": {
+      "message": "লাফ"
+   },
+   "lapNumber": {
+      "message": "লাফ {0}"
+   },
+   "lastActivity": {
+      "message": "শেষ কার্যকলাপ"
+   },
+   "lastModified": {
+      "message": "শেষ সংশোধনের করা হয়েছে:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "বাম/ডান অ্যারো: প্যাডেল সরান"
+   },
+   "length": {
+      "message": "দৈর্ঘ্য"
+   },
+   "level": {
+      "message": "লেভেল"
+   },
+   "levelComplete": {
+      "message": "শেষ!"
+   },
+   "levelCompleteStatus": {
+      "message": "লেভেল শেষ!"
+   },
+   "levelReady": {
+      "message": "তৈরি!"
+   },
+   "lifestyle": {
+      "message": "জীবনশৈলী"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "ওজনে হালকা এবং দ্রুত"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "লিটার"
+   },
+   "lives": {
+      "message": "লাইভ"
+   },
+   "loading": {
+      "message": "লোড হচ্ছে..."
+   },
+   "loadingNews": {
+      "message": "খবর লোড হচ্ছে..."
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "লুপ টাইমার (মনোযোগ দিন → বিরতি নিন)"
+   },
+   "loopTimer": {
+      "message": "লুপ টাইমার (মনোযোগ দিন → বিরতি নিন)"
+   },
+   "mainMenu": {
+      "message": "প্রধান মেনু"
+   },
+   "maxFileSize": {
+      "message": "সর্বোচ্চ ফাইলের আকার: 10MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "মিটার"
+   },
+   "metersPerSecond": {
+      "message": "মিটার/সেকেন্ড"
+   },
+   "mile": {
+      "message": "মাইল"
+   },
+   "milesPerHour": {
+      "message": "মাইল/ঘণ্টা"
+   },
+   "milliliter": {
+      "message": "মিলিলিটার"
+   },
+   "millimeter": {
+      "message": "মিলিমিটার"
+   },
+   "minesweeperDescription": {
+      "message": "ক্লাসিক ধাঁধার খেলা যেখানে আপনি লুকানো খনি এড়াতে পারেন"
+   },
+   "minute": {
+      "message": "মিনিট"
+   },
+   "minutes": {
+      "message": "মিনিট"
+   },
+   "minutesAgo": {
+      "message": "{0} মিনিট আগে"
+   },
+   "month": {
+      "message": "মাস"
+   },
+   "moreDeals": {
+      "message": "আরও ডিল"
+   },
+   "moreNews": {
+      "message": "আরও খবর"
+   },
+   "moves": {
+      "message": "মুভ"
+   },
+   "music": {
+      "message": "মিউজিক"
+   },
+   "myWebsites": {
+      "message": "আমার ওয়েবসাইটসমূহ"
+   },
+   "never": {
+      "message": "কখনোই না"
+   },
+   "newBestTime": {
+      "message": "নতুন সেরা সময়!"
+   },
+   "newNote": {
+      "message": "নতুন দ্রষ্টব্য"
+   },
+   "news": {
+      "message": "খবর"
+   },
+   "newsDescription": {
+      "message": "সারা পৃথিবীর সর্বশেষ খবর এবং জনপ্রিয় কাহিনী পান।"
+   },
+   "nextLevel": {
+      "message": "পরবর্তী লেভেল"
+   },
+   "noClipboardItems": {
+      "message": "কোনো ক্লিপবোর্ডের আইটেম পাওয়া যায়নি।"
+   },
+   "noMoveToUndo": {
+      "message": "পূর্বাবস্থায় ফেরানোর মতো কোনো মুভ নেই।"
+   },
+   "noNotesFound": {
+      "message": "মিল আছে এমন কোনো দ্রষ্টব্য পাওয়া যায়নি"
+   },
+   "noNotesYet": {
+      "message": "এখনও কোনো দ্রষ্টব্য নেই"
+   },
+   "noTimezonesFound": {
+      "message": "এর জন্য কোনো টাইমজোন পাওয়া যায়নি"
+   },
+   "normal": {
+      "message": "স্বাভাবিক"
+   },
+   "notEnoughLetters": {
+      "message": "যথেষ্ট অক্ষর নেই"
+   },
+   "notes": {
+      "message": "নোট"
+   },
+   "notesDescription": {
+      "message": "তৎক্ষণাৎ আপনার ভাবনা-চিন্তা ক্যাপচার করুন! আইডিয়াগুলো একজায়গায় লিখে সহজেই তালিকা তৈরি করুন।"
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "বামদিকে"
+   },
+   "onTheRight": {
+      "message": "ডানদিকে"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "আউন্স"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: খেলায় বিরতি দিন/আবার আরম্ভ করুন"
+   },
+   "paletteName": {
+      "message": "প্যালেটের নাম"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 ক্লিপবোর্ড থেকে পেস্ট করবেন না"
+   },
+   "pause": {
+      "message": "বিরতি দিন"
+   },
+   "paused": {
+      "message": "বিরতিতে আছে"
+   },
+   "pausedStatus": {
+      "message": "বিরতিতে আছে"
+   },
+   "pinItem": {
+      "message": "আইটেম পিন করুন"
+   },
+   "pint": {
+      "message": "পিন্ট"
+   },
+   "playAgain": {
+      "message": "আবার খেলুন"
+   },
+   "playing": {
+      "message": "খেলা চলছে"
+   },
+   "pound": {
+      "message": "পাউন্ড"
+   },
+   "powerUps": {
+      "message": "পাওয়ার-চালু"
+   },
+   "precision": {
+      "message": "নির্ভুলতা"
+   },
+   "pressSpaceToResume": {
+      "message": "আবার আরম্ভ করতে স্পেস প্রেস করুন বা আবার আরম্ভ করুন-এ ক্লিক করুন"
+   },
+   "pressure": {
+      "message": "চাপ"
+   },
+   "preview": {
+      "message": "প্রিভিউ"
+   },
+   "published": {
+      "message": "প্রকাশিত"
+   },
+   "quart": {
+      "message": "কোয়ার্ট"
+   },
+   "ready": {
+      "message": "খেলার জন্য তৈরি"
+   },
+   "realtimeConversion": {
+      "message": "সাময়িক অবস্থায় রিয়েল-টাইম রূপান্তর"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "অপসারণ করুন"
+   },
+   "removeTimezone": {
+      "message": "অপসারণ করুন"
+   },
+   "reset": {
+      "message": "রিসেট করুন"
+   },
+   "resetGame": {
+      "message": "গেম রিসেট করুন"
+   },
+   "resetStatistics": {
+      "message": "পরিসংখ্যান রিসেট করুন"
+   },
+   "restart": {
+      "message": "পুনরায় শুরু করুন"
+   },
+   "restartInstruction": {
+      "message": "পুনরায় শুরু করুন: নতুন গেম শুরু করুন"
+   },
+   "resume": {
+      "message": "আবার আরম্ভ করুন"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "প্যালেট সেভ করুন"
+   },
+   "savedPalettes": {
+      "message": "সেভ করা প্যালেট"
+   },
+   "score": {
+      "message": "স্কোর"
+   },
+   "search": {
+      "message": "অনুসন্ধান করুন"
+   },
+   "searchClipboardItems": {
+      "message": "ক্লিপবোর্ডের আইটেমগুলো সন্ধান করুন..."
+   },
+   "searchForCity": {
+      "message": "একটি শহর সন্ধান করুন"
+   },
+   "searchForNote": {
+      "message": "অনুসন্ধান করুন"
+   },
+   "searchTimezone": {
+      "message": "টাইমজোন সন্ধান করুন..."
+   },
+   "second": {
+      "message": "সেকেন্ড"
+   },
+   "send": {
+      "message": "পাঠান"
+   },
+   "settings": {
+      "message": "সেটিংস"
+   },
+   "showTooltips": {
+      "message": "কনভার্সন টুলটিপস দেখান"
+   },
+   "sidePanelPosition": {
+      "message": "সাইড প্যানেল পজিশন"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "মন্থর"
+   },
+   "smartConverterDescription": {
+      "message": "স্বয়ংক্রিয়ভাবে ওয়েব পেজে মুদ্রার মান শনাক্ত করে এবং সাময়িক অবস্থায় রূপান্তর দেখায়। দামের তথ্য রয়েছে এমন যেকোনো ওয়েবসাইটে কাজ করে।"
+   },
+   "smartConverterDisabled": {
+      "message": "স্মার্ট ইউনিট কনভার্টার নিষ্ক্রিয় করা হয়েছে"
+   },
+   "smartConverterEnabled": {
+      "message": "স্মার্ট ইউনিট কনভার্টার সক্রিয় করা হয়েছে"
+   },
+   "smartUnitConverter": {
+      "message": "💱 স্মার্ট ইউনিট কনভার্টার করবেন না"
+   },
+   "snakeDescription": {
+      "message": "আধুনিক বৈশিষ্ট্যাবলী সহ Classic snake গেম"
+   },
+   "social": {
+      "message": "সোশ্যাল"
+   },
+   "solitaireDescription": {
+      "message": "Classic Klondike তাসের খেলা"
+   },
+   "soundCues": {
+      "message": "শব্দের ইঙ্গিত"
+   },
+   "soundNotifications": {
+      "message": "শব্দের বিজ্ঞপ্তি"
+   },
+   "spaceInstruction": {
+      "message": "স্পেস দিন: খেলায় বিরতি দিন/আবার আরম্ভ করুন"
+   },
+   "speed": {
+      "message": "গতি"
+   },
+   "speedCategory": {
+      "message": "গতি"
+   },
+   "sponsored": {
+      "message": "স্পনসর করা"
+   },
+   "sports": {
+      "message": "খেলাধুলা"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "বর্গ সেন্টিমিটার"
+   },
+   "squareFoot": {
+      "message": "বর্গ ফুট"
+   },
+   "squareInch": {
+      "message": "বর্গ ইঞ্চি"
+   },
+   "squareKilometer": {
+      "message": "বর্গ কিলোমিটার"
+   },
+   "squareMeter": {
+      "message": "স্কোয়ার মিটার"
+   },
+   "standardTime": {
+      "message": "স্ট্যান্ডার্ড সময়"
+   },
+   "start": {
+      "message": "শুরু করুন"
+   },
+   "statistics": {
+      "message": "পরিসংখ্যান"
+   },
+   "statisticsReset": {
+      "message": "পরিসংখ্যান রিসেট করুন"
+   },
+   "step1": {
+      "message": "1. উপরের টগল ব্যবহার করে স্মার্ট ইউনিট কনভার্টার সক্রিয় করুন"
+   },
+   "step2": {
+      "message": "2. মুদ্রার মান রয়েছে এমন যেকোনো ওয়েবসাইট দেখুন (যেমন শপিং সাইট, খবরের নিবন্ধ)"
+   },
+   "step3": {
+      "message": "3. আপনার বেস কারেন্সির রূপান্তর দেখতে শনাক্ত করা মুদ্রার মানের উপর হোভার করুন"
+   },
+   "step4": {
+      "message": "4. মুদ্রার মানগুলোকে শনাক্ত করা হলে একটি ড্যাশযুক্ত বোর্ডে হাইলাইট করা হবে"
+   },
+   "stone": {
+      "message": "স্টোন"
+   },
+   "stopwatchMode": {
+      "message": "স্টপওয়াচ"
+   },
+   "supportsFormats": {
+      "message": "একাধিক সংখ্যার ফরম্যাট সমর্থন করে"
+   },
+   "swap": {
+      "message": "সোয়াপ করুন"
+   },
+   "switchUnits": {
+      "message": "ইউনিটের মধ্যে সুইচ করুন"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "তাপমাত্রা"
+   },
+   "testConversionTriggered": {
+      "message": "টেস্ট কনভার্শন ট্রিগার করেছে - কোনো ওয়েবপেজে মান সমেত মুদ্রা আছে কিনা পরীক্ষা করুন!"
+   },
+   "testConverter": {
+      "message": "কনভার্টার টেস্ট করুন"
+   },
+   "tetrisDescription": {
+      "message": "ক্লাসিক বুক-স্ট্যাকিং ধাঁধার খেলা"
+   },
+   "time": {
+      "message": "সময়"
+   },
+   "timeDuration": {
+      "message": "সময়"
+   },
+   "timerRootNotFound": {
+      "message": "টাইমারের রুট উপাদানটি খুঁজে পাওয়া যায়নি। timer.html-এ ID 'root' দেওয়া কোনো উপাদান বিদ্যমান রয়েছে কিনা তা নিশ্চিত করুন।"
+   },
+   "to": {
+      "message": "এখানে"
+   },
+   "toggleMode": {
+      "message": "ডার্ক/লাইট মোড-এ টগল করুন"
+   },
+   "ton": {
+      "message": "টন"
+   },
+   "tooltipsDisabled": {
+      "message": "টুলটিপস নিষ্ক্রিয় করা হয়েছে"
+   },
+   "tooltipsEnabled": {
+      "message": "টুলটিপস সক্রিয় করা হয়েছে"
+   },
+   "topNews": {
+      "message": "সেরা খবর"
+   },
+   "totalConversions": {
+      "message": "মোট রূপান্তর"
+   },
+   "travel": {
+      "message": "ভ্রমণ"
+   },
+   "typeMessage": {
+      "message": "একটি মেসেজ টাইপ করুন...."
+   },
+   "undo": {
+      "message": "পূর্বাবস্থায় ফেরান"
+   },
+   "undoDisabled": {
+      "message": "পূর্বাবস্থায় ফেরান বিকল্পটি নিষ্ক্রিয় করা রয়েছে।"
+   },
+   "undoInstruction": {
+      "message": "পূর্বাবস্থায় ফেরান: শেষ মুভটি পূর্বাবস্থায় ফেরান"
+   },
+   "unitConverter": {
+      "message": "ইউনিট কনভার্টার"
+   },
+   "unitConverterDescription": {
+      "message": "উল্লম্ব লেআউট এবং অফলাইন ব্যবহার সর্বোত্তম করতে একটি সকল-উদ্দেশ্যে ব্যবহৃত ইউনিট কনভার্টার"
+   },
+   "unitConverterRootNotFound": {
+      "message": "ইউনিট কনভার্টারের রুট উপাদানটি খুঁজে পাওয়া যায়নি। unit-converter.html-এ ID 'root' দেওয়া কোনো উপাদান বিদ্যমান রয়েছে কিনা তা নিশ্চিত করুন।"
+   },
+   "unknown": {
+      "message": "অজানা"
+   },
+   "unpinItem": {
+      "message": "আইটেম আনপিন করুন"
+   },
+   "unpinnedItemsCleared": {
+      "message": "আনপিন করা আইটেমগুলো সাফ করা হয়েছে"
+   },
+   "useAsPalette": {
+      "message": "প্যালেট হিসাবে ব্যবহার করুন"
+   },
+   "useClipboardPaste": {
+      "message": "আপনার ইতিহাসে আইটেম যোগ করার জন্য \"ক্লিপবোর্ড থেকে পেস্ট করুন\" ব্যবহার করুন।"
+   },
+   "utcOffset": {
+      "message": "UTC অফসেট"
+   },
+   "utilities": {
+      "message": "ইউটিলিটি"
+   },
+   "utilitiesDescription": {
+      "message": "বাস্তবোপযোগী সরঞ্জামে দ্রুত অ্যাক্সেস পান যা আপনার কাজকে আরও সহজ করে দেয় এবং উৎপাদনশীলতা বাড়ায়।"
+   },
+   "utility": {
+      "message": "ইউটিলিটি"
+   },
+   "video": {
+      "message": "ভিডিও"
+   },
+   "volume": {
+      "message": "ভলিউম"
+   },
+   "wallCollision": {
+      "message": "দেওয়ালে সংঘর্ষ"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: বিকল্প কন্ট্রোল"
+   },
+   "weather": {
+      "message": "আবহাওয়া"
+   },
+   "week": {
+      "message": "সপ্তাহ"
+   },
+   "weight": {
+      "message": "ওজন"
+   },
+   "welcomeToChat": {
+      "message": "চ্যাট-এ স্বাগত!"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "6 বার চেষ্টায় একটি 5-অক্ষরের শব্দ অনুমান করুন"
+   },
+   "worksOnAllSites": {
+      "message": "সব ওয়েবসাইটে কাজ করে"
+   },
+   "worldClock": {
+      "message": "ওয়ার্ল্ড ক্লক"
+   },
+   "worldClockDescription": {
+      "message": "বিভিন্ন টাইমজোনের সময় দেখুন"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "Yahoo Mail"
+   },
+   "yard": {
+      "message": "গজ"
+   },
+   "year": {
+      "message": "বছর"
+   },
+   "youWin": {
+      "message": "আপনি জিতে গেছেন!"
+   },
+   "youWon": {
+      "message": "আপনি জিতে গেছেন!"
+   },
+   "youWonHeart": {
+      "message": "আপনি জিতে গেছেন! ♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube Music"
+   }
+}

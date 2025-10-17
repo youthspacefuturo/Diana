@@ -1,0 +1,1118 @@
+{
+   "2048Description": {
+      "message": "合并方块，挑战 2048"
+   },
+   "acre": {
+      "message": "英亩"
+   },
+   "addNewNote": {
+      "message": "添加新注释"
+   },
+   "addTimezone": {
+      "message": "添加时区"
+   },
+   "addToPalette": {
+      "message": "添加到调色板"
+   },
+   "addWebsiteLink": {
+      "message": "添加网站链接"
+   },
+   "allItemsCleared": {
+      "message": "所有项目已清除"
+   },
+   "alreadyAdded": {
+      "message": "已添加"
+   },
+   "amazonMusic": {
+      "message": "亚马逊音乐"
+   },
+   "appleMusic": {
+      "message": "Apple Music"
+   },
+   "area": {
+      "message": "面积"
+   },
+   "arrowKeysInstruction": {
+      "message": "方向键: 控制蛇行方向"
+   },
+   "autos": {
+      "message": "汽车"
+   },
+   "back": {
+      "message": "返回"
+   },
+   "base64DataPlaceholder": {
+      "message": "Base64 编码数据将在此显示..."
+   },
+   "base64EncodedData": {
+      "message": "Base64 编码数据:"
+   },
+   "baseCurrency": {
+      "message": "基准货币"
+   },
+   "baseCurrencyChanged": {
+      "message": "基准货币已更改为 {0}"
+   },
+   "blue": {
+      "message": "B"
+   },
+   "breakoutDescription": {
+      "message": "‌经典打砖块街机游戏"
+   },
+   "breathingMode": {
+      "message": "呼吸"
+   },
+   "browser2048": {
+      "message": "浏览器版 2048 游戏"
+   },
+   "browserBrickBreaker": {
+      "message": "浏览器版打砖块游戏"
+   },
+   "browserFlappyBird": {
+      "message": "浏览器版像素鸟游戏"
+   },
+   "browserMinesweeper": {
+      "message": "浏览器版扫雷游戏"
+   },
+   "browserSnake": {
+      "message": "浏览器版贪吃蛇游戏"
+   },
+   "browserSolitaire": {
+      "message": "浏览器版纸牌游戏"
+   },
+   "browserTetris": {
+      "message": "浏览器版俄罗斯方块游戏"
+   },
+   "browserWordle": {
+      "message": "浏览器版猜词游戏"
+   },
+   "by": {
+      "message": "作者:"
+   },
+   "bytes": {
+      "message": "字节"
+   },
+   "calculator": {
+      "message": "计算器"
+   },
+   "calculatorDescription": {
+      "message": "一款简易计算器，提供基本运算和记忆功能"
+   },
+   "calculatorRootNotFound": {
+      "message": "无法找到计算器的根元素。确保在 calculator.html 中存在 ID 为 'root' 的元素。"
+   },
+   "cancel": {
+      "message": "取消"
+   },
+   "celsius": {
+      "message": "摄氏度"
+   },
+   "centimeter": {
+      "message": "厘米"
+   },
+   "chat": {
+      "message": "聊天"
+   },
+   "clear": {
+      "message": "清除"
+   },
+   "clearAllItems": {
+      "message": "清除所有项目"
+   },
+   "clearHistory": {
+      "message": "清除历史记录"
+   },
+   "clearUnpinnedItems": {
+      "message": "清除未固定的项目"
+   },
+   "clickInstruction": {
+      "message": "单击: 选择并移动卡牌"
+   },
+   "clickOrSpaceToFlap": {
+      "message": "单击或按空格键以向上飞"
+   },
+   "clickStartToPlay": {
+      "message": "单击“开始”即可开玩"
+   },
+   "clickToSelectFile": {
+      "message": "单击可选择文件"
+   },
+   "clipboardManager": {
+      "message": "剪贴板管理器"
+   },
+   "clipboardManagerDescription": {
+      "message": "一款离线剪贴板工具，可本地存储近期复制的文本片段"
+   },
+   "clipboardNote": {
+      "message": "注意:"
+   },
+   "clipboardPermissionsNote": {
+      "message": "此剪贴板管理器需要剪贴板权限才能正常运行。"
+   },
+   "close": {
+      "message": "关闭"
+   },
+   "collapse": {
+      "message": "折叠"
+   },
+   "colorPicker": {
+      "message": "拾色器"
+   },
+   "colorPickerDescription": {
+      "message": "选择颜色并创建调色板"
+   },
+   "colorPickerTitle": {
+      "message": "拾色器和调色板创建器"
+   },
+   "colorSchemes": {
+      "message": "配色方案"
+   },
+   "communication": {
+      "message": "通信"
+   },
+   "confirmDelete": {
+      "message": "确认删除"
+   },
+   "confirmDeleteMessage": {
+      "message": "确定要删除此剪贴板项目？"
+   },
+   "congratulations": {
+      "message": "祝贺您！"
+   },
+   "conversionLoaded": {
+      "message": "从历史记录加载的换算"
+   },
+   "convert": {
+      "message": "转换"
+   },
+   "copied": {
+      "message": "已复制！"
+   },
+   "copiedToClipboard": {
+      "message": "已复制到剪贴板！"
+   },
+   "copiedToClipboardValue": {
+      "message": "复制 {0} 到剪贴板！"
+   },
+   "copyBase64": {
+      "message": "复制 Base64"
+   },
+   "copyDataOnly": {
+      "message": "仅复制数据"
+   },
+   "copyHex": {
+      "message": "复制 HEX"
+   },
+   "copyHsl": {
+      "message": "复制 HSL"
+   },
+   "copyRgb": {
+      "message": "复制 RGB"
+   },
+   "copyToClipboard": {
+      "message": "复制到剪贴板"
+   },
+   "copyToClipboardAction": {
+      "message": "复制到剪贴板"
+   },
+   "cup": {
+      "message": "量杯"
+   },
+   "currenciesFound": {
+      "message": "已找到的货币"
+   },
+   "currentPalette": {
+      "message": "当前调色板"
+   },
+   "currentTime": {
+      "message": "当前时间"
+   },
+   "custom": {
+      "message": "自定义:"
+   },
+   "customize": {
+      "message": "自定义"
+   },
+   "customizeDescription": {
+      "message": "打造您的专属浏览器 — 自定义侧边栏，秀出个性化风格。"
+   },
+   "day": {
+      "message": "日"
+   },
+   "daysAgo": {
+      "message": "{0} 天前"
+   },
+   "deals": {
+      "message": "优惠"
+   },
+   "dealsDescription": {
+      "message": "抓住今日超值特惠，省钱多多 — 每日查看新优惠。"
+   },
+   "delete": {
+      "message": "删除"
+   },
+   "deleteItem": {
+      "message": "删除项目"
+   },
+   "deleteNote": {
+      "message": "删除注释"
+   },
+   "detailsSeparator": {
+      "message": " • "
+   },
+   "detectsCurrencies": {
+      "message": "检测 50 多种货币和符号"
+   },
+   "disabled": {
+      "message": "已禁用"
+   },
+   "discord": {
+      "message": "Discord"
+   },
+   "doubleClickInstruction": {
+      "message": "双击: 自动将卡牌移到基础区"
+   },
+   "dragInstruction": {
+      "message": "拖动: 在列间移动卡牌"
+   },
+   "dstActive": {
+      "message": "已启用夏令时"
+   },
+   "edit": {
+      "message": "编辑"
+   },
+   "enabled": {
+      "message": "已启用"
+   },
+   "energy": {
+      "message": "能量"
+   },
+   "enterClickInstruction": {
+      "message": "Enter/单击: 开球"
+   },
+   "entertainment": {
+      "message": "娱乐"
+   },
+   "error": {
+      "message": "错误"
+   },
+   "errorLoadingNews": {
+      "message": "加载新闻时出错"
+   },
+   "evernote": {
+      "message": "Evernote"
+   },
+   "exhale": {
+      "message": "呼气:"
+   },
+   "extShortDesc": {
+      "message": "浏览器的侧面板扩展"
+   },
+   "extTitle": {
+      "message": "侧面板扩展"
+   },
+   "facebook": {
+      "message": "Facebook"
+   },
+   "fahrenheit": {
+      "message": "华氏度"
+   },
+   "failedToCopy": {
+      "message": "无法复制到剪贴板"
+   },
+   "failedToLoadNews": {
+      "message": "无法加载新闻"
+   },
+   "failedToLoadSettings": {
+      "message": "无法加载设置"
+   },
+   "failedToReadClipboard": {
+      "message": "无法读取剪贴板。请检查权限。"
+   },
+   "failedToResetStats": {
+      "message": "无法重置统计数据"
+   },
+   "failedToSaveSettings": {
+      "message": "无法保存设置"
+   },
+   "failedToUpdateConverter": {
+      "message": "无法更新换算器状态"
+   },
+   "fast": {
+      "message": "快"
+   },
+   "featured": {
+      "message": "精选"
+   },
+   "features": {
+      "message": "功能"
+   },
+   "feetPerSecond": {
+      "message": "英尺/秒"
+   },
+   "fileName": {
+      "message": "文件名:"
+   },
+   "fileSize": {
+      "message": "文件大小:"
+   },
+   "fileSizeBase64": {
+      "message": "文件大小和 Base64"
+   },
+   "fileSizeBase64Description": {
+      "message": "将文本和图像转换为 base64 并计算文件大小"
+   },
+   "fileType": {
+      "message": "文件类型:"
+   },
+   "finalScore": {
+      "message": "最终分数"
+   },
+   "finance": {
+      "message": "金融"
+   },
+   "flappyBirdDescription": {
+      "message": "玩家需引导小鸟穿越狭窄的管道间隙"
+   },
+   "fluidOunce": {
+      "message": "液量盎司"
+   },
+   "focusTimer": {
+      "message": "专注计时器"
+   },
+   "focusTimerDescription": {
+      "message": "番茄钟计时器、呼吸指导和秒表工具，用于提高工作效率和增强注意力"
+   },
+   "foot": {
+      "message": "英尺"
+   },
+   "freeShippingAmazon": {
+      "message": "+ 亚马逊免费配送服务"
+   },
+   "from": {
+      "message": "从"
+   },
+   "gallon": {
+      "message": "加仑(美制)"
+   },
+   "gameControls": {
+      "message": "游戏控制台"
+   },
+   "gameOver": {
+      "message": "游戏结束"
+   },
+   "gameOverExclamation": {
+      "message": "游戏结束！"
+   },
+   "gameOverExclamationMark": {
+      "message": "游戏结束"
+   },
+   "gameOverMessage": {
+      "message": "游戏结束"
+   },
+   "gameOverStatus": {
+      "message": "游戏结束"
+   },
+   "gameOverWordWas": {
+      "message": "游戏结束！这个词是 "
+   },
+   "gamePaused": {
+      "message": "游戏暂停"
+   },
+   "gameReset": {
+      "message": "游戏重置"
+   },
+   "gameStats": {
+      "message": "游戏统计数据"
+   },
+   "games": {
+      "message": "游戏"
+   },
+   "gamesDescription": {
+      "message": "需要休息一下？尝试我们的小游戏，畅享轻快的数字休闲体验。"
+   },
+   "gigabytes": {
+      "message": "GB"
+   },
+   "gmail": {
+      "message": "Gmail"
+   },
+   "googleKeep": {
+      "message": "Google Keep"
+   },
+   "gram": {
+      "message": "克"
+   },
+   "green": {
+      "message": "G"
+   },
+   "health": {
+      "message": "健康"
+   },
+   "hectare": {
+      "message": "公顷"
+   },
+   "hex": {
+      "message": "HEX"
+   },
+   "highScore": {
+      "message": "高分"
+   },
+   "highScoreLabel": {
+      "message": "高分: "
+   },
+   "history": {
+      "message": "历史记录"
+   },
+   "historyCleared": {
+      "message": "历史记录已清除"
+   },
+   "hold": {
+      "message": "保持:"
+   },
+   "home": {
+      "message": "主界面"
+   },
+   "homeDescription": {
+      "message": "从侧边栏搜索更智能 — 快速比较结果，轻松探索网络。"
+   },
+   "hour": {
+      "message": "小时"
+   },
+   "hoursAgo": {
+      "message": "{0} 小时前"
+   },
+   "howToUse": {
+      "message": "使用方法"
+   },
+   "hue": {
+      "message": "H"
+   },
+   "inch": {
+      "message": "英寸"
+   },
+   "info": {
+      "message": "信息"
+   },
+   "inhale": {
+      "message": "吸气:"
+   },
+   "itemAddedToClipboard": {
+      "message": "项目已添加到剪贴板历史记录"
+   },
+   "itemAlreadyExists": {
+      "message": "项目已存在于剪贴板中"
+   },
+   "itemDeleted": {
+      "message": "项目已删除"
+   },
+   "itemPinUpdated": {
+      "message": "项目固定状态已更新"
+   },
+   "itemsCount": {
+      "message": "{0}/{1} 项"
+   },
+   "justNow": {
+      "message": "刚刚"
+   },
+   "kelvin": {
+      "message": "开氏度"
+   },
+   "kilobytes": {
+      "message": "KB"
+   },
+   "kilogram": {
+      "message": "千克"
+   },
+   "kilometer": {
+      "message": "千米"
+   },
+   "kilometersPerHour": {
+      "message": "千米/小时"
+   },
+   "knot": {
+      "message": "节"
+   },
+   "lap": {
+      "message": "圈"
+   },
+   "lapNumber": {
+      "message": "第 {0} 圈"
+   },
+   "lastActivity": {
+      "message": "最近活动"
+   },
+   "lastModified": {
+      "message": "上次修改日期:"
+   },
+   "leftRightArrowsInstruction": {
+      "message": "左/右箭头: 移动球拍"
+   },
+   "length": {
+      "message": "长度"
+   },
+   "level": {
+      "message": "级别"
+   },
+   "levelComplete": {
+      "message": "完成！"
+   },
+   "levelCompleteStatus": {
+      "message": "通关成功！"
+   },
+   "levelReady": {
+      "message": "准备就绪！"
+   },
+   "lifestyle": {
+      "message": "生活方式"
+   },
+   "lightness": {
+      "message": "L"
+   },
+   "lightweightFast": {
+      "message": "轻巧且快速"
+   },
+   "linkedin": {
+      "message": "LinkedIn"
+   },
+   "liter": {
+      "message": "升"
+   },
+   "lives": {
+      "message": "生命数"
+   },
+   "loading": {
+      "message": "正在加载..."
+   },
+   "loadingNews": {
+      "message": "正在加载新闻…"
+   },
+   "locationSeparator": {
+      "message": " - "
+   },
+   "loop": {
+      "message": "循环计时器(专注 → 休息)"
+   },
+   "loopTimer": {
+      "message": "循环计时器(专注 → 休息)"
+   },
+   "mainMenu": {
+      "message": "主菜单"
+   },
+   "maxFileSize": {
+      "message": "最大文件大小: 10MB"
+   },
+   "megabytes": {
+      "message": "MB"
+   },
+   "messenger": {
+      "message": "Messenger"
+   },
+   "meter": {
+      "message": "米"
+   },
+   "metersPerSecond": {
+      "message": "米/秒"
+   },
+   "mile": {
+      "message": "英里"
+   },
+   "milesPerHour": {
+      "message": "英里/小时"
+   },
+   "milliliter": {
+      "message": "毫升"
+   },
+   "millimeter": {
+      "message": "毫米"
+   },
+   "minesweeperDescription": {
+      "message": "经典益智游戏，玩家需避开隐藏的地雷"
+   },
+   "minute": {
+      "message": "分钟"
+   },
+   "minutes": {
+      "message": "分钟"
+   },
+   "minutesAgo": {
+      "message": "{0} 分钟前"
+   },
+   "month": {
+      "message": "月"
+   },
+   "moreDeals": {
+      "message": "更多优惠"
+   },
+   "moreNews": {
+      "message": "更多新闻"
+   },
+   "moves": {
+      "message": "移动"
+   },
+   "music": {
+      "message": "音乐"
+   },
+   "myWebsites": {
+      "message": "我的网站"
+   },
+   "never": {
+      "message": "从不"
+   },
+   "newBestTime": {
+      "message": "新的巅峰时刻！"
+   },
+   "newNote": {
+      "message": "新建注释"
+   },
+   "news": {
+      "message": "新闻"
+   },
+   "newsDescription": {
+      "message": "获取全球最新资讯和热门故事。"
+   },
+   "nextLevel": {
+      "message": "下一关"
+   },
+   "noClipboardItems": {
+      "message": "未找到剪贴板项目。"
+   },
+   "noMoveToUndo": {
+      "message": "无操作可撤消。"
+   },
+   "noNotesFound": {
+      "message": "未找到匹配的注释"
+   },
+   "noNotesYet": {
+      "message": "暂无注释"
+   },
+   "noTimezonesFound": {
+      "message": "未找到对应时区"
+   },
+   "normal": {
+      "message": "中"
+   },
+   "notEnoughLetters": {
+      "message": "字母数不够"
+   },
+   "notes": {
+      "message": "便笺"
+   },
+   "notesDescription": {
+      "message": "即时捕捉您的想法！轻松记录创意并创建列表。"
+   },
+   "notion": {
+      "message": "Notion"
+   },
+   "onTheLeft": {
+      "message": "位于左侧"
+   },
+   "onTheRight": {
+      "message": "位于右侧"
+   },
+   "oneNote": {
+      "message": "OneNote"
+   },
+   "ounce": {
+      "message": "盎司"
+   },
+   "outlook": {
+      "message": "Outlook"
+   },
+   "pInstruction": {
+      "message": "P: 暂停/继续游戏"
+   },
+   "paletteName": {
+      "message": "调色板名称"
+   },
+   "pasteFromClipboard": {
+      "message": "📋 从剪贴板粘贴"
+   },
+   "pause": {
+      "message": "暂停"
+   },
+   "paused": {
+      "message": "已暂停"
+   },
+   "pausedStatus": {
+      "message": "已暂停"
+   },
+   "pinItem": {
+      "message": "固定项目"
+   },
+   "pint": {
+      "message": "品脱"
+   },
+   "playAgain": {
+      "message": "再玩一次"
+   },
+   "playing": {
+      "message": "正在运行"
+   },
+   "pound": {
+      "message": "英镑"
+   },
+   "powerUps": {
+      "message": "能量提升"
+   },
+   "precision": {
+      "message": "精确度"
+   },
+   "pressSpaceToResume": {
+      "message": "按空格键或单击“恢复”以继续"
+   },
+   "pressure": {
+      "message": "压力"
+   },
+   "preview": {
+      "message": "预览"
+   },
+   "published": {
+      "message": "发布日期:"
+   },
+   "quart": {
+      "message": "夸脱"
+   },
+   "ready": {
+      "message": "准备开玩"
+   },
+   "realtimeConversion": {
+      "message": "实时悬停换算"
+   },
+   "red": {
+      "message": "R"
+   },
+   "remove": {
+      "message": "删除"
+   },
+   "removeTimezone": {
+      "message": "删除"
+   },
+   "reset": {
+      "message": "重设"
+   },
+   "resetGame": {
+      "message": "游戏重置"
+   },
+   "resetStatistics": {
+      "message": "重置统计信息"
+   },
+   "restart": {
+      "message": "重新启动"
+   },
+   "restartInstruction": {
+      "message": "重新启动: 开始新游戏"
+   },
+   "resume": {
+      "message": "恢复"
+   },
+   "saturation": {
+      "message": "S"
+   },
+   "savePalette": {
+      "message": "保存调色板"
+   },
+   "savedPalettes": {
+      "message": "已保存的调色板"
+   },
+   "score": {
+      "message": "评分"
+   },
+   "search": {
+      "message": "搜索"
+   },
+   "searchClipboardItems": {
+      "message": "搜索剪贴板项目..."
+   },
+   "searchForCity": {
+      "message": "搜索城市"
+   },
+   "searchForNote": {
+      "message": "搜索"
+   },
+   "searchTimezone": {
+      "message": "搜索时区..."
+   },
+   "second": {
+      "message": "秒"
+   },
+   "send": {
+      "message": "发送"
+   },
+   "settings": {
+      "message": "设置"
+   },
+   "showTooltips": {
+      "message": "显示换算工具提示"
+   },
+   "sidePanelPosition": {
+      "message": "侧边栏位置"
+   },
+   "slack": {
+      "message": "Slack"
+   },
+   "slow": {
+      "message": "慢"
+   },
+   "smartConverterDescription": {
+      "message": "自动检测网页上的货币值，并在鼠标悬停时显示换算结果。适用于任何包含价格信息的网站。"
+   },
+   "smartConverterDisabled": {
+      "message": "智能单位换算器已禁用"
+   },
+   "smartConverterEnabled": {
+      "message": "智能单位换算器已启用"
+   },
+   "smartUnitConverter": {
+      "message": "💱 智能单位换算器"
+   },
+   "snakeDescription": {
+      "message": "经典贪吃蛇游戏（现代重制版）"
+   },
+   "social": {
+      "message": "社交"
+   },
+   "solitaireDescription": {
+      "message": "经典克朗代克纸牌游戏"
+   },
+   "soundCues": {
+      "message": "声音提示"
+   },
+   "soundNotifications": {
+      "message": "声音通知"
+   },
+   "spaceInstruction": {
+      "message": "空格键: 暂停/继续游戏"
+   },
+   "speed": {
+      "message": "速度"
+   },
+   "speedCategory": {
+      "message": "速度"
+   },
+   "sponsored": {
+      "message": "推广"
+   },
+   "sports": {
+      "message": "体育"
+   },
+   "spotify": {
+      "message": "Spotify"
+   },
+   "squareCentimeter": {
+      "message": "平方厘米"
+   },
+   "squareFoot": {
+      "message": "平方英尺"
+   },
+   "squareInch": {
+      "message": "平方英寸"
+   },
+   "squareKilometer": {
+      "message": "平方千米"
+   },
+   "squareMeter": {
+      "message": "平方米"
+   },
+   "standardTime": {
+      "message": "标准时间"
+   },
+   "start": {
+      "message": "开始"
+   },
+   "statistics": {
+      "message": "统计"
+   },
+   "statisticsReset": {
+      "message": "统计数据重置"
+   },
+   "step1": {
+      "message": "1.使用上方开关启用智能单位换算器"
+   },
+   "step2": {
+      "message": "2.访问任意显示币值的网站（例如购物网站、新闻文章等）"
+   },
+   "step3": {
+      "message": "3.将鼠标悬停在检测到的货币值上，查看换算的基准货币结果"
+   },
+   "step4": {
+      "message": "4.检测到货币值时将用虚线边框突出显示"
+   },
+   "stone": {
+      "message": "英石"
+   },
+   "stopwatchMode": {
+      "message": "秒表"
+   },
+   "supportsFormats": {
+      "message": "支持多种数字格式"
+   },
+   "swap": {
+      "message": "交换"
+   },
+   "switchUnits": {
+      "message": "切换单位"
+   },
+   "teams": {
+      "message": "Teams"
+   },
+   "temperature": {
+      "message": "温度"
+   },
+   "testConversionTriggered": {
+      "message": "测试换算已触发 - 请查看任何包含货币值的网页！"
+   },
+   "testConverter": {
+      "message": "测试换算器"
+   },
+   "tetrisDescription": {
+      "message": "经典俄罗斯方块游戏"
+   },
+   "time": {
+      "message": "时间"
+   },
+   "timeDuration": {
+      "message": "时间"
+   },
+   "timerRootNotFound": {
+      "message": "无法找到计时器的根元素。确保在 timer.html 中存在 ID 为 'root' 的元素。"
+   },
+   "to": {
+      "message": "到"
+   },
+   "toggleMode": {
+      "message": "切换深色/浅色模式"
+   },
+   "ton": {
+      "message": "吨"
+   },
+   "tooltipsDisabled": {
+      "message": "工具提示已禁用"
+   },
+   "tooltipsEnabled": {
+      "message": "工具提示已启用"
+   },
+   "topNews": {
+      "message": "热点新闻"
+   },
+   "totalConversions": {
+      "message": "总换算量"
+   },
+   "travel": {
+      "message": "旅游"
+   },
+   "typeMessage": {
+      "message": "输入消息..."
+   },
+   "undo": {
+      "message": "撤销"
+   },
+   "undoDisabled": {
+      "message": "撤销已禁用。"
+   },
+   "undoInstruction": {
+      "message": "撤销: 撤销上一次移动"
+   },
+   "unitConverter": {
+      "message": "单位换算器"
+   },
+   "unitConverterDescription": {
+      "message": "一款多功能单位换算器，采用紧凑垂直布局，可以离线使用"
+   },
+   "unitConverterRootNotFound": {
+      "message": "无法找到单位换算器的根元素。确保在 unit-converter.html 中存在 ID 为 'root' 的元素。"
+   },
+   "unknown": {
+      "message": "未知"
+   },
+   "unpinItem": {
+      "message": "取消固定项目"
+   },
+   "unpinnedItemsCleared": {
+      "message": "未固定的项目已清除"
+   },
+   "useAsPalette": {
+      "message": "用作调色版"
+   },
+   "useClipboardPaste": {
+      "message": "使用“从剪贴板粘贴”将项目添加到您的历史记录。"
+   },
+   "utcOffset": {
+      "message": "UTC 偏移量"
+   },
+   "utilities": {
+      "message": "实用工具"
+   },
+   "utilitiesDescription": {
+      "message": "快速访问实用工具，简化任务并提升工作效率。"
+   },
+   "utility": {
+      "message": "实用工具"
+   },
+   "video": {
+      "message": "视频"
+   },
+   "volume": {
+      "message": "容量"
+   },
+   "wallCollision": {
+      "message": "墙体碰撞"
+   },
+   "wasdKeysInstruction": {
+      "message": "WASD: 备用控件"
+   },
+   "weather": {
+      "message": "天气"
+   },
+   "week": {
+      "message": "周"
+   },
+   "weight": {
+      "message": "重量"
+   },
+   "welcomeToChat": {
+      "message": "欢迎使用聊天！"
+   },
+   "whatsApp": {
+      "message": "WhatsApp"
+   },
+   "wordleDescription": {
+      "message": "玩家需在 6 次机会内猜出由 5 个字母组成的单词"
+   },
+   "worksOnAllSites": {
+      "message": "适用于所有网站"
+   },
+   "worldClock": {
+      "message": "世界时钟"
+   },
+   "worldClockDescription": {
+      "message": "查看不同时区的时间"
+   },
+   "x": {
+      "message": "X"
+   },
+   "yahooMail": {
+      "message": "雅虎邮箱"
+   },
+   "yard": {
+      "message": "码"
+   },
+   "year": {
+      "message": "年"
+   },
+   "youWin": {
+      "message": "你赢了！"
+   },
+   "youWon": {
+      "message": "你赢了！"
+   },
+   "youWonHeart": {
+      "message": "你赢了！♡"
+   },
+   "youtube": {
+      "message": "YouTube"
+   },
+   "youtubeMusic": {
+      "message": "YouTube 音乐"
+   }
+}

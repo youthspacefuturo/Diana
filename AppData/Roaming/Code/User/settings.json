@@ -1,0 +1,5 @@
+{
+    "workbench.iconTheme": "icons",
+    "files.autoSave": "afterDelay",
+    "git.autofetch": true
+}
